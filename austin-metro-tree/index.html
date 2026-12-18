@@ -1,0 +1,775 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Austin Metro Tree &amp; Landscape | Tree Care, Storm Removal &amp; Landscaping in Austin, TX</title>
+<meta name="description" content="Free estimates on tree pruning, hazardous tree removal, emergency storm response and landscaping across the Austin Metro. Led by certified arborist Jeremy Sanchez. Call (512) 785-6061.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,400;9..144,500;9..144,600&family=Karla:wght@400;500;600;700&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "name": "Austin Metro Tree & Landscape",
+  "telephone": "+15127856061",
+  "email": "jeremy@austinmtl.org",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "1607 Matthews Ln",
+    "addressLocality": "Austin",
+    "addressRegion": "TX",
+    "postalCode": "78745",
+    "addressCountry": "US"
+  },
+  "geo": { "@type": "GeoCoordinates", "latitude": 30.1978427, "longitude": -97.8035932 },
+  "areaServed": "Austin Metro, TX",
+  "aggregateRating": { "@type": "AggregateRating", "ratingValue": "5.0", "reviewCount": "16" },
+  "openingHoursSpecification": [
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday"], "opens": "07:30", "closes": "17:00" },
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": "Friday", "opens": "09:00", "closes": "17:00" }
+  ]
+}
+</script>
+<style>
+  :root{
+    --ink:#22322b;
+    --ink-soft:#4c5a52;
+    --paper:#faf9f5;
+    --paper-2:#f2f0e9;
+    --white:#ffffff;
+    --line:#e3e0d6;
+    --sky:#5f97b8;
+    --sky-deep:#3d7495;
+    --leaf:#6f9a55;
+    --leaf-deep:#4f7a3c;
+    --gold:#c99a3f;
+    --serif:"Fraunces", Georgia, serif;
+    --sans:"Karla", "Helvetica Neue", Arial, sans-serif;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    font-family:var(--sans);
+    color:var(--ink);
+    background:var(--paper);
+    line-height:1.65;
+    font-size:16px;
+    -webkit-font-smoothing:antialiased;
+  }
+  img{display:block;max-width:100%}
+  a{color:inherit;text-decoration:none}
+  ul{list-style:none}
+  .wrap{width:min(1160px,100% - 40px);margin-inline:auto}
+  .icon{width:1.1em;height:1.1em;stroke-width:1.75}
+
+  /* ---------- reveal animation ---------- */
+  .reveal{opacity:0;transform:translateY(26px);transition:opacity .9s cubic-bezier(.22,.61,.36,1),transform .9s cubic-bezier(.22,.61,.36,1)}
+  .reveal.in{opacity:1;transform:none}
+  .d1{transition-delay:.1s}.d2{transition-delay:.2s}.d3{transition-delay:.3s}
+  @media (prefers-reduced-motion:reduce){
+    .reveal{opacity:1;transform:none;transition:none}
+    html{scroll-behavior:auto}
+  }
+
+  /* ---------- header ---------- */
+  header{
+    position:sticky;top:0;z-index:60;
+    background:var(--white);
+    border-bottom:1px solid var(--line);
+  }
+  .hd{
+    display:flex;align-items:center;justify-content:space-between;
+    gap:16px;padding:10px 0;
+  }
+  .brand img{height:46px;width:auto;object-fit:contain}
+  nav.main{display:none}
+  nav.main a{
+    font-size:.82rem;letter-spacing:.14em;text-transform:uppercase;font-weight:600;
+    color:var(--ink-soft);padding:8px 2px;position:relative;
+  }
+  nav.main a::after{
+    content:"";position:absolute;left:0;bottom:2px;height:1px;width:0;
+    background:var(--leaf);transition:width .3s ease;
+  }
+  nav.main a:hover{color:var(--ink)}
+  nav.main a:hover::after{width:100%}
+  .hd-actions{display:flex;align-items:center;gap:10px}
+  .btn{
+    display:inline-flex;align-items:center;justify-content:center;gap:9px;
+    font-family:var(--sans);font-weight:700;font-size:.82rem;
+    letter-spacing:.12em;text-transform:uppercase;
+    padding:14px 26px;border-radius:2px;transition:all .25s ease;
+    cursor:pointer;border:1px solid transparent;
+  }
+  .btn-solid{background:var(--leaf-deep);color:#fff}
+  .btn-solid:hover{background:var(--leaf)}
+  .btn-sky{background:var(--sky-deep);color:#fff}
+  .btn-sky:hover{background:var(--sky)}
+  .btn-ghost{border-color:var(--ink);color:var(--ink);background:transparent}
+  .btn-ghost:hover{background:var(--ink);color:#fff}
+  .btn-light{border-color:rgba(255,255,255,.55);color:#fff;background:transparent}
+  .btn-light:hover{background:#fff;color:var(--ink)}
+  .hd .btn{padding:11px 20px}
+  .burger{
+    display:inline-flex;align-items:center;justify-content:center;
+    width:44px;height:44px;background:none;border:1px solid var(--line);
+    border-radius:2px;color:var(--ink);cursor:pointer;
+  }
+  .burger svg{width:22px;height:22px}
+
+  /* mobile menu */
+  .mobile-menu{
+    position:fixed;inset:0;z-index:70;background:var(--paper);
+    display:flex;flex-direction:column;padding:18px 20px 40px;
+    transform:translateX(100%);transition:transform .38s cubic-bezier(.22,.61,.36,1);
+    visibility:hidden;
+  }
+  .mobile-menu.open{transform:none;visibility:visible}
+  .mm-top{display:flex;align-items:center;justify-content:space-between}
+  .mm-top img{height:44px;width:auto;object-fit:contain}
+  .mm-close{
+    width:44px;height:44px;border:1px solid var(--line);background:none;
+    border-radius:2px;color:var(--ink);cursor:pointer;
+    display:inline-flex;align-items:center;justify-content:center;
+  }
+  .mobile-menu nav{margin-top:44px;display:flex;flex-direction:column}
+  .mobile-menu nav a{
+    font-family:var(--serif);font-size:1.7rem;font-weight:400;
+    padding:16px 0;border-bottom:1px solid var(--line);color:var(--ink);
+  }
+  .mm-cta{margin-top:auto;display:flex;flex-direction:column;gap:12px}
+  .mm-cta .btn{width:100%;padding:16px}
+  .mm-note{font-size:.85rem;color:var(--ink-soft);text-align:center;margin-top:14px}
+
+  /* ---------- hero ---------- */
+  .hero{background:var(--paper)}
+  .hero-grid{
+    display:grid;grid-template-columns:1fr;align-items:stretch;
+    min-height:auto;
+  }
+  .hero-copy{
+    padding:64px 20px 48px;display:flex;flex-direction:column;justify-content:center;
+  }
+  .eyebrow{
+    font-size:.74rem;font-weight:700;letter-spacing:.26em;text-transform:uppercase;
+    color:var(--sky-deep);display:flex;align-items:center;gap:12px;
+  }
+  .eyebrow::before{content:"";width:34px;height:1px;background:var(--sky-deep)}
+  h1{
+    font-family:var(--serif);font-weight:400;line-height:1.12;
+    font-size:clamp(2.35rem,7.5vw,4.4rem);letter-spacing:-.015em;
+    margin:22px 0 20px;color:var(--ink);
+  }
+  h1 em{font-style:italic;color:var(--leaf-deep)}
+  .hero-sub{color:var(--ink-soft);max-width:46ch;font-size:1.02rem}
+  .hero-ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
+  .hero-proof{
+    margin-top:40px;padding-top:26px;border-top:1px solid var(--line);
+    display:flex;align-items:center;gap:14px;flex-wrap:wrap;
+  }
+  .stars{display:inline-flex;gap:2px;color:var(--gold)}
+  .stars svg{width:16px;height:16px;fill:currentColor;stroke:currentColor}
+  .proof-text{font-size:.9rem;color:var(--ink-soft)}
+  .proof-text strong{color:var(--ink)}
+  .hero-photo{
+    position:relative;min-height:300px;overflow:hidden;background:var(--paper-2);
+  }
+  .hero-photo img{
+    position:absolute;inset:0;width:100%;height:100%;object-fit:cover;
+    object-position:center 60%;
+  }
+  .hero-photo::after{
+    content:"";position:absolute;inset:0;
+    background:linear-gradient(115deg,rgba(34,50,43,.22),transparent 45%);
+  }
+  .hero-tag{
+    position:absolute;left:24px;bottom:24px;z-index:2;
+    background:rgba(250,249,245,.92);padding:14px 20px;border-radius:2px;
+    border-left:2px solid var(--leaf);
+  }
+  .hero-tag span{display:block;font-size:.68rem;letter-spacing:.22em;text-transform:uppercase;font-weight:700;color:var(--sky-deep)}
+  .hero-tag strong{font-family:var(--serif);font-weight:500;font-size:1.02rem;color:var(--ink)}
+
+  /* ---------- trust strip ---------- */
+  .trust{background:var(--white);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+  .trust-grid{display:grid;grid-template-columns:1fr 1fr}
+  .trust-item{
+    padding:26px 18px;text-align:center;border-right:1px solid var(--line);
+    border-bottom:1px solid var(--line);
+  }
+  .trust-item:nth-child(2n){border-right:none}
+  .trust-item:nth-child(n+3){border-bottom:none}
+  .trust-item .icon{width:22px;height:22px;color:var(--leaf-deep);margin:0 auto 10px;display:block}
+  .trust-item strong{display:block;font-family:var(--serif);font-weight:500;font-size:1.05rem;color:var(--ink)}
+  .trust-item span{font-size:.78rem;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-soft)}
+
+  /* ---------- section scaffolding ---------- */
+  section{padding:88px 0}
+  .sec-head{max-width:640px;margin-bottom:56px}
+  .sec-head.center{margin-inline:auto;text-align:center}
+  .sec-head.center .eyebrow{justify-content:center}
+  .sec-head.center .eyebrow::before{display:none}
+  h2{
+    font-family:var(--serif);font-weight:400;line-height:1.15;letter-spacing:-.01em;
+    font-size:clamp(1.9rem,5vw,3rem);margin:18px 0 16px;color:var(--ink);
+  }
+  h2 em{font-style:italic;color:var(--sky-deep)}
+  .sec-head p{color:var(--ink-soft)}
+
+  /* ---------- services (editorial rows) ---------- */
+  .services{background:var(--paper)}
+  .svc-row{
+    display:grid;grid-template-columns:1fr;gap:28px;align-items:center;
+    padding:44px 0;border-top:1px solid var(--line);
+  }
+  .svc-row:last-child{padding-bottom:0}
+  .svc-num{
+    font-family:var(--serif);font-size:.95rem;color:var(--sky-deep);
+    letter-spacing:.14em;margin-bottom:14px;display:block;
+  }
+  .svc-body h3{
+    font-family:var(--serif);font-weight:500;font-size:1.55rem;line-height:1.25;
+    color:var(--ink);margin-bottom:14px;
+  }
+  .svc-body p{color:var(--ink-soft);font-size:.98rem;max-width:52ch}
+  .svc-list{margin-top:18px;display:flex;flex-wrap:wrap;gap:8px}
+  .svc-list li{
+    font-size:.76rem;letter-spacing:.1em;text-transform:uppercase;font-weight:600;
+    color:var(--leaf-deep);border:1px solid var(--line);background:var(--white);
+    padding:7px 13px;border-radius:2px;
+  }
+  .svc-img{position:relative;overflow:hidden;background:var(--paper-2)}
+  .svc-img img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s ease}
+  .svc-img:hover img{transform:scale(1.04)}
+  .svc-img{aspect-ratio:4/3}
+  @media(min-width:900px){
+    .svc-row{grid-template-columns:5fr 6fr;gap:72px;padding:64px 0}
+    .svc-row.flip .svc-img{order:-1}
+    .svc-img{aspect-ratio:5/4}
+    .svc-row:nth-child(even) .svc-body{padding-left:8px}
+    .svc-row:nth-child(odd) .svc-body{padding-right:8px}
+  }
+
+  /* ---------- about ---------- */
+  .about{background:var(--ink);color:#eef0ea}
+  .about .eyebrow{color:#9dc3d8}
+  .about .eyebrow::before{background:#9dc3d8}
+  .about h2{color:#fff}
+  .about h2 em{color:#a8c98d}
+  .about-grid{display:grid;grid-template-columns:1fr;gap:48px;align-items:start}
+  .about p{color:#c3ccc3;max-width:56ch}
+  .about p + p{margin-top:18px}
+  .about-sign{margin-top:34px;padding-top:26px;border-top:1px solid rgba(255,255,255,.14)}
+  .about-sign strong{font-family:var(--serif);font-weight:500;font-size:1.25rem;color:#fff;display:block}
+  .about-sign span{font-size:.78rem;letter-spacing:.18em;text-transform:uppercase;color:#9dc3d8}
+  .about-facts{display:grid;grid-template-columns:1fr;gap:1px;background:rgba(255,255,255,.14)}
+  .fact{background:var(--ink);padding:26px 24px}
+  .fact .icon{width:22px;height:22px;color:#a8c98d;margin-bottom:12px}
+  .fact strong{display:block;font-family:var(--serif);font-weight:500;font-size:1.08rem;color:#fff;margin-bottom:4px}
+  .fact span{font-size:.88rem;color:#c3ccc3}
+  @media(min-width:900px){
+    .about-grid{grid-template-columns:7fr 5fr;gap:80px}
+    .about-facts{grid-template-columns:1fr 1fr}
+  }
+
+  /* ---------- reviews ---------- */
+  .reviews{background:var(--paper-2)}
+  .rev-grid{display:grid;grid-template-columns:1fr;gap:20px}
+  .rev-card{
+    background:var(--white);border:1px solid var(--line);border-radius:2px;
+    padding:30px 26px;display:flex;flex-direction:column;gap:16px;
+  }
+  .rev-card .stars svg{width:14px;height:14px}
+  .rev-quote{font-family:var(--serif);font-weight:400;font-size:1.05rem;line-height:1.55;color:var(--ink);flex:1}
+  .rev-who{font-size:.8rem;letter-spacing:.14em;text-transform:uppercase;font-weight:700;color:var(--ink-soft)}
+  .rev-who::before{content:"— "}
+  @media(min-width:760px){.rev-grid{grid-template-columns:1fr 1fr}}
+  @media(min-width:1060px){
+    .rev-grid{grid-template-columns:repeat(4,1fr)}
+    .rev-card:nth-child(2){transform:translateY(22px)}
+    .rev-card:nth-child(4){transform:translateY(22px)}
+  }
+
+  /* ---------- contact ---------- */
+  .contact{background:var(--paper)}
+  .contact-grid{display:grid;grid-template-columns:1fr;gap:44px}
+  .c-block{border-top:1px solid var(--line);padding-top:20px;margin-top:20px}
+  .c-block:first-child{margin-top:0}
+  .c-label{
+    font-size:.72rem;font-weight:700;letter-spacing:.24em;text-transform:uppercase;
+    color:var(--sky-deep);display:flex;align-items:center;gap:10px;margin-bottom:12px;
+  }
+  .c-label .icon{width:16px;height:16px}
+  .c-block p, .c-block li{color:var(--ink-soft);font-size:.96rem}
+  .c-block li{display:flex;justify-content:space-between;gap:16px;padding:7px 0;border-bottom:1px dotted var(--line)}
+  .c-block li span:first-child{font-weight:600;color:var(--ink)}
+  .c-block a.big{
+    display:block;font-family:var(--serif);font-size:1.4rem;color:var(--ink);
+    margin:4px 0;transition:color .2s;
+  }
+  .c-block a.big:hover{color:var(--leaf-deep)}
+  .c-block a.big .icon{color:var(--leaf-deep);vertical-align:-.15em;margin-right:8px}
+  .map-frame{
+    border:1px solid var(--line);background:var(--white);padding:10px;border-radius:2px;
+  }
+  .map-frame iframe{width:100%;height:320px;border:0;display:block;filter:saturate(.9)}
+  .map-cap{font-size:.8rem;color:var(--ink-soft);padding:10px 4px 2px;display:flex;align-items:center;gap:8px}
+  .map-cap .icon{width:14px;height:14px;color:var(--sky-deep)}
+  @media(min-width:900px){
+    .contact-grid{grid-template-columns:5fr 6fr;gap:72px}
+    .map-frame iframe{height:420px}
+  }
+
+  /* ---------- cta band ---------- */
+  .band{background:var(--leaf-deep);color:#fff;text-align:center}
+  .band h2{color:#fff;margin-bottom:10px}
+  .band p{color:#dbe8cf;max-width:52ch;margin:0 auto 30px}
+  .band .btn-ghost{border-color:rgba(255,255,255,.6);color:#fff}
+  .band .btn-ghost:hover{background:#fff;color:var(--leaf-deep)}
+  .band .btn-white{background:#fff;color:var(--leaf-deep)}
+  .band .btn-white:hover{background:var(--paper-2)}
+
+  /* ---------- footer ---------- */
+  footer{background:var(--ink);color:#aeb8ae;padding:60px 0 120px}
+  .ft-grid{display:grid;grid-template-columns:1fr;gap:36px}
+  .ft-name{font-family:var(--serif);font-weight:500;font-size:1.3rem;color:#fff;line-height:1.3}
+  .ft-tag{font-size:.85rem;margin-top:10px;max-width:36ch}
+  .ft-col h4{
+    font-size:.72rem;letter-spacing:.22em;text-transform:uppercase;color:#9dc3d8;
+    margin-bottom:14px;font-weight:700;
+  }
+  .ft-col li{margin-bottom:9px;font-size:.92rem}
+  .ft-col a:hover{color:#fff}
+  .ft-base{
+    margin-top:48px;padding-top:24px;border-top:1px solid rgba(255,255,255,.14);
+    font-size:.8rem;display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between;
+  }
+  @media(min-width:800px){.ft-grid{grid-template-columns:2fr 1fr 1fr 1fr}}
+
+  /* ---------- floating buttons ---------- */
+  .floaters{
+    position:fixed;right:18px;bottom:18px;z-index:80;
+    display:flex;flex-direction:column;gap:12px;align-items:center;
+  }
+  .fab{
+    width:54px;height:54px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;
+    box-shadow:0 8px 24px rgba(34,50,43,.28);transition:transform .2s ease,background .2s ease;
+    border:none;cursor:pointer;
+  }
+  .fab:hover{transform:translateY(-3px)}
+  .fab .icon{width:22px;height:22px}
+  .fab-call{background:var(--sky-deep);color:#fff}
+  .fab-call:hover{background:var(--sky)}
+  .fab-top{background:var(--white);color:var(--ink);border:1px solid var(--line);
+    opacity:0;pointer-events:none;transition:opacity .3s,transform .2s}
+  .fab-top.show{opacity:1;pointer-events:auto}
+  .fab-top:hover{background:var(--paper-2)}
+
+  /* ---------- responsive header ---------- */
+  @media(min-width:960px){
+    nav.main{display:flex;gap:30px}
+    .burger{display:none}
+    .hero-grid{grid-template-columns:6fr 6fr;min-height:calc(100vh - 68px)}
+    .hero-copy{padding:80px 56px 80px max(20px, calc((100vw - 1160px)/2))}
+    .hero-photo{min-height:auto}
+    .brand img{height:54px}
+  }
+</style>
+</head>
+<body>
+
+<!-- ===== Header ===== -->
+<header>
+  <div class="wrap hd">
+    <a class="brand" href="#top" aria-label="Austin Metro Tree &amp; Landscape — home">
+      <img src="images/image-customer-c3402ee611.webp" alt="Austin Metro Tree &amp; Landscape logo">
+    </a>
+    <nav class="main" aria-label="Primary">
+      <a href="#services">Services</a>
+      <a href="#about">About</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="hd-actions">
+      <a class="btn btn-solid" href="tel:+15127856061">Call</a>
+      <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false">
+        <i data-lucide="menu"></i>
+      </button>
+    </div>
+  </div>
+</header>
+
+<!-- ===== Mobile menu ===== -->
+<div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+  <div class="mm-top">
+    <img src="images/image-customer-c3402ee611.webp" alt="Austin Metro Tree &amp; Landscape logo" loading="lazy" decoding="async">
+    <button class="mm-close" id="mmClose" aria-label="Close menu"><i data-lucide="x"></i></button>
+  </div>
+  <nav aria-label="Mobile">
+    <a href="#services">Services</a>
+    <a href="#about">About</a>
+    <a href="#reviews">Reviews</a>
+    <a href="#contact">Contact</a>
+  </nav>
+  <div class="mm-cta">
+    <a class="btn btn-solid" href="tel:+15127856061"><i data-lucide="phone" class="icon"></i>Call (512) 785-6061</a>
+    <a class="btn btn-ghost" href="#contact">Get a Free Estimate</a>
+    <p class="mm-note">Free estimates across the Austin Metro. Emergency storm calls prioritized.</p>
+  </div>
+</div>
+
+<main id="top">
+
+  <!-- ===== Hero ===== -->
+  <section class="hero" style="padding:0">
+    <div class="hero-grid">
+      <div class="wrap" style="display:contents">
+        <div class="hero-copy">
+          <p class="eyebrow reveal">Certified Arborist &middot; Austin, TX</p>
+          <h1 class="reveal d1">Tree Care, Storm Removal &amp; Landscaping in Austin, TX</h1>
+          <p class="hero-sub reveal d2">Oak pruning, hazardous tree removal, emergency storm response, and residential and HOA landscaping. Every job gets a full cleanup, and your estimate is always free.</p>
+          <div class="hero-ctas reveal d2">
+            <a class="btn btn-sky" href="tel:+15127856061"><i data-lucide="phone" class="icon"></i>(512) 785-6061</a>
+            <a class="btn btn-ghost" href="#contact">Get a Free Estimate</a>
+          </div>
+          <div class="hero-proof reveal d3">
+            <span class="stars" aria-label="5.0 star rating">
+              <i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i>
+            </span>
+            <p class="proof-text"><strong>5.0 stars</strong> across 16 verified Google reviews</p>
+          </div>
+        </div>
+      </div>
+      <div class="hero-photo reveal d1">
+        <img src="images/image-customer-d33adfaa5c.webp" alt="Austin Metro Tree &amp; Landscape crew at work on an Austin property" loading="eager" fetchpriority="high" srcset="images/optimized/image-customer-d33adfaa5c.webp-480w.webp 480w">
+        <div class="hero-tag">
+          <span>Free Estimates</span>
+          <strong>Serving all of the Austin Metro</strong>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Trust strip ===== -->
+  <div class="trust">
+    <div class="wrap">
+      <div class="trust-grid">
+        <div class="trust-item reveal">
+          <i data-lucide="badge-check" class="icon"></i>
+          <strong>ISA-Certified Arborist</strong>
+          <span>Led by Jeremy Sanchez</span>
+        </div>
+        <div class="trust-item reveal d1">
+          <i data-lucide="clipboard-check" class="icon"></i>
+          <strong>Free Estimates</strong>
+          <span>On all work, always</span>
+        </div>
+        <div class="trust-item reveal d2">
+          <i data-lucide="cloud-lightning" class="icon"></i>
+          <strong>Storm Priority</strong>
+          <span>Emergency calls first</span>
+        </div>
+        <div class="trust-item reveal d3">
+          <i data-lucide="sparkles" class="icon"></i>
+          <strong>Spotless Cleanup</strong>
+          <span>Left better than found</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== Services ===== -->
+  <section class="services" id="services">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <p class="eyebrow">What We Do</p>
+        <h2>Tree services we offer</h2>
+        <p>From one tree in your yard to a full HOA grounds program, we explain every detail before the first cut.</p>
+      </div>
+
+      <div class="svc-row reveal">
+        <div class="svc-body">
+          <span class="svc-num">01 &middot; Pruning</span>
+          <h3>Tree Pruning</h3>
+          <p>We prune for health, structure, and clearance. Jeremy checks every tree and tells you exactly what it needs before we cut.</p>
+          <ul class="svc-list">
+            <li>Basic Pruning</li>
+            <li>Crown Reduction &amp; Thinning</li>
+            <li>Deadwood Removal</li>
+            <li>Shape &amp; Aesthetic Pruning</li>
+            <li>Roofline Clearance</li>
+          </ul>
+        </div>
+        <div class="svc-img">
+          <img src="images/image-customer-f2b5401866.webp" alt="Crew member carefully pruning tree branches" loading="lazy" decoding="async" srcset="images/optimized/image-customer-f2b5401866.webp-480w.webp 480w">
+        </div>
+      </div>
+
+      <div class="svc-row flip reveal">
+        <div class="svc-body">
+          <span class="svc-num">02 &middot; Removal</span>
+          <h3>Tree Removal</h3>
+          <p>Safe, controlled removals, including hazardous trees leaning over roofs and power lines. Stump grinding available on any removal.</p>
+          <ul class="svc-list">
+            <li>Standard Tree Removal</li>
+            <li>Hazardous Removal Near Roofs &amp; Power Lines</li>
+            <li>Complete Tree &amp; Stump Removal</li>
+            <li>Stump Grinding</li>
+          </ul>
+        </div>
+        <div class="svc-img">
+          <img src="images/image-customer-881c1dbf44.webp" alt="Austin Metro Tree &amp; Landscape truck on a removal job site" loading="lazy" decoding="async" srcset="images/optimized/image-customer-881c1dbf44.webp-480w.webp 480w">
+        </div>
+      </div>
+
+      <div class="svc-row reveal">
+        <div class="svc-body">
+          <span class="svc-num">03 &middot; Emergency</span>
+          <h3>Emergency Storm Removal</h3>
+          <p>Texas high winds, heavy rain, and Austin ice storms drop limbs fast. Fallen or split limbs get priority response, so call us first.</p>
+          <ul class="svc-list">
+            <li>Fallen Limb Removal</li>
+            <li>Split &amp; Storm-Damaged Trees</li>
+            <li>Priority Emergency Response</li>
+          </ul>
+        </div>
+        <div class="svc-img">
+          <img src="images/image-customer-c686f70cfb.webp" alt="Storm-damaged tree after severe Texas weather" loading="lazy" decoding="async" srcset="images/optimized/image-customer-c686f70cfb.webp-480w.webp 480w">
+        </div>
+      </div>
+
+      <div class="svc-row flip reveal">
+        <div class="svc-body">
+          <span class="svc-num">04 &middot; Landscaping</span>
+          <h3>Landscaping</h3>
+          <p>Yard sprucing, flowerbeds, weed barrier installation, tree and shrub planting, lawn restoration, and ongoing HOA maintenance.</p>
+          <ul class="svc-list">
+            <li>Yard Sprucing</li>
+            <li>Flowerbeds &amp; Weed Barrier</li>
+            <li>Tree &amp; Shrub Planting</li>
+            <li>Lawn Restoration</li>
+            <li>HOA Maintenance</li>
+          </ul>
+        </div>
+        <div class="svc-img">
+          <img src="images/image-customer-06841cba31.webp" alt="Crew installing fresh landscaping and weed barrier" loading="lazy" decoding="async" srcset="images/optimized/image-customer-06841cba31.webp-480w.webp 480w, images/optimized/image-customer-06841cba31.webp-960w.webp 960w">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== About ===== -->
+  <section class="about" id="about">
+    <div class="wrap">
+      <div class="about-grid">
+        <div>
+          <p class="eyebrow reveal">About AMTL</p>
+          <h2 class="reveal d1">An arborist who explains <em>the why</em> before the work.</h2>
+          <p class="reveal d2">Austin Metro Tree &amp; Landscape offers completely free estimates on all work across the Austin Metro. Every job starts with a walk-through: what will be trimmed, what will be removed, and why, in plain language, before anything begins.</p>
+          <p class="reveal d2">Led by certified arborist Jeremy Sanchez, the crew specializes in oak pruning, hazardous and storm emergency tree removal, stump grinding, and residential and HOA landscaping, always finished with a spotless cleanup.</p>
+          <div class="about-sign reveal d3">
+            <strong>Jeremy Sanchez</strong>
+            <span>Certified Arborist &amp; Owner</span>
+          </div>
+        </div>
+        <div class="about-facts reveal d2">
+          <div class="fact">
+            <i data-lucide="badge-check" class="icon"></i>
+            <strong>Certified Arborist</strong>
+            <span>Every estimate reviewed by Jeremy himself.</span>
+          </div>
+          <div class="fact">
+            <i data-lucide="map-pin" class="icon"></i>
+            <strong>1607 Matthews Ln</strong>
+            <span>Austin, TX 78745, serving the entire Austin Metro.</span>
+          </div>
+          <div class="fact">
+            <i data-lucide="clock" class="icon"></i>
+            <strong>Mon–Thu 7:30–5</strong>
+            <span>Fridays 9–5. Emergency storm calls prioritized.</span>
+          </div>
+          <div class="fact">
+            <i data-lucide="star" class="icon"></i>
+            <strong>5.0 &middot; 16 Reviews</strong>
+            <span>Verified Google rating from real Austin customers.</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Reviews ===== -->
+  <section class="reviews" id="reviews">
+    <div class="wrap">
+      <div class="sec-head center reveal">
+        <p class="eyebrow">Verified Google Reviews</p>
+        <h2>What Austin customers say</h2>
+      </div>
+      <div class="rev-grid">
+        <article class="rev-card reveal">
+          <span class="stars"><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i></span>
+          <p class="rev-quote">Best tree service I've had in 26 years of living here and I've been through several. Jeremy detailed everything he was going to trim and why. Being a certified arborist, he knows his stuff.</p>
+          <p class="rev-who">Randy Kubena</p>
+        </article>
+        <article class="rev-card reveal d1">
+          <span class="stars"><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i></span>
+          <p class="rev-quote">The crew arrived right on time, and they were incredibly courteous and professional. They did an amazing job trimming all the trees back from the roof, cleaning the gutters, and removing unwanted shrubbery. Their cleanup was top-notch. I've relied on this company for 4-5 years and won't call anyone else!</p>
+          <p class="rev-who">Sandy Crump</p>
+        </article>
+        <article class="rev-card reveal d2">
+          <span class="stars"><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i></span>
+          <p class="rev-quote">My husband is not easily impressed, but was with Jeremy and his crew. They were knowledgeable, communicative, timely, efficient, friendly, reasonably priced, and did a great job for us. Highly recommend!</p>
+          <p class="rev-who">Sande Powledge</p>
+        </article>
+        <article class="rev-card reveal d3">
+          <span class="stars"><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i></span>
+          <p class="rev-quote">Jeremy and his crew are the best landscapers I've ever worked with. He takes care of all landscaping and tree trimming for me and for my HOA. Shows up on time, finishes on time and his pricing is very fair.</p>
+          <p class="rev-who">Christian Gribble</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Contact ===== -->
+  <section class="contact" id="contact">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <p class="eyebrow">Free Estimate</p>
+        <h2>Tell us about your <em>trees.</em></h2>
+        <p>Every estimate is completely free, with no obligation. Call for the fastest response — emergency storm calls are always prioritized.</p>
+      </div>
+      <div class="contact-grid">
+        <div class="reveal d1">
+          <div class="c-block">
+            <p class="c-label"><i data-lucide="phone" class="icon"></i>Call or Text</p>
+            <a class="big" href="tel:+15127856061"><i data-lucide="phone-call" class="icon"></i>(512) 785-6061</a>
+            <p>Tap to call for a free estimate or emergency storm removal.</p>
+          </div>
+          <div class="c-block">
+            <p class="c-label"><i data-lucide="mail" class="icon"></i>Email</p>
+            <a class="big" href="mailto:jeremy@austinmtl.org"><i data-lucide="mail" class="icon"></i>jeremy@austinmtl.org</a>
+          </div>
+          <div class="c-block">
+            <p class="c-label"><i data-lucide="map-pin" class="icon"></i>Location</p>
+            <p>1607 Matthews Ln, Austin, TX 78745</p>
+            <p style="margin-top:6px">Serving all of the Austin Metro.</p>
+          </div>
+          <div class="c-block">
+            <p class="c-label"><i data-lucide="clock" class="icon"></i>Hours</p>
+            <ul>
+              <li><span>Monday – Thursday</span><span>7:30 AM – 5:00 PM</span></li>
+              <li><span>Friday</span><span>9:00 AM – 5:00 PM</span></li>
+              <li><span>Storm Emergencies</span><span>Prioritized</span></li>
+            </ul>
+          </div>
+        </div>
+        <div class="reveal d2">
+          <div class="map-frame">
+            <iframe
+              title="Map — Austin Metro Tree &amp; Landscape, 1607 Matthews Ln, Austin, TX 78745"
+              src="https://www.google.com/maps/embed?origin=mfe&pb=!1m3!2m1!1s30.1978427%2C-97.8035932!6i13"
+              loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+            <p class="map-cap"><i data-lucide="map-pin" class="icon"></i>1607 Matthews Ln, Austin, TX 78745 &middot; Serving the Austin Metro</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CTA band ===== -->
+  <section class="band">
+    <div class="wrap">
+      <h2 class="reveal">Ready when you are.</h2>
+      <p class="reveal d1">One call gets you a free estimate, or priority response after the next storm hits Austin.</p>
+      <div class="hero-ctas reveal d2" style="justify-content:center;margin-top:0">
+        <a class="btn btn-white" href="tel:+15127856061"><i data-lucide="phone" class="icon"></i>(512) 785-6061</a>
+        <a class="btn btn-ghost" href="mailto:jeremy@austinmtl.org">Email Jeremy</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- ===== Footer ===== -->
+<footer>
+  <div class="wrap">
+    <div class="ft-grid">
+      <div>
+        <p class="ft-name">Austin Metro<br>Tree &amp; Landscape</p>
+        <p class="ft-tag">Certified arborist-led tree care, storm removal, and landscaping, with free estimates and a spotless cleanup on every job.</p>
+      </div>
+      <div class="ft-col">
+        <h4>Services</h4>
+        <ul>
+          <li><a href="#services">Tree Pruning</a></li>
+          <li><a href="#services">Tree Removal</a></li>
+          <li><a href="#services">Emergency Storm Removal</a></li>
+          <li><a href="#services">Landscaping</a></li>
+        </ul>
+      </div>
+      <div class="ft-col">
+        <h4>Company</h4>
+        <ul>
+          <li><a href="#about">About Jeremy</a></li>
+          <li><a href="#reviews">Reviews</a></li>
+          <li><a href="#contact">Free Estimate</a></li>
+        </ul>
+      </div>
+      <div class="ft-col">
+        <h4>Contact</h4>
+        <ul>
+          <li><a href="tel:+15127856061">(512) 785-6061</a></li>
+          <li><a href="mailto:jeremy@austinmtl.org">jeremy@austinmtl.org</a></li>
+          <li>1607 Matthews Ln,<br>Austin, TX 78745</li>
+        </ul>
+      </div>
+    </div>
+    <div class="ft-base">
+      <span>&copy; <span id="yr" data-current-year>2026</span> Austin Metro Tree &amp; Landscape. All rights reserved.</span>
+      <span>Serving all of the Austin Metro &middot; Emergency storm calls prioritized</span>
+    </div>
+  </div>
+</footer>
+
+<!-- ===== Floating buttons ===== -->
+<div class="floaters">
+  <button class="fab fab-top" id="toTop" aria-label="Back to top"><i data-lucide="arrow-up" class="icon"></i></button>
+  <a class="fab fab-call" href="tel:+15127856061" aria-label="Call (512) 785-6061"><i data-lucide="phone" class="icon"></i></a>
+</div>
+
+<script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
+<script>
+  lucide.createIcons();
+
+  // year
+  document.getElementById('yr').textContent = new Date().getFullYear();
+
+  // scroll reveal
+  const io = new IntersectionObserver((entries) => {
+    entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
+  }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+  document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+
+  // mobile menu
+  const menu = document.getElementById('mobileMenu');
+  const burger = document.getElementById('burger');
+  const mmClose = document.getElementById('mmClose');
+  function openMenu(){ menu.classList.add('open'); menu.setAttribute('aria-hidden','false'); burger.setAttribute('aria-expanded','true'); document.body.style.overflow = 'hidden'; }
+  function closeMenu(){ menu.classList.remove('open'); menu.setAttribute('aria-hidden','true'); burger.setAttribute('aria-expanded','false'); document.body.style.overflow = ''; }
+  burger.addEventListener('click', openMenu);
+  mmClose.addEventListener('click', closeMenu);
+  menu.querySelectorAll('nav a, .mm-cta a').forEach(a => a.addEventListener('click', closeMenu));
+  document.addEventListener('keydown', e => { if (e.key === 'Escape') closeMenu(); });
+
+  // back to top
+  const toTop = document.getElementById('toTop');
+  toTop.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
+  window.addEventListener('scroll', () => {
+    toTop.classList.toggle('show', window.scrollY > 600);
+  }, { passive: true });
+</script>
+<script data-current-year-script>document.querySelectorAll('[data-current-year]').forEach(e=>e.textContent=new Date().getFullYear())</script>
+<script>document.addEventListener('DOMContentLoaded', function () { if (window.lucide) lucide.createIcons(); });</script></body>
+</html>
