@@ -1,0 +1,530 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MBA Plumbing and Gas Services | 24-Hour Emergency Boiler Repairs in Reading</title>
+<meta name="description" content="24-hour emergency boiler repairs, gas heating and domestic plumbing across Reading and Berkshire. 4.9 stars from 170 verified Google reviews. Call or WhatsApp Bash on 07500 613320.">
+<link rel="icon" type="image/png" href="starter-logo/logo-square.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,400;9..144,500;9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --navy:#183060;
+  --navy-deep:#0f1f42;
+  --ink:#1d2740;
+  --copper:#b06a3b;
+  --copper-soft:#c98a4b;
+  --paper:#faf8f5;
+  --white:#ffffff;
+  --line:#e8e2d9;
+  --muted:#5d6579;
+  --muted-light:#aab2c5;
+  --serif:'Fraunces',Georgia,serif;
+  --sans:'Inter',system-ui,sans-serif;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:var(--sans);color:var(--ink);background:var(--paper);line-height:1.65;font-size:16px;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+.wrap{width:100%;max-width:1160px;margin:0 auto;padding:0 22px}
+h1,h2,h3{font-family:var(--serif);font-weight:400;line-height:1.12;letter-spacing:-.01em}
+.kicker{display:inline-flex;align-items:center;gap:10px;font-size:12px;font-weight:600;letter-spacing:.22em;text-transform:uppercase;color:var(--copper)}
+.kicker::before{content:"";width:34px;height:1px;background:var(--copper)}
+.lede{color:var(--muted);max-width:52ch}
+
+/* ---------- header ---------- */
+header{position:sticky;top:0;z-index:60;background:var(--paper);border-bottom:1px solid var(--line)}
+.header-bar{display:flex;align-items:center;gap:14px;padding:14px 22px;max-width:1160px;margin:0 auto}
+.logo-link{display:flex;flex:1 1 auto;min-width:0;align-items:center}
+.logo-link img{display:block;width:auto;height:auto;max-width:100%;max-height:48px}
+.header-actions{display:flex;align-items:center;gap:10px;flex:none}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;font-family:var(--sans);font-weight:600;font-size:14px;letter-spacing:.02em;padding:12px 22px;border-radius:2px;border:none;cursor:pointer;transition:background .25s ease,color .25s ease,transform .25s ease}
+.btn svg{width:17px;height:17px}
+.btn-copper{background:var(--copper);color:#fff}
+.btn-copper:hover{background:#96562d}
+.btn-ghost{background:transparent;color:var(--navy);border:1px solid var(--navy)}
+.btn-ghost:hover{background:var(--navy);color:#fff}
+.btn-light{background:#fff;color:var(--navy)}
+.btn-light:hover{background:var(--copper);color:#fff}
+.header-call{background:var(--navy);color:#fff;padding:11px 22px}
+.header-call:hover{background:var(--copper)}
+.menu-toggle{display:none;background:none;border:1px solid var(--line);border-radius:2px;width:44px;height:44px;align-items:center;justify-content:center;color:var(--navy);cursor:pointer}
+.menu-toggle svg{width:22px;height:22px}
+nav.desktop{display:none;gap:28px;margin-right:8px}
+nav.desktop a{font-size:13.5px;font-weight:500;letter-spacing:.04em;color:var(--ink);opacity:.85;transition:color .2s}
+nav.desktop a:hover{color:var(--copper);opacity:1}
+.mobile-nav{display:none;background:var(--paper);border-bottom:1px solid var(--line)}
+.mobile-nav.open{display:block}
+.mobile-nav a{display:block;padding:16px 22px;font-family:var(--serif);font-size:22px;color:var(--navy);border-top:1px solid var(--line)}
+.mobile-nav a:hover{color:var(--copper)}
+
+/* ---------- hero ---------- */
+.hero{padding:64px 0 72px;position:relative;overflow:hidden}
+.hero-grid{display:grid;gap:48px;align-items:center}
+.hero h1{font-size:clamp(38px,7.2vw,66px);color:var(--navy);margin:20px 0 22px}
+.hero h1 em{font-style:italic;color:var(--copper)}
+.hero p{font-size:17px}
+.hero-ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
+.hero-facts{display:flex;flex-wrap:wrap;gap:10px 28px;margin-top:36px;padding-top:26px;border-top:1px solid var(--line);font-size:13.5px;color:var(--muted)}
+.hero-facts span{display:inline-flex;align-items:center;gap:8px}
+.hero-facts svg{width:16px;height:16px;color:var(--copper)}
+.hero-media{position:relative}
+.hero-media .main{width:100%;height:340px;object-fit:cover;object-position:center}
+.hero-media .overlay-img{position:absolute;right:-8px;bottom:-40px;width:46%;height:150px;object-fit:cover;border:6px solid var(--paper);box-shadow:0 24px 50px -20px rgba(24,48,96,.35)}
+.hero-badge{position:absolute;top:18px;left:18px;background:rgba(15,31,66,.88);color:#fff;font-size:12px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;padding:9px 16px;display:inline-flex;align-items:center;gap:8px;backdrop-filter:blur(4px)}
+.hero-badge svg{width:14px;height:14px;color:var(--copper-soft)}
+
+/* ---------- trust strip ---------- */
+.trust{background:var(--navy);color:#fff;padding:44px 0}
+.trust-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:30px 20px}
+.trust-item{display:flex;flex-direction:column;gap:6px}
+.trust-item strong{font-family:var(--serif);font-size:30px;font-weight:400;color:#fff;display:flex;align-items:center;gap:8px}
+.trust-item strong svg{width:22px;height:22px;color:var(--copper-soft);fill:var(--copper-soft)}
+.trust-item span{font-size:13px;color:var(--muted-light);letter-spacing:.04em}
+
+/* ---------- sections ---------- */
+section{padding:80px 0}
+.section-head{margin-bottom:44px}
+.section-head h2{font-size:clamp(30px,5vw,44px);color:var(--navy);margin-top:16px}
+
+/* services */
+.services{background:var(--white)}
+.service-grid{display:grid;gap:1px;background:var(--line);border:1px solid var(--line)}
+.service{background:var(--white);padding:34px 28px;transition:background .3s ease}
+.service:hover{background:var(--paper)}
+.service .icon{width:46px;height:46px;border:1px solid var(--line);border-radius:50%;display:flex;align-items:center;justify-content:center;margin-bottom:22px;color:var(--copper);transition:background .3s,color .3s}
+.service:hover .icon{background:var(--copper);border-color:var(--copper);color:#fff}
+.service .icon svg{width:20px;height:20px}
+.service h3{font-size:22px;color:var(--navy);margin-bottom:10px}
+.service p{font-size:14.5px;color:var(--muted)}
+
+/* about */
+.about-grid{display:grid;gap:44px;align-items:center}
+.about-media{position:relative}
+.about-media img{width:100%;height:420px;object-fit:cover}
+.about-media::after{content:"";position:absolute;inset:auto -14px -14px auto;width:55%;height:55%;border:1px solid var(--copper);z-index:-1}
+.about-copy h2{font-size:clamp(30px,5vw,42px);color:var(--navy);margin:16px 0 20px}
+.about-copy p{color:var(--muted);margin-bottom:18px}
+.about-sign{font-family:var(--serif);font-style:italic;font-size:22px;color:var(--copper);margin-top:28px}
+.about-sign small{display:block;font-family:var(--sans);font-style:normal;font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--muted);margin-top:4px}
+
+/* gallery */
+.gallery{padding:0}
+.gallery-grid{display:grid;grid-template-columns:1fr;gap:14px}
+.gallery-grid img{width:100%;height:260px;object-fit:cover}
+
+/* reviews */
+.reviews{background:var(--navy-deep);color:#fff;position:relative;overflow:hidden}
+.reviews::before{content:"";position:absolute;top:-120px;right:-120px;width:420px;height:420px;background:radial-gradient(circle,rgba(176,106,59,.28),transparent 70%);pointer-events:none}
+.reviews .section-head h2{color:#fff}
+.reviews .section-head .kicker{color:var(--copper-soft)}
+.rating-summary{display:flex;align-items:center;gap:14px;margin-bottom:40px;flex-wrap:wrap}
+.rating-summary .score{font-family:var(--serif);font-size:52px;line-height:1;color:var(--copper-soft)}
+.rating-summary .stars{display:flex;gap:3px}
+.rating-summary .stars svg{width:18px;height:18px;color:var(--copper-soft);fill:var(--copper-soft)}
+.rating-summary span{font-size:14px;color:var(--muted-light)}
+.review-grid{display:grid;gap:18px}
+.review{background:rgba(255,255,255,.045);border:1px solid rgba(255,255,255,.1);padding:30px 26px;display:flex;flex-direction:column;gap:16px;transition:background .3s}
+.review:hover{background:rgba(255,255,255,.075)}
+.review .stars{display:flex;gap:3px}
+.review .stars svg{width:14px;height:14px;color:var(--copper-soft);fill:var(--copper-soft)}
+.review p{font-size:14.5px;color:#d7dce8;flex:1}
+.review footer{font-size:13px;letter-spacing:.06em;color:var(--muted-light);display:flex;align-items:center;gap:10px}
+.review footer::before{content:"";width:20px;height:1px;background:var(--copper)}
+
+/* contact */
+.contact-grid{display:grid;gap:44px}
+.contact-list{display:flex;flex-direction:column;gap:0;border-top:1px solid var(--line)}
+.contact-row{display:flex;align-items:flex-start;gap:18px;padding:22px 0;border-bottom:1px solid var(--line)}
+.contact-row .icon{flex:none;width:44px;height:44px;border:1px solid var(--line);border-radius:50%;display:flex;align-items:center;justify-content:center;color:var(--copper)}
+.contact-row .icon svg{width:18px;height:18px}
+.contact-row h3{font-family:var(--sans);font-size:12px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--muted);margin-bottom:4px}
+.contact-row a,.contact-row p{font-family:var(--serif);font-size:21px;color:var(--navy)}
+.contact-row a:hover{color:var(--copper)}
+.contact-row small{display:block;font-family:var(--sans);font-size:13px;color:var(--muted);margin-top:2px}
+.map{width:100%;height:340px;border:1px solid var(--line);filter:grayscale(0);background:var(--line)}
+.map-wrap{position:relative}
+.map-wrap .area-tag{position:absolute;top:14px;left:14px;background:rgba(15,31,66,.9);color:#fff;font-size:12px;letter-spacing:.1em;text-transform:uppercase;padding:8px 14px;display:inline-flex;align-items:center;gap:8px}
+.map-wrap .area-tag svg{width:13px;height:13px;color:var(--copper-soft)}
+
+/* CTA band */
+.cta-band{background:var(--navy);color:#fff;padding:70px 0;text-align:center}
+.cta-band h2{font-size:clamp(30px,5.4vw,46px);max-width:20ch;margin:0 auto 14px}
+.cta-band h2 em{font-style:italic;color:var(--copper-soft)}
+.cta-band p{color:var(--muted-light);margin-bottom:32px}
+.cta-band .btn-copper:hover{background:#fff;color:var(--navy)}
+
+/* footer */
+footer.site{background:var(--navy-deep);color:var(--muted-light);padding:56px 0 110px}
+.footer-top{display:flex;flex-direction:column;gap:28px;align-items:flex-start;padding-bottom:34px;border-bottom:1px solid rgba(255,255,255,.12)}
+.footer-top img{max-height:44px;width:auto;height:auto}
+.footer-links{display:flex;flex-wrap:wrap;gap:8px 26px}
+.footer-links a{font-size:13.5px;letter-spacing:.04em;transition:color .2s}
+.footer-links a:hover{color:#fff}
+.footer-bottom{padding-top:26px;font-size:12.5px;display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between}
+
+/* FAB */
+.fab{position:fixed;right:18px;bottom:18px;z-index:70;width:58px;height:58px;border-radius:50%;background:#25d366;color:#fff;display:flex;align-items:center;justify-content:center;box-shadow:0 12px 30px -8px rgba(0,0,0,.4);transition:transform .25s ease}
+.fab:hover{transform:scale(1.07)}
+.fab svg{width:28px;height:28px}
+.fab::after{content:"";position:absolute;inset:0;border-radius:50%;border:2px solid #25d366;animation:pulse 2.4s ease-out infinite}
+@keyframes pulse{0%{transform:scale(1);opacity:.7}70%{transform:scale(1.45);opacity:0}100%{opacity:0}}
+
+/* reveal on scroll */
+.reveal{opacity:0;transform:translateY(26px);transition:opacity .8s ease,transform .8s ease}
+.reveal.visible{opacity:1;transform:none}
+.reveal.d1{transition-delay:.1s}.reveal.d2{transition-delay:.2s}.reveal.d3{transition-delay:.3s}
+
+@media(min-width:640px){
+  .review-grid{grid-template-columns:1fr 1fr}
+  .gallery-grid{grid-template-columns:1fr 1fr}
+  .trust-grid{grid-template-columns:repeat(4,1fr)}
+}
+@media(min-width:900px){
+  .menu-toggle{display:none}
+  nav.desktop{display:flex}
+  .hero{padding:96px 0 110px}
+  .hero-grid{grid-template-columns:1.05fr 1fr;gap:70px}
+  .hero-media .main{height:480px}
+  .hero-media .overlay-img{width:42%;height:190px;bottom:-52px}
+  .service-grid{grid-template-columns:1fr 1fr}
+  .about-grid{grid-template-columns:1fr 1.05fr;gap:70px}
+  .about-media img{height:520px}
+  .gallery-grid{grid-template-columns:repeat(3,1fr)}
+  .gallery-grid img{height:300px}
+  .review-grid{grid-template-columns:repeat(3,1fr)}
+  .contact-grid{grid-template-columns:1fr 1fr;gap:70px;align-items:start}
+  section{padding:104px 0}
+  footer.site{padding-bottom:56px}
+}
+@media(max-width:899px){
+  .menu-toggle{display:flex}
+}
+</style>
+<style data-starter-logo-fit>img[src*="starter-logo/logo-"]{object-fit:contain!important;object-position:left center}</style></head>
+<body>
+
+<header>
+  <div class="header-bar">
+    <a class="logo-link" href="#top" aria-label="MBA Plumbing and Gas Services — home">
+      <img src="starter-logo/logo-wide.png" alt="MBA Plumbing and Gas Services logo">
+    </a>
+    <nav class="desktop" aria-label="Primary">
+      <a href="#services">Services</a>
+      <a href="#about">About</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="header-actions">
+      <a class="btn header-call" href="tel:07500613320">
+        <i data-lucide="phone"></i>Call
+      </a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Open menu" aria-expanded="false">
+        <i data-lucide="menu"></i>
+      </button>
+    </div>
+  </div>
+  <nav class="mobile-nav" id="mobileNav" aria-label="Mobile">
+    <a href="#services">Services</a>
+    <a href="#about">About</a>
+    <a href="#reviews">Reviews</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div class="reveal">
+        <span class="kicker">Reading &amp; Berkshire</span>
+        <h1>24-Hour Emergency Boiler Repairs in Reading</h1>
+        <p class="lede">MBA Plumbing and Gas Services is run by Bash, a trusted local heating and plumbing engineer. Day-or-night call-outs, honest free estimates, and lasting repairs. No unnecessary upselling.</p>
+        <div class="hero-ctas">
+          <a class="btn btn-copper" href="tel:07500613320"><i data-lucide="phone"></i>Call Bash on 07500 613320</a>
+          <a class="btn btn-ghost" href="https://wa.me/447500613320" target="_blank" rel="noopener"><i data-lucide="message-circle"></i>WhatsApp Us</a>
+        </div>
+        <div class="hero-facts">
+          <span><i data-lucide="clock"></i>Open 24 hours, 7 days a week</span>
+          <span><i data-lucide="star"></i>4.9 stars · 170 Google reviews</span>
+          <span><i data-lucide="map-pin"></i>Serving Reading &amp; Berkshire</span>
+        </div>
+      </div>
+      <div class="hero-media reveal d1">
+        <img class="main" src="./images/image-customer-2c7fa14ea3.webp" alt="Heating engineer at work on a domestic boiler" loading="lazy" decoding="async" >
+        <img class="overlay-img" src="./images/image-customer-0ecd125065.webp" alt="Detail of professional plumbing work" loading="eager" fetchpriority="high" srcset="images/optimized/image-customer-0ecd125065.webp-480w.webp 480w, images/optimized/image-customer-0ecd125065.webp-960w.webp 960w" style="object-position: 50% 100% !important;">
+        <span class="hero-badge"><i data-lucide="flame"></i>24/7 Call-Outs</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Trust strip -->
+  <div class="trust">
+    <div class="wrap trust-grid">
+      <div class="trust-item reveal">
+        <strong>4.9<i data-lucide="star"></i></strong>
+        <span>Across 170 verified Google reviews</span>
+      </div>
+      <div class="trust-item reveal d1">
+        <strong>24/7</strong>
+        <span>Emergency call-outs, day and night</span>
+      </div>
+      <div class="trust-item reveal d2">
+        <strong>Free</strong>
+        <span>Honest estimates, no upselling</span>
+      </div>
+      <div class="trust-item reveal d3">
+        <strong>Local</strong>
+        <span>Reading and surrounding Berkshire areas</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Services -->
+  <section class="services" id="services">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="kicker">What we do</span>
+        <h2>Our plumbing and heating services.</h2>
+      </div>
+      <div class="service-grid">
+        <article class="service reveal">
+          <div class="icon"><i data-lucide="siren"></i></div>
+          <h3>24/7 Emergency Boiler &amp; Leak Call-Outs</h3>
+          <p>Rapid day-or-night response across Reading and Berkshire, when you need help most.</p>
+        </article>
+        <article class="service reveal d1">
+          <div class="icon"><i data-lucide="activity"></i></div>
+          <h3>Boiler Breakdown Diagnostics &amp; Repairs</h3>
+          <p>Fast fault-finding and lasting repairs, with common parts kept on hand.</p>
+        </article>
+        <article class="service reveal d2">
+          <div class="icon"><i data-lucide="flame"></i></div>
+          <h3>Central Heating &amp; Gas Services</h3>
+          <p>Radiator fixes, heating maintenance, and safe gas appliance work.</p>
+        </article>
+        <article class="service reveal d3">
+          <div class="icon"><i data-lucide="droplets"></i></div>
+          <h3>General Domestic Plumbing</h3>
+          <p>Honest, fair-priced plumbing repairs with free estimates. No small job turned away.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about">
+    <div class="wrap about-grid">
+      <div class="about-media reveal">
+        <img src="./images/image-customer-ade9dc6113.webp" alt="Bash, experienced heating and plumbing engineer, on site" loading="lazy" decoding="async" srcset="images/optimized/image-customer-ade9dc6113.webp-480w.webp 480w, images/optimized/image-customer-ade9dc6113.webp-960w.webp 960w" style="object-position: 50% 0% !important;">
+      </div>
+      <div class="about-copy reveal d1">
+        <span class="kicker">About us</span>
+        <h2>Meet Bash, your local heating and plumbing engineer.</h2>
+        <p>Serving Reading and Berkshire, MBA Plumbing and Gas Services has 4.9 stars across 170 verified Google reviews from real customers.</p>
+        <p>Bash is an experienced heating and plumbing specialist offering 24-hour emergency call-outs, boiler breakdown diagnostics, gas repairs, and free estimates without unnecessary upselling. If a repair will last, he'll tell you; if it won't, he'll say that too.</p>
+        <p class="about-sign">Bash<small>Owner, MBA Plumbing and Gas Services</small></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Gallery -->
+  <section class="gallery">
+    <div class="wrap gallery-grid">
+      <img class="reveal" src="./images/image-customer-1ab6b857d6.webp" alt="Boiler and heating installation work in progress" loading="lazy" decoding="async" srcset="images/optimized/image-customer-1ab6b857d6.webp-480w.webp 480w">
+      <img class="reveal d1" src="./images/image-customer-b45670c43b.webp" alt="Close-up of quality gas and plumbing engineering" loading="lazy" decoding="async" srcset="images/optimized/image-customer-b45670c43b.webp-480w.webp 480w">
+      <img class="reveal d2" src="./images/image-customer-c1f8114064.webp" alt="Domestic plumbing repair carried out to a high standard" loading="lazy" decoding="async" srcset="images/optimized/image-customer-c1f8114064.webp-480w.webp 480w">
+    </div>
+  </section>
+
+  <!-- Reviews -->
+  <section class="reviews" id="reviews">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="kicker">Verified reviews</span>
+        <h2>What Reading customers say.</h2>
+      </div>
+      <div class="rating-summary reveal">
+        <span class="score">4.9</span>
+        <span class="stars" aria-label="4.9 out of 5 stars">
+          <i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i>
+        </span>
+        <span>from 170 verified Google reviews</span>
+      </div>
+      <div class="review-grid">
+        <article class="review reveal">
+          <span class="stars"><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i></span>
+          <p>"Bash is great, honest and professional. He has helped me with quite a few boiler problems now. Always happy to help."</p>
+          <footer>Stidbold22</footer>
+        </article>
+        <article class="review reveal d1">
+          <span class="stars"><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i></span>
+          <p>"Bash is very helpful! He came to me very quickly and sorted my issue with great professionalism and kindness. His prices are very fair. Would highly recommend"</p>
+          <footer>Kelsey Thompson</footer>
+        </article>
+        <article class="review reveal d2">
+          <span class="stars"><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i></span>
+          <p>"Used MBA Plumbing for a leaking and faulty boiler. Bash was very professional and efficient. He found and resolved the issue and left me with a fully functioning boiler. Would definitely use again and recommend."</p>
+          <footer>Andy SP</footer>
+        </article>
+        <article class="review reveal">
+          <span class="stars"><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i></span>
+          <p>"Exceptional Service and Dedication I had been struggling to find a plumber to address a simple kitchen tap leak, despite being surrounded by numerous options. Many plumbers seemed too busy to even consider such a small job. After dozens of attempts with other plumbers, I was on the verge of giving up. However, my experience with Bash and his company completely changed my outlook. Despite their busy schedule, Bash listened to my problem and went out of his way to accommodate me. Despite his car breaking down, Bash ensured that someone from his team was dispatched to address my issue promptly. It was late and the road was closed near Sonning bridge, they took an alternative route just to ensure they could assist me promptly. Their willingness to go the extra mile truly impressed me.This level of commitment and reliability is truly remarkable and speaks volumes about the integrity of Bash and his company. In a world where customer service often falls short, Bash and his team exemplify what it means to prioritize client satisfaction. Their dedication and willingness to overcome obstacles set them apart from the rest. I not only recommend them but will also entrust any future home-related tasks to their capable hands. If you're looking for reliability, professionalism, and a team that genuinely cares about their customers, look no further than Bash and his company. They have earned my trust and loyalty through their exceptional service."</p>
+          <footer>Ann Konjengbam</footer>
+        </article>
+        <article class="review reveal d1">
+          <span class="stars"><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i></span>
+          <p>"Bash was recommended to me by family & came to my property as my kitchen sink was continuously backed up with water and was incredibly slow to drain, whilst initially we thought this would be a quick job, turned out to be slightly more complicated, Bash worked efficiently to fix the issue in addition he offered fantastic advice on how to avoid the issue occurring again in the future, his customer service was also spot on and made me feel at ease instantly. It's great to be recommended a fantastic company that I'll now use for all future plumbing needs (hopefully not too often!!) Thank you!"</p>
+          <footer>Charlotte Cracknell</footer>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA band -->
+  <section class="cta-band">
+    <div class="wrap reveal">
+      <h2>Boiler broken down? Call Bash, day or night.</h2>
+      <p>Call or WhatsApp for 24/7 emergency repairs or a free quote.</p>
+      <div class="hero-ctas" style="justify-content:center">
+        <a class="btn btn-copper" href="tel:07500613320"><i data-lucide="phone"></i>07500 613320</a>
+        <a class="btn btn-light" href="tel:01189545727"><i data-lucide="phone-call"></i>0118 954 5727</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact">
+    <div class="wrap contact-grid">
+      <div class="reveal">
+        <div class="section-head" style="margin-bottom:28px">
+          <span class="kicker">Get in touch</span>
+          <h2>Call or message Bash today.</h2>
+        </div>
+        <div class="contact-list">
+          <div class="contact-row">
+            <div class="icon"><i data-lucide="phone"></i></div>
+            <div>
+              <h3>Call, 24 hours a day</h3>
+              <a href="tel:07500613320">07500 613320</a>
+              <small>Alternatively: <a href="tel:01189545727">0118 954 5727</a></small>
+            </div>
+          </div>
+          <div class="contact-row">
+            <div class="icon"><i data-lucide="message-circle"></i></div>
+            <div>
+              <h3>WhatsApp</h3>
+              <a href="https://wa.me/447500613320" target="_blank" rel="noopener">Message Bash on WhatsApp</a>
+              <small>Send photos of the fault for a faster diagnosis</small>
+            </div>
+          </div>
+          <div class="contact-row">
+            <div class="icon"><i data-lucide="mail"></i></div>
+            <div>
+              <h3>Email</h3>
+              <a href="mailto:mba@mbaplumbing.co.uk">mba@mbaplumbing.co.uk</a>
+              <small>Free estimates, no obligation</small>
+            </div>
+          </div>
+          <div class="contact-row">
+            <div class="icon"><i data-lucide="clock"></i></div>
+            <div>
+              <h3>Hours</h3>
+              <p>Open 24 hours, 7 days a week</p>
+              <small>Serving Reading and surrounding Berkshire areas</small>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="map-wrap reveal d1">
+        <iframe class="map" title="MBA Plumbing and Gas Services — Reading, Berkshire area" src="https://www.google.com/maps/embed?origin=mfe&pb=!1m3!2m1!1sMBA+Plumbing+and+Gas+services+Reading+Berkshire!6i11" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+        <span class="area-tag"><i data-lucide="map-pin"></i>Serving Reading &amp; Berkshire</span>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="footer-top">
+      <img src="starter-logo/logo-wide-dark.png" alt="MBA Plumbing and Gas Services logo">
+      <div class="footer-links">
+        <a href="#services">Services</a>
+        <a href="#about">About</a>
+        <a href="#reviews">Reviews</a>
+        <a href="#contact">Contact</a>
+        <a href="tel:07500613320">07500 613320</a>
+        <a href="mailto:mba@mbaplumbing.co.uk">mba@mbaplumbing.co.uk</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>Serving Reading and surrounding Berkshire areas.</span>
+      <span>Open 24 hours, 7 days a week</span>
+    </div>
+  </div>
+</footer>
+
+<a class="fab" href="https://wa.me/447500613320" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+  <i data-lucide="message-circle"></i>
+</a>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Plumber",
+  "name": "MBA Plumbing and Gas Services",
+  "description": "24-hour emergency boiler repairs, gas heating and domestic plumbing. Serving Reading and surrounding Berkshire areas.",
+  "telephone": "07500 613320",
+  "email": "mba@mbaplumbing.co.uk",
+  "areaServed": "Reading and surrounding Berkshire areas",
+  "openingHoursSpecification": {
+    "@type": "OpeningHoursSpecification",
+    "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],
+    "opens": "00:00",
+    "closes": "23:59"
+  },
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": "4.9",
+    "reviewCount": "170"
+  }
+}
+</script>
+
+<script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
+<script>
+  lucide.createIcons();
+
+  // Mobile menu
+  const toggle = document.getElementById('menuToggle');
+  const mobileNav = document.getElementById('mobileNav');
+  toggle.addEventListener('click', () => {
+    const open = mobileNav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open);
+    toggle.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+    toggle.innerHTML = open ? '<i data-lucide="x"></i>' : '<i data-lucide="menu"></i>';
+    lucide.createIcons();
+  });
+  mobileNav.querySelectorAll('a').forEach(a => a.addEventListener('click', () => {
+    mobileNav.classList.remove('open');
+    toggle.setAttribute('aria-expanded', 'false');
+    toggle.setAttribute('aria-label', 'Open menu');
+    toggle.innerHTML = '<i data-lucide="menu"></i>';
+    lucide.createIcons();
+  }));
+
+  // Reveal on scroll
+  const io = new IntersectionObserver(entries => {
+    entries.forEach(e => {
+      if (e.isIntersecting) { e.target.classList.add('visible'); io.unobserve(e.target); }
+    });
+  }, { threshold: 0.12 });
+  document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+</script>
+<script>document.addEventListener('DOMContentLoaded', function () { if (window.lucide) lucide.createIcons(); });</script></body>
+</html>

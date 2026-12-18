@@ -1,0 +1,546 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Adams Tree Care | Tree Trimming &amp; Removal in Aurora &amp; Denver, CO</title>
+<meta name="description" content="Adams Tree Care: 4.9-star tree trimming, cottonwood & aspen removal, and shrub shaping across Aurora and Greater Denver. Call (303) 301-5230 for a free estimate.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,400;9..144,500;9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --pine:#1C3A2E;
+    --pine-deep:#132A21;
+    --slate:#45525C;
+    --slate-soft:#6B7780;
+    --ivory:#F7F4EC;
+    --ivory-warm:#EFEAE0;
+    --line:rgba(28,58,46,.14);
+    --gold:#B99A5B;
+    --radius:4px;
+    --serif:'Fraunces',Georgia,serif;
+    --sans:'Inter',system-ui,sans-serif;
+    --pad:clamp(20px,5vw,72px);
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{font-family:var(--sans);background:var(--ivory);color:var(--pine);line-height:1.65;font-size:16px;-webkit-font-smoothing:antialiased}
+  img{display:block;max-width:100%}
+  a{color:inherit;text-decoration:none}
+  ul{list-style:none}
+  .wrap{max-width:1240px;margin:0 auto;padding-left:var(--pad);padding-right:var(--pad)}
+  .eyebrow{font-family:var(--sans);font-size:11px;letter-spacing:.28em;text-transform:uppercase;font-weight:600;color:var(--gold);display:flex;align-items:center;gap:14px}
+  .eyebrow::before{content:"";width:34px;height:1px;background:var(--gold)}
+  .eyebrow.center{justify-content:center}
+  .eyebrow.center::after{content:"";width:34px;height:1px;background:var(--gold)}
+  h1,h2,h3{font-family:var(--serif);font-weight:400;line-height:1.12;letter-spacing:-.01em}
+  h1{font-size:clamp(2.5rem,8.5vw,4.9rem)}
+  h2{font-size:clamp(2rem,5.5vw,3.3rem)}
+  h3{font-size:clamp(1.3rem,3vw,1.6rem)}
+  .lede{color:var(--slate);font-size:clamp(1rem,1.6vw,1.125rem);max-width:52ch}
+  section{padding:clamp(72px,10vw,130px) 0}
+
+  /* ---------- reveal ---------- */
+  .reveal{opacity:0;transform:translateY(26px);transition:opacity .9s cubic-bezier(.22,.61,.36,1),transform .9s cubic-bezier(.22,.61,.36,1)}
+  .reveal.in{opacity:1;transform:none}
+  .d1{transition-delay:.08s}.d2{transition-delay:.16s}.d3{transition-delay:.24s}.d4{transition-delay:.32s}
+
+  /* ---------- header ---------- */
+  header{position:sticky;top:0;z-index:60;background:var(--ivory);border-bottom:1px solid var(--line)}
+  .hd{display:flex;align-items:center;justify-content:space-between;gap:16px;height:70px}
+  .hd-logo img{width:132px;height:auto}
+  nav.main{display:none}
+  nav.main a{font-size:13px;letter-spacing:.14em;text-transform:uppercase;font-weight:500;color:var(--slate);padding:8px 2px;border-bottom:1px solid transparent;transition:color .25s,border-color .25s}
+  nav.main a:hover{color:var(--pine);border-color:var(--gold)}
+  .hd-cta{display:flex;align-items:center;gap:14px}
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;font-family:var(--sans);font-weight:600;font-size:14px;letter-spacing:.08em;text-transform:uppercase;padding:15px 30px;border-radius:var(--radius);transition:background .25s,color .25s,transform .25s;cursor:pointer;border:0}
+  .btn i,.btn svg{width:17px;height:17px;flex:none}
+  .btn-pine{background:var(--pine);color:var(--ivory)}
+  .btn-pine:hover{background:var(--pine-deep);transform:translateY(-1px)}
+  .btn-ghost{background:transparent;color:var(--pine);border:1px solid var(--line)}
+  .btn-ghost:hover{border-color:var(--pine)}
+  .btn-ivory{background:var(--ivory);color:var(--pine)}
+  .btn-ivory:hover{background:#fff}
+  .hd .btn{padding:11px 22px;font-size:13px}
+  .burger{display:inline-flex;flex-direction:column;justify-content:center;gap:5px;width:44px;height:44px;align-items:center;background:transparent;border:1px solid var(--line);border-radius:var(--radius);cursor:pointer}
+  .burger span{display:block;width:18px;height:1.5px;background:var(--pine);transition:transform .3s,opacity .3s}
+  .burger.open span:nth-child(1){transform:translateY(6.5px) rotate(45deg)}
+  .burger.open span:nth-child(2){opacity:0}
+  .burger.open span:nth-child(3){transform:translateY(-6.5px) rotate(-45deg)}
+
+  .mobile-menu{position:fixed;inset:70px 0 auto 0;z-index:55;background:var(--ivory);border-bottom:1px solid var(--line);padding:28px var(--pad) 36px;transform:translateY(-110%);transition:transform .4s cubic-bezier(.22,.61,.36,1);box-shadow:0 24px 50px rgba(19,42,33,.14)}
+  .mobile-menu.open{transform:translateY(0)}
+  .mobile-menu a{display:flex;align-items:center;justify-content:space-between;padding:15px 0;border-bottom:1px solid var(--line);font-family:var(--serif);font-size:1.35rem;color:var(--pine)}
+  .mobile-menu a svg{width:16px;height:16px;color:var(--gold)}
+  .mobile-menu .btn{margin-top:24px;width:100%}
+
+  /* ---------- hero ---------- */
+  .hero{position:relative;background:var(--pine-deep);color:var(--ivory);overflow:hidden;min-height:92svh;display:flex;align-items:center}
+  .hero-img{position:absolute;inset:0}
+  .hero-img img{width:100%;height:100%;object-fit:cover;object-position:60% 40%}
+  .hero-img::after{content:"";position:absolute;inset:0;background:linear-gradient(100deg,rgba(19,42,33,.96) 0%,rgba(19,42,33,.86) 34%,rgba(19,42,33,.42) 62%,rgba(19,42,33,.18) 100%)}
+  .hero .wrap{position:relative;z-index:2;width:100%;padding-top:96px;padding-bottom:96px}
+  .hero .eyebrow{color:var(--gold)}
+  .hero h1{margin:26px 0 24px;color:#fff;max-width:14ch}
+  .hero h1 em{font-style:italic;font-weight:300;color:#C9D8CE}
+  .hero .lede{color:rgba(247,244,236,.82)}
+  .hero-actions{display:flex;flex-wrap:wrap;gap:14px;margin-top:40px}
+  .hero-rating{display:flex;align-items:center;gap:12px;margin-top:44px;padding-top:26px;border-top:1px solid rgba(247,244,236,.18);max-width:380px}
+  .stars{display:flex;gap:3px;color:var(--gold)}
+  .stars svg{width:15px;height:15px;fill:currentColor}
+  .hero-rating p{font-size:13px;color:rgba(247,244,236,.78);letter-spacing:.02em}
+  .hero-rating strong{color:#fff}
+
+  /* ---------- stats strip ---------- */
+  .strip{background:var(--pine);color:var(--ivory);padding:0}
+  .strip .wrap{display:grid;grid-template-columns:repeat(2,1fr);gap:1px;background:rgba(247,244,236,.14);padding-left:0;padding-right:0;max-width:none}
+  .strip div{background:var(--pine);padding:clamp(26px,4vw,40px) var(--pad);text-align:left}
+  .strip b{font-family:var(--serif);font-weight:400;font-size:clamp(1.7rem,3.4vw,2.4rem);display:block;line-height:1}
+  .strip span{font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:rgba(247,244,236,.6);display:block;margin-top:10px}
+  @media(min-width:900px){.strip .wrap{grid-template-columns:repeat(4,1fr)}}
+
+  /* ---------- about ---------- */
+  .about-grid{display:grid;gap:clamp(36px,6vw,80px);align-items:center}
+  @media(min-width:900px){.about-grid{grid-template-columns:7fr 5fr;gap:clamp(48px,7vw,110px)}}
+  .about-photos{position:relative}
+  .about-photos .ph-main{aspect-ratio:4/5;overflow:hidden;border-radius:var(--radius)}
+  .about-photos .ph-main img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s cubic-bezier(.22,.61,.36,1)}
+  .about-photos:hover .ph-main img{transform:scale(1.04)}
+  .about-photos .ph-small{position:absolute;bottom:-8%;right:-4%;width:52%;aspect-ratio:1/1;overflow:hidden;border-radius:var(--radius);border:6px solid var(--ivory);box-shadow:0 30px 60px rgba(19,42,33,.22)}
+  .about-photos .ph-small img{width:100%;height:100%;object-fit:cover}
+  .about-copy .eyebrow{margin-bottom:22px}
+  .about-copy h2{margin-bottom:24px}
+  .about-copy p{color:var(--slate);margin-bottom:18px}
+  .about-sign{margin-top:30px;display:flex;align-items:center;gap:16px}
+  .about-sign .rule{width:44px;height:1px;background:var(--gold)}
+  .about-sign p{font-family:var(--serif);font-style:italic;font-size:1.15rem;color:var(--pine);margin:0}
+
+  /* ---------- services ---------- */
+  .services{background:var(--ivory-warm)}
+  .services-head{display:flex;flex-direction:column;gap:22px;margin-bottom:clamp(44px,6vw,72px)}
+  .svc{border-top:1px solid var(--line);padding:clamp(26px,4vw,42px) 0;display:grid;gap:14px;transition:padding-left .35s}
+  .svc:hover{padding-left:14px}
+  .svc:last-child{border-bottom:1px solid var(--line)}
+  @media(min-width:900px){.svc{grid-template-columns:80px 1fr 1.2fr auto;align-items:center;gap:32px}}
+  .svc .num{font-family:var(--serif);font-style:italic;color:var(--gold);font-size:1.1rem}
+  .svc h3{display:flex;align-items:center;gap:14px}
+  .svc h3 svg{width:20px;height:20px;color:var(--pine);flex:none}
+  .svc p{color:var(--slate);font-size:.98rem;max-width:52ch}
+  .svc .svc-cta{display:none;font-size:12px;letter-spacing:.18em;text-transform:uppercase;font-weight:600;color:var(--pine);align-items:center;gap:8px;white-space:nowrap}
+  .svc .svc-cta svg{width:15px;height:15px;transition:transform .3s}
+  .svc:hover .svc-cta svg{transform:translateX(4px)}
+  @media(min-width:900px){.svc .svc-cta{display:inline-flex}}
+
+  /* ---------- gallery ---------- */
+  .gallery{padding:0}
+  .gallery .row{display:grid;grid-template-columns:1fr 1fr}
+  .gallery .row:first-child img{aspect-ratio:1/1}
+  .gallery .row:last-child{grid-template-columns:2fr 1fr}
+  .gallery figure{overflow:hidden;position:relative;margin:0}
+  .gallery img{width:100%;height:100%;object-fit:cover;transition:transform 1.4s cubic-bezier(.22,.61,.36,1)}
+  .gallery figure:hover img{transform:scale(1.05)}
+  @media(min-width:900px){
+    .gallery .row{grid-template-columns:repeat(3,1fr)}
+    .gallery .row img{aspect-ratio:4/3}
+  }
+
+  /* ---------- reviews ---------- */
+  .reviews{background:var(--pine-deep);color:var(--ivory)}
+  .reviews .eyebrow{color:var(--gold)}
+  .reviews-head{text-align:center;max-width:640px;margin:0 auto clamp(48px,7vw,80px)}
+  .reviews-head h2{color:#fff;margin-top:22px}
+  .reviews-head .lede{margin:20px auto 0;color:rgba(247,244,236,.7)}
+  .rev-grid{display:grid;gap:1px;background:rgba(247,244,236,.12)}
+  .rev{background:var(--pine-deep);padding:clamp(30px,4vw,44px) clamp(24px,3vw,40px);position:relative}
+  .rev .q{font-family:var(--serif);font-size:3rem;line-height:1;color:var(--gold);display:block;height:34px}
+  .rev p{color:rgba(247,244,236,.82);font-size:.98rem;margin:14px 0 26px}
+  .rev footer{display:flex;align-items:center;justify-content:space-between;gap:12px}
+  .rev footer b{font-weight:600;font-size:.9rem;letter-spacing:.04em}
+  .rev .stars svg{width:13px;height:13px}
+  @media(min-width:900px){.rev-grid{grid-template-columns:repeat(3,1fr)}}
+
+  /* ---------- contact ---------- */
+  .contact-grid{display:grid;gap:clamp(40px,6vw,80px);margin-top:clamp(40px,6vw,64px)}
+  @media(min-width:900px){.contact-grid{grid-template-columns:5fr 6fr;align-items:stretch}}
+  .c-item{display:flex;gap:20px;padding:22px 0;border-bottom:1px solid var(--line)}
+  .c-item:first-child{padding-top:0}
+  .c-item .ic{width:46px;height:46px;flex:none;border:1px solid var(--line);border-radius:50%;display:flex;align-items:center;justify-content:center;color:var(--pine)}
+  .c-item .ic svg{width:19px;height:19px}
+  .c-item h4{font-family:var(--sans);font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--slate-soft);font-weight:600;margin-bottom:6px}
+  .c-item p,.c-item a{color:var(--pine);font-size:1.02rem;font-weight:500}
+  .c-item a:hover{color:var(--gold)}
+  .c-item small{display:block;color:var(--slate-soft);font-weight:400;font-size:.85rem;margin-top:2px}
+  .contact-cta{margin-top:32px;display:flex;flex-wrap:wrap;gap:14px}
+  .map{border-radius:var(--radius);overflow:hidden;min-height:340px;border:1px solid var(--line)}
+  .map iframe{width:100%;height:100%;min-height:340px;border:0;filter:saturate(.9)}
+
+  /* ---------- footer ---------- */
+  footer.site{background:var(--pine-deep);color:rgba(247,244,236,.72);padding:clamp(56px,8vw,88px) 0 0}
+  .ft-top{display:grid;gap:44px;padding-bottom:52px;border-bottom:1px solid rgba(247,244,236,.12)}
+  @media(min-width:900px){.ft-top{grid-template-columns:1.4fr 1fr 1fr}}
+  .ft-word{font-family:var(--serif);font-size:1.9rem;color:#fff;line-height:1.2}
+  .ft-word em{font-style:italic;font-weight:300;color:var(--gold)}
+  .ft-top p{font-size:.94rem;margin-top:16px;max-width:38ch}
+  .ft-top h5{font-family:var(--sans);font-size:11px;letter-spacing:.24em;text-transform:uppercase;color:var(--gold);font-weight:600;margin-bottom:18px}
+  .ft-top ul li{margin-bottom:12px}
+  .ft-top ul a,.ft-top ul span{font-size:.94rem;transition:color .25s}
+  .ft-top ul a:hover{color:#fff}
+  .ft-bottom{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;padding:26px 0;font-size:12.5px;color:rgba(247,244,236,.5)}
+
+  /* ---------- floating buttons ---------- */
+  .float-stack{position:fixed;right:18px;bottom:18px;z-index:70;display:flex;flex-direction:column;gap:12px;align-items:flex-end}
+  .float-btn{width:52px;height:52px;border-radius:50%;display:flex;align-items:center;justify-content:center;box-shadow:0 12px 30px rgba(19,42,33,.3);transition:transform .25s,opacity .3s;cursor:pointer;border:0}
+  .float-btn:hover{transform:translateY(-3px)}
+  .float-btn svg{width:21px;height:21px}
+  .float-call{background:var(--pine);color:var(--ivory)}
+  .float-top{background:var(--ivory);color:var(--pine);border:1px solid var(--line);opacity:0;pointer-events:none}
+  .float-top.show{opacity:1;pointer-events:auto}
+
+  @media(min-width:900px){
+    .hd{height:84px}
+    .hd-logo img{width:172px;height:auto}
+    nav.main{display:flex;gap:34px}
+    .burger{display:none}
+  }
+</style>
+</head>
+<body>
+
+<!-- ======= HEADER ======= -->
+<header>
+  <div class="wrap hd">
+    <a href="#top" class="hd-logo" aria-label="Adams Tree Care — home">
+      <img src="images/logo-customer-d30648e717.png" alt="Adams Tree Care logo" width="295" height="112">
+    </a>
+    <nav class="main" aria-label="Primary">
+      <a href="#about">About</a>
+      <a href="#services">Services</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="hd-cta">
+      <a class="btn btn-pine" href="tel:+13033015230"><i data-lucide="phone"></i>Call</a>
+      <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<div class="mobile-menu" id="mobileMenu">
+  <a href="#about">About <i data-lucide="arrow-right"></i></a>
+  <a href="#services">Services <i data-lucide="arrow-right"></i></a>
+  <a href="#reviews">Reviews <i data-lucide="arrow-right"></i></a>
+  <a href="#contact">Contact <i data-lucide="arrow-right"></i></a>
+  <a class="btn btn-pine" href="tel:+13033015230"><i data-lucide="phone"></i>Call (303) 301-5230</a>
+</div>
+
+<!-- ======= HERO ======= -->
+<section class="hero" id="top">
+  <div class="hero-img" aria-hidden="true">
+    <img src="images/image-customer-6afd032c70.webp" alt="" loading="lazy" decoding="async" srcset="images/optimized/image-customer-6afd032c70.webp-480w.webp 480w, images/optimized/image-customer-6afd032c70.webp-960w.webp 960w">
+  </div>
+  <div class="wrap">
+    <p class="eyebrow reveal">Aurora &amp; Greater Denver, Colorado</p>
+    <h1 class="reveal d1">Tree Trimming &amp; Removal in Aurora &amp; Denver, CO</h1>
+    <p class="lede reveal d2">Tree trimming, tight-space cottonwood and aspen removal, and shrub shaping by Josh and his experienced crew. Fair prices, on-time arrivals, and full respect for your property.</p>
+    <div class="hero-actions reveal d3">
+      <a class="btn btn-pine btn-ivory" style="background:var(--ivory);color:var(--pine)" href="tel:+13033015230"><i data-lucide="phone"></i>Call (303) 301-5230</a>
+      <a class="btn btn-ghost" style="color:var(--ivory);border-color:rgba(247,244,236,.35)" href="#contact">Free Estimate</a>
+    </div>
+    <div class="hero-rating reveal d4">
+      <div class="stars" aria-hidden="true">
+        <i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i>
+      </div>
+      <p><strong>4.9 stars</strong> across 98 verified Google reviews</p>
+    </div>
+  </div>
+</section>
+
+<!-- ======= STATS ======= -->
+<div class="strip">
+  <div class="wrap">
+    <div class="reveal"><b>4.9</b><span>Google rating</span></div>
+    <div class="reveal d1"><b>98</b><span>Verified reviews</span></div>
+    <div class="reveal d2"><b>7 Days</b><span>Open every week</span></div>
+    <div class="reveal d3"><b>Free</b><span>Honest estimates</span></div>
+  </div>
+</div>
+
+<!-- ======= ABOUT ======= -->
+<section id="about">
+  <div class="wrap about-grid">
+    <div class="about-photos reveal">
+      <div class="ph-main">
+        <img src="images/image-customer-250abc6a02.webp" alt="Adams Tree Care crew working on a Denver-area tree" loading="lazy" decoding="async" srcset="images/optimized/image-customer-250abc6a02.webp-480w.webp 480w, images/optimized/image-customer-250abc6a02.webp-960w.webp 960w">
+      </div>
+      <div class="ph-small">
+        <img src="images/image-customer-62adff3ba3.webp" alt="Detail of careful tree trimming work" loading="lazy" decoding="async" srcset="images/optimized/image-customer-62adff3ba3.webp-480w.webp 480w">
+      </div>
+    </div>
+    <div class="about-copy">
+      <p class="eyebrow reveal">About Adams Tree Care</p>
+      <h2 class="reveal d1">Meet Josh and his Denver-area crew.</h2>
+      <p class="reveal d2">Adams Tree Care has earned 4.9 stars across 98 Google reviews for dependable tree trimming, tight-space removals next to fences and homes, dead aspen and cottonwood takedowns, and careful shrub shaping.</p>
+      <p class="reveal d2">Customers highlight fair pricing, punctual arrivals, and a crew that treats your property like their own, from the first quote to the final branch cleanup.</p>
+      <div class="about-sign reveal d3">
+        <span class="rule"></span>
+        <p>Josh and Crew, Owners</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ======= SERVICES ======= -->
+<section class="services" id="services">
+  <div class="wrap">
+    <div class="services-head">
+      <p class="eyebrow reveal">What we do</p>
+      <h2 class="reveal d1" style="max-width:18ch">Tree services for Aurora and Denver.</h2>
+    </div>
+    <div class="svc reveal">
+      <span class="num">01</span>
+      <h3><i data-lucide="scissors"></i>Tree Trimming &amp; Shaping</h3>
+      <p>Safety pruning, canopy thinning, and healthy tree feeding across Denver and Aurora.</p>
+      <a class="svc-cta" href="tel:+13033015230">Get an estimate <i data-lucide="arrow-right"></i></a>
+    </div>
+    <div class="svc reveal d1">
+      <span class="num">02</span>
+      <h3><i data-lucide="axe"></i>Close-Quarters Tree Removal</h3>
+      <p>Careful removal of large cottonwoods and dead aspens right beside fences and roofs.</p>
+      <a class="svc-cta" href="tel:+13033015230">Get an estimate <i data-lucide="arrow-right"></i></a>
+    </div>
+    <div class="svc reveal d2">
+      <span class="num">03</span>
+      <h3><i data-lucide="sprout"></i>Bush &amp; Shrub Care</h3>
+      <p>Clean trimming and shaping to open up your yard and let in more light.</p>
+      <a class="svc-cta" href="tel:+13033015230">Get an estimate <i data-lucide="arrow-right"></i></a>
+    </div>
+    <div class="svc reveal d3">
+      <span class="num">04</span>
+      <h3><i data-lucide="calendar-check"></i>7-Day Scheduling &amp; Fair Pricing</h3>
+      <p>Honest estimates, on-time crews, and thorough branch cleanup on every job.</p>
+      <a class="svc-cta" href="tel:+13033015230">Get an estimate <i data-lucide="arrow-right"></i></a>
+    </div>
+  </div>
+</section>
+
+<!-- ======= GALLERY ======= -->
+<section class="gallery">
+  <div class="row">
+    <figure class="reveal"><img src="images/image-customer-734a389c00.webp" alt="Tree canopy work by Adams Tree Care" loading="lazy" decoding="async" srcset="images/optimized/image-customer-734a389c00.webp-480w.webp 480w, images/optimized/image-customer-734a389c00.webp-960w.webp 960w" style="object-position: 50% 100% !important;"></figure>
+    <figure class="reveal d1"><img src="images/image-customer-04aa50e240.webp" alt="Trimmed and shaped trees in an Aurora yard" loading="lazy" decoding="async" srcset="images/optimized/image-customer-04aa50e240.webp-480w.webp 480w, images/optimized/image-customer-04aa50e240.webp-960w.webp 960w" style="object-position: 23% 50% !important;"></figure>
+    <figure class="reveal d2"><img src="images/image-customer-3a893e967c.webp" alt="Crew performing a close-quarters tree removal" loading="lazy" decoding="async" srcset="images/optimized/image-customer-3a893e967c.webp-480w.webp 480w, images/optimized/image-customer-3a893e967c.webp-960w.webp 960w" style="object-position: 62% 50% !important;"></figure>
+  </div>
+</section>
+
+<!-- ======= REVIEWS ======= -->
+<section class="reviews" id="reviews">
+  <div class="wrap">
+    <div class="reviews-head">
+      <p class="eyebrow center reveal">What customers say</p>
+      <h2 class="reveal d1">4.9 stars from 98 Google reviews.</h2>
+      <p class="lede reveal d2">What Aurora and Denver homeowners say after Josh and the crew finish the job.</p>
+    </div>
+    <div class="rev-grid">
+      <article class="rev reveal">
+        <span class="q" aria-hidden="true">&ldquo;</span>
+        <p>Josh and his team did an incredible job at the most affordable prices around! He removed a massive cottonwood next to a fence without any damage. He and his team were very respectful of the property and did a great job cleaning up. Super impressed and will call again!</p>
+        <footer>
+          <b>Akzorz</b>
+          <span class="stars" aria-label="5 stars"><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i></span>
+        </footer>
+      </article>
+      <article class="rev reveal d1">
+        <span class="q" aria-hidden="true">&ldquo;</span>
+        <p>Josh did exceptional work on the massive tree in my backyard. It was way overgrown and thick, and he trimmed it up quite a bit! He made sure to leave the canopy so it still provides the same amount of shade as before but is healthier. He was professional and came out to give me the quote prior to his visit to trim the tree. I was honestly very impressed with how quickly his team did the work, too! I will definitely be using his services again in the future.</p>
+        <footer>
+          <b>Audrey Gillies</b>
+          <span class="stars" aria-label="5 stars"><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i></span>
+        </footer>
+      </article>
+      <article class="rev reveal d2">
+        <span class="q" aria-hidden="true">&ldquo;</span>
+        <p>Adams Tree Care did an excellent job at my house. I had a cottonwood and another tree trimmed up for safety, a dead aspen removed, and bushes trimmed. The guys were prompt, thorough, and cleaned it all up nicely. I am happy with the service done at my home. Thank you Adams Tree Care!</p>
+        <footer>
+          <b>Shelly V</b>
+          <span class="stars" aria-label="5 stars"><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i></span>
+        </footer>
+      </article>
+      <article class="rev reveal">
+        <span class="q" aria-hidden="true">&ldquo;</span>
+        <p>Josh and his crew did an amazing job! I did not realize how important it was to get your trees trimmed, shaped and fed! If your looking for a good arborist, call Josh. He and his crew were here on time and got the job done!</p>
+        <footer>
+          <b>Heather Maddalena</b>
+          <span class="stars" aria-label="5 stars"><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i></span>
+        </footer>
+      </article>
+      <article class="rev reveal d1">
+        <span class="q" aria-hidden="true">&ldquo;</span>
+        <p>I recommend Adam’s Tree Care for any tree trimming and maintenance you might need. Josh and his team were extremely professional, showing up on time and communicating everything that needed to be done. I will continue to use them in the future.</p>
+        <footer>
+          <b>Zachary Alexander</b>
+          <span class="stars" aria-label="5 stars"><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i></span>
+        </footer>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ======= CONTACT ======= -->
+<section id="contact">
+  <div class="wrap">
+    <p class="eyebrow reveal">Get in touch</p>
+    <h2 class="reveal d1" style="max-width:20ch;margin-top:22px">Free estimates for Aurora &amp; Denver.</h2>
+    <div class="contact-grid">
+      <div class="reveal d2">
+        <div class="c-item">
+          <span class="ic"><i data-lucide="phone"></i></span>
+          <div>
+            <h4>Call or text</h4>
+            <a href="tel:+13033015230">(303) 301-5230</a>
+            <small>Answered 7 days a week</small>
+          </div>
+        </div>
+        <div class="c-item">
+          <span class="ic"><i data-lucide="mail"></i></span>
+          <div>
+            <h4>Email</h4>
+            <a href="mailto:josh@adamstreecarecolorado.com">josh@adamstreecarecolorado.com</a>
+          </div>
+        </div>
+        <div class="c-item">
+          <span class="ic"><i data-lucide="map-pin"></i></span>
+          <div>
+            <h4>Visit</h4>
+            <p>2430 S Oswego St, Aurora, CO 80014</p>
+            <small>Serving Aurora &amp; Greater Denver</small>
+          </div>
+        </div>
+        <div class="c-item">
+          <span class="ic"><i data-lucide="clock"></i></span>
+          <div>
+            <h4>Hours</h4>
+            <p>Monday to Sunday, 8:00 AM – 8:00 PM</p>
+          </div>
+        </div>
+        <div class="contact-cta">
+          <a class="btn btn-pine" href="tel:+13033015230"><i data-lucide="phone"></i>Call (303) 301-5230</a>
+          <a class="btn btn-ghost" href="mailto:josh@adamstreecarecolorado.com"><i data-lucide="mail"></i>Email Josh</a>
+        </div>
+      </div>
+      <div class="map reveal d3">
+        <iframe title="Adams Tree Care — 2430 S Oswego St, Aurora, CO 80014" src="https://www.google.com/maps/embed?origin=mfe&pb=!1m2!2m1!1s2430+S+Oswego+St%2C+Aurora%2C+CO+80014" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ======= FOOTER ======= -->
+<footer class="site">
+  <div class="wrap">
+    <div class="ft-top">
+      <div>
+        <p class="ft-word">Adams Tree Care <em>Colorado</em></p>
+        <p>Dependable tree trimming, close-quarters removals, and shrub care, rated 4.9 stars across 98 verified Google reviews. Serving Aurora &amp; Greater Denver.</p>
+      </div>
+      <div>
+        <h5>Explore</h5>
+        <ul>
+          <li><a href="#about">About</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#reviews">Reviews</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h5>Contact</h5>
+        <ul>
+          <li><a href="tel:+13033015230">(303) 301-5230</a></li>
+          <li><a href="mailto:josh@adamstreecarecolorado.com">josh@adamstreecarecolorado.com</a></li>
+          <li><span>2430 S Oswego St, Aurora, CO 80014</span></li>
+          <li><span>Mon–Sun, 8:00 AM – 8:00 PM</span></li>
+        </ul>
+      </div>
+    </div>
+    <div class="ft-bottom">
+      <span>&copy; <span id="year"></span> Adams Tree Care. All rights reserved.</span>
+      <span>Aurora &amp; Greater Denver, Colorado</span>
+    </div>
+  </div>
+</footer>
+
+<!-- ======= FLOATING BUTTONS ======= -->
+<div class="float-stack">
+  <button class="float-btn float-top" id="toTop" aria-label="Back to top"><i data-lucide="arrow-up"></i></button>
+  <a class="float-btn float-call" href="tel:+13033015230" aria-label="Call Adams Tree Care"><i data-lucide="phone"></i></a>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "name": "Adams Tree Care",
+  "telephone": "+1-303-301-5230",
+  "email": "josh@adamstreecarecolorado.com",
+  "url": "https://adamstreecarecolorado.com",
+  "image": "images/logo-customer-d30648e717.png",
+  "priceRange": "$$",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "2430 S Oswego St",
+    "addressLocality": "Aurora",
+    "addressRegion": "CO",
+    "postalCode": "80014",
+    "addressCountry": "US"
+  },
+  "areaServed": ["Aurora, CO", "Greater Denver, CO"],
+  "openingHours": "Mo-Su 08:00-20:00",
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": "4.9",
+    "reviewCount": "98"
+  }
+}
+</script>
+
+<script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
+<script>
+  if (window.lucide) lucide.createIcons();
+
+  // Mobile menu
+  var burger = document.getElementById('burger');
+  var menu = document.getElementById('mobileMenu');
+  function closeMenu(){
+    menu.classList.remove('open');
+    burger.classList.remove('open');
+    burger.setAttribute('aria-expanded','false');
+  }
+  burger.addEventListener('click', function(){
+    var open = menu.classList.toggle('open');
+    burger.classList.toggle('open', open);
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  menu.querySelectorAll('a').forEach(function(a){ a.addEventListener('click', closeMenu); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') closeMenu(); });
+
+  // Scroll reveal
+  var io = new IntersectionObserver(function(entries){
+    entries.forEach(function(en){
+      if(en.isIntersecting){ en.target.classList.add('in'); io.unobserve(en.target); }
+    });
+  }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+  document.querySelectorAll('.reveal').forEach(function(el){ io.observe(el); });
+
+  // Back to top
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 600);
+  }, { passive: true });
+  toTop.addEventListener('click', function(){ window.scrollTo({ top: 0, behavior: 'smooth' }); });
+
+  document.getElementById('year').textContent = new Date().getFullYear();
+</script>
+<script>document.addEventListener('DOMContentLoaded', function () { if (window.lucide) lucide.createIcons(); });</script></body>
+</html>

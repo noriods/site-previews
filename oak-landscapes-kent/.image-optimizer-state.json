@@ -1,0 +1,688 @@
+{
+  "schema_version": 1,
+  "status": "ok",
+  "source_html": "index.generated.html",
+  "output_html": "index.html",
+  "source_sha256": "976c850b1c6cde7fa871b6bee34cf7a6d9e8086f175373c4a37e465972dcf674",
+  "output_sha256": "71ee56a0f44ec2599618e6f4cadd7b1f7fd5ed12d4d09a5c72fcb62dde5f8030",
+  "totals": {
+    "files_scanned": 18,
+    "files_optimized": 15,
+    "files_skipped": 3,
+    "original_bytes": 3245749,
+    "optimized_bytes": 2799969,
+    "saved_bytes": 445780
+  },
+  "assets": [
+    {
+      "path": "assets/brand-icons/facebook.svg",
+      "type": "svg",
+      "status": "optimized",
+      "original_bytes": 563,
+      "optimized_bytes": 524,
+      "width": null,
+      "height": null,
+      "variants": [],
+      "sha256": "c3d088e9dbd709c815c873bd82afd50574a2d2471d9e83afee0ab38ef9f999af"
+    },
+    {
+      "path": "assets/brand-icons/google-maps.svg",
+      "type": "svg",
+      "status": "optimized",
+      "original_bytes": 1045,
+      "optimized_bytes": 943,
+      "width": null,
+      "height": null,
+      "variants": [],
+      "sha256": "754fe15f209b0b58d003f9999dd7a550ce69417106e9e383123cacd9da92b520"
+    },
+    {
+      "path": "assets/brand-icons/instagram.svg",
+      "type": "svg",
+      "status": "optimized",
+      "original_bytes": 2122,
+      "optimized_bytes": 1647,
+      "width": null,
+      "height": null,
+      "variants": [],
+      "sha256": "0b620687f0511a81282706902d56291fe967345a109edd609c2d25ec4ea90abe"
+    },
+    {
+      "path": "assets/brand-icons/linkedin.svg",
+      "type": "svg",
+      "status": "optimized",
+      "original_bytes": 1132,
+      "optimized_bytes": 613,
+      "width": null,
+      "height": null,
+      "variants": [],
+      "sha256": "0e453e6c301cd98abbf3df5e6b9e51ec4d015c86814665947bd561a6e1253406"
+    },
+    {
+      "path": "assets/brand-icons/telegram.svg",
+      "type": "svg",
+      "status": "optimized",
+      "original_bytes": 763,
+      "optimized_bytes": 690,
+      "width": null,
+      "height": null,
+      "variants": [],
+      "sha256": "28fb715590f3aced7fe9c9633d364daea4ad7690cfee0db01c2bfae952822052"
+    },
+    {
+      "path": "assets/brand-icons/tiktok.svg",
+      "type": "svg",
+      "status": "optimized",
+      "original_bytes": 728,
+      "optimized_bytes": 715,
+      "width": null,
+      "height": null,
+      "variants": [],
+      "sha256": "079fd7dd0c5b87a2f93810272b0e815c33e7f57d047c53947fd655ba3c681f79"
+    },
+    {
+      "path": "assets/brand-icons/whatsapp.svg",
+      "type": "svg",
+      "status": "optimized",
+      "original_bytes": 1321,
+      "optimized_bytes": 824,
+      "width": null,
+      "height": null,
+      "variants": [],
+      "sha256": "7ad844191d3479dcb74c1c52a763d317aca24e3b771c72c63742213bb6086f09"
+    },
+    {
+      "path": "assets/brand-icons/x.svg",
+      "type": "svg",
+      "status": "optimized",
+      "original_bytes": 320,
+      "optimized_bytes": 308,
+      "width": null,
+      "height": null,
+      "variants": [],
+      "sha256": "3884406a4e29701fec65f5789b72279cf78f8927349a5f482c97e3b57e591011"
+    },
+    {
+      "path": "assets/brand-icons/youtube.svg",
+      "type": "svg",
+      "status": "optimized",
+      "original_bytes": 480,
+      "optimized_bytes": 446,
+      "width": null,
+      "height": null,
+      "variants": [],
+      "sha256": "5d51ab7f86626e11f61880c5e33707be65132388cf79ec922060dd6e139a9c16"
+    },
+    {
+      "path": "images/image-customer-4f7ca49435.webp",
+      "type": "raster",
+      "status": "optimized",
+      "original_bytes": 596572,
+      "optimized_bytes": 506190,
+      "width": 1120,
+      "height": 1400,
+      "variants": [
+        {
+          "path": "images/optimized/image-customer-4f7ca49435.webp-480w.webp",
+          "width": 480,
+          "height": 600,
+          "bytes": 94896,
+          "sha256": "3a3700be92488a5d829d67e54997bdac63507b2ff1d1ef883f2330126c7ea95d"
+        },
+        {
+          "path": "images/optimized/image-customer-4f7ca49435.webp-960w.webp",
+          "width": 960,
+          "height": 1200,
+          "bytes": 324282,
+          "sha256": "b6962cc1f0b39d19e1aaf029efbe68376264ecc616ea345b609b44c20984de1e"
+        }
+      ],
+      "sha256": "50af66443a0ee284472a2f0a8fb36b2ee3a0283a4cc1ae2a5a1dd9575ff2548c"
+    },
+    {
+      "path": "images/image-customer-5ad1f443ca.webp",
+      "type": "raster",
+      "status": "optimized",
+      "original_bytes": 289080,
+      "optimized_bytes": 244898,
+      "width": 1200,
+      "height": 675,
+      "variants": [
+        {
+          "path": "images/optimized/image-customer-5ad1f443ca.webp-480w.webp",
+          "width": 480,
+          "height": 270,
+          "bytes": 35734,
+          "sha256": "09034a2a62d3d9ecca317b0dc0b17b41aba46f9859d08bc6b900b01b0584b236"
+        },
+        {
+          "path": "images/optimized/image-customer-5ad1f443ca.webp-960w.webp",
+          "width": 960,
+          "height": 540,
+          "bytes": 132526,
+          "sha256": "0b973754875335f0ec9b083d150dcfcb10d7876272ca0a2dd2b44e39c4abe32e"
+        }
+      ],
+      "sha256": "c9a666c240c75c444d0fb39cfd9b1d510a65237df2f91d89e1de152464ba9667"
+    },
+    {
+      "path": "images/image-customer-6ab662143c.webp",
+      "type": "raster",
+      "status": "optimized",
+      "original_bytes": 394530,
+      "optimized_bytes": 325162,
+      "width": 1050,
+      "height": 1400,
+      "variants": [
+        {
+          "path": "images/optimized/image-customer-6ab662143c.webp-480w.webp",
+          "width": 480,
+          "height": 640,
+          "bytes": 57836,
+          "sha256": "01d64e57826ee96dc183a8ff8e50d0f72609b52d63b82c8dfa13da57bfa0ef5e"
+        },
+        {
+          "path": "images/optimized/image-customer-6ab662143c.webp-960w.webp",
+          "width": 960,
+          "height": 1280,
+          "bytes": 222310,
+          "sha256": "b86534c85cee707bc750a5365b05a88083cc58120890bf75bbacb7fcaa717f83"
+        }
+      ],
+      "sha256": "7dee5a536c8101f9563a6ee95db903e3fa923e9e1e2d84ec850d623acb0c7c9e"
+    },
+    {
+      "path": "images/image-customer-8ffa38a169.webp",
+      "type": "raster",
+      "status": "optimized",
+      "original_bytes": 617938,
+      "optimized_bytes": 525538,
+      "width": 1050,
+      "height": 1400,
+      "variants": [
+        {
+          "path": "images/optimized/image-customer-8ffa38a169.webp-480w.webp",
+          "width": 480,
+          "height": 640,
+          "bytes": 110978,
+          "sha256": "f2dd9a3b73b43ac1b5fe8908f9094908979411a9707f1665ad325a24bdf8c4c7"
+        },
+        {
+          "path": "images/optimized/image-customer-8ffa38a169.webp-960w.webp",
+          "width": 960,
+          "height": 1280,
+          "bytes": 366320,
+          "sha256": "98b68a9c6c0c903810bde8af2390d831edbcecfafc39e95388f1a589270af8c8"
+        }
+      ],
+      "sha256": "2cab9c92ca51ce760f7a851010fc43897781af833984cf2a85a113bb8001fe4e"
+    },
+    {
+      "path": "images/image-customer-9c87fd58b0.webp",
+      "type": "raster",
+      "status": "optimized",
+      "original_bytes": 327232,
+      "optimized_bytes": 270018,
+      "width": 1200,
+      "height": 900,
+      "variants": [
+        {
+          "path": "images/optimized/image-customer-9c87fd58b0.webp-480w.webp",
+          "width": 480,
+          "height": 360,
+          "bytes": 36056,
+          "sha256": "4b546284cef1504be2aa6ef68aa23fb5bc33cf72ad369b6eb04c354e37dd4c6b"
+        },
+        {
+          "path": "images/optimized/image-customer-9c87fd58b0.webp-960w.webp",
+          "width": 960,
+          "height": 720,
+          "bytes": 130578,
+          "sha256": "1f98b034da5fbf691f54e7db7ea4a9cc7c297d1db64ed885b11f3acd81d8fa1e"
+        }
+      ],
+      "sha256": "dc2fb8315d098d8dafa7b8ae41fc1eb7c8ffd8b1b35a0158601c6410757801fe"
+    },
+    {
+      "path": "images/image-customer-d6b88e6e02.webp",
+      "type": "raster",
+      "status": "optimized",
+      "original_bytes": 529792,
+      "optimized_bytes": 439322,
+      "width": 1050,
+      "height": 1400,
+      "variants": [
+        {
+          "path": "images/optimized/image-customer-d6b88e6e02.webp-480w.webp",
+          "width": 480,
+          "height": 640,
+          "bytes": 83822,
+          "sha256": "ced8b8ddad5ad104851f35f39b1f9414f1df9356b2f033dcb40a2b183723f605"
+        },
+        {
+          "path": "images/optimized/image-customer-d6b88e6e02.webp-960w.webp",
+          "width": 960,
+          "height": 1280,
+          "bytes": 302216,
+          "sha256": "6b582293418cc0bfbecc102759acccee6729a46e76888e2177c14072f6733092"
+        }
+      ],
+      "sha256": "a33c35525f03cef5dff97f780cbe7cec00a5fbec936c219385ebb896da83d722"
+    },
+    {
+      "path": "index.html",
+      "type": "inline-svg",
+      "status": "optimized",
+      "original_bytes": 295,
+      "optimized_bytes": 218,
+      "width": null,
+      "height": null,
+      "variants": []
+    },
+    {
+      "path": "index.html",
+      "type": "inline-svg",
+      "status": "optimized",
+      "original_bytes": 258,
+      "optimized_bytes": 216,
+      "width": null,
+      "height": null,
+      "variants": []
+    },
+    {
+      "path": "index.html",
+      "type": "inline-svg",
+      "status": "optimized",
+      "original_bytes": 178,
+      "optimized_bytes": 173,
+      "width": null,
+      "height": null,
+      "variants": []
+    },
+    {
+      "path": "index.html",
+      "type": "inline-svg",
+      "status": "optimized",
+      "original_bytes": 178,
+      "optimized_bytes": 173,
+      "width": null,
+      "height": null,
+      "variants": []
+    },
+    {
+      "path": "index.html",
+      "type": "inline-svg",
+      "status": "optimized",
+      "original_bytes": 178,
+      "optimized_bytes": 173,
+      "width": null,
+      "height": null,
+      "variants": []
+    },
+    {
+      "path": "index.html",
+      "type": "inline-svg",
+      "status": "optimized",
+      "original_bytes": 178,
+      "optimized_bytes": 173,
+      "width": null,
+      "height": null,
+      "variants": []
+    },
+    {
+      "path": "index.html",
+      "type": "inline-svg",
+      "status": "optimized",
+      "original_bytes": 178,
+      "optimized_bytes": 173,
+      "width": null,
+      "height": null,
+      "variants": []
+    },
+    {
+      "path": "index.html",
+      "type": "inline-svg",
+      "status": "optimized",
+      "original_bytes": 158,
+      "optimized_bytes": 153,
+      "width": null,
+      "height": null,
+      "variants": []
+    },
+    {
+      "path": "index.html",
+      "type": "inline-svg",
+      "status": "optimized",
+      "original_bytes": 158,
+      "optimized_bytes": 153,
+      "width": null,
+      "height": null,
+      "variants": []
+    },
+    {
+      "path": "index.html",
+      "type": "inline-svg",
+      "status": "optimized",
+      "original_bytes": 158,
+      "optimized_bytes": 153,
+      "width": null,
+      "height": null,
+      "variants": []
+    },
+    {
+      "path": "index.html",
+      "type": "inline-svg",
+      "status": "optimized",
+      "original_bytes": 158,
+      "optimized_bytes": 153,
+      "width": null,
+      "height": null,
+      "variants": []
+    },
+    {
+      "path": "index.html",
+      "type": "inline-svg",
+      "status": "optimized",
+      "original_bytes": 158,
+      "optimized_bytes": 153,
+      "width": null,
+      "height": null,
+      "variants": []
+    },
+    {
+      "path": "index.html",
+      "type": "inline-svg",
+      "status": "optimized",
+      "original_bytes": 158,
+      "optimized_bytes": 153,
+      "width": null,
+      "height": null,
+      "variants": []
+    },
+    {
+      "path": "index.html",
+      "type": "inline-svg",
+      "status": "optimized",
+      "original_bytes": 158,
+      "optimized_bytes": 153,
+      "width": null,
+      "height": null,
+      "variants": []
+    },
+    {
+      "path": "index.html",
+      "type": "inline-svg",
+      "status": "optimized",
+      "original_bytes": 158,
+      "optimized_bytes": 153,
+      "width": null,
+      "height": null,
+      "variants": []
+    },
+    {
+      "path": "index.html",
+      "type": "inline-svg",
+      "status": "optimized",
+      "original_bytes": 158,
+      "optimized_bytes": 153,
+      "width": null,
+      "height": null,
+      "variants": []
+    },
+    {
+      "path": "index.html",
+      "type": "inline-svg",
+      "status": "optimized",
+      "original_bytes": 158,
+      "optimized_bytes": 153,
+      "width": null,
+      "height": null,
+      "variants": []
+    },
+    {
+      "path": "index.html",
+      "type": "inline-svg",
+      "status": "optimized",
+      "original_bytes": 158,
+      "optimized_bytes": 153,
+      "width": null,
+      "height": null,
+      "variants": []
+    },
+    {
+      "path": "index.html",
+      "type": "inline-svg",
+      "status": "optimized",
+      "original_bytes": 158,
+      "optimized_bytes": 153,
+      "width": null,
+      "height": null,
+      "variants": []
+    },
+    {
+      "path": "index.html",
+      "type": "inline-svg",
+      "status": "optimized",
+      "original_bytes": 158,
+      "optimized_bytes": 153,
+      "width": null,
+      "height": null,
+      "variants": []
+    },
+    {
+      "path": "index.html",
+      "type": "inline-svg",
+      "status": "optimized",
+      "original_bytes": 158,
+      "optimized_bytes": 153,
+      "width": null,
+      "height": null,
+      "variants": []
+    },
+    {
+      "path": "index.html",
+      "type": "inline-svg",
+      "status": "optimized",
+      "original_bytes": 158,
+      "optimized_bytes": 153,
+      "width": null,
+      "height": null,
+      "variants": []
+    },
+    {
+      "path": "index.html",
+      "type": "inline-svg",
+      "status": "optimized",
+      "original_bytes": 158,
+      "optimized_bytes": 153,
+      "width": null,
+      "height": null,
+      "variants": []
+    },
+    {
+      "path": "index.html",
+      "type": "inline-svg",
+      "status": "optimized",
+      "original_bytes": 158,
+      "optimized_bytes": 153,
+      "width": null,
+      "height": null,
+      "variants": []
+    },
+    {
+      "path": "index.html",
+      "type": "inline-svg",
+      "status": "optimized",
+      "original_bytes": 158,
+      "optimized_bytes": 153,
+      "width": null,
+      "height": null,
+      "variants": []
+    },
+    {
+      "path": "index.html",
+      "type": "inline-svg",
+      "status": "optimized",
+      "original_bytes": 158,
+      "optimized_bytes": 153,
+      "width": null,
+      "height": null,
+      "variants": []
+    },
+    {
+      "path": "index.html",
+      "type": "inline-svg",
+      "status": "optimized",
+      "original_bytes": 158,
+      "optimized_bytes": 153,
+      "width": null,
+      "height": null,
+      "variants": []
+    },
+    {
+      "path": "index.html",
+      "type": "inline-svg",
+      "status": "optimized",
+      "original_bytes": 158,
+      "optimized_bytes": 153,
+      "width": null,
+      "height": null,
+      "variants": []
+    },
+    {
+      "path": "index.html",
+      "type": "inline-svg",
+      "status": "optimized",
+      "original_bytes": 158,
+      "optimized_bytes": 153,
+      "width": null,
+      "height": null,
+      "variants": []
+    },
+    {
+      "path": "index.html",
+      "type": "inline-svg",
+      "status": "optimized",
+      "original_bytes": 158,
+      "optimized_bytes": 153,
+      "width": null,
+      "height": null,
+      "variants": []
+    },
+    {
+      "path": "index.html",
+      "type": "inline-svg",
+      "status": "optimized",
+      "original_bytes": 158,
+      "optimized_bytes": 153,
+      "width": null,
+      "height": null,
+      "variants": []
+    },
+    {
+      "path": "index.html",
+      "type": "inline-svg",
+      "status": "optimized",
+      "original_bytes": 158,
+      "optimized_bytes": 153,
+      "width": null,
+      "height": null,
+      "variants": []
+    },
+    {
+      "path": "index.html",
+      "type": "inline-svg",
+      "status": "optimized",
+      "original_bytes": 158,
+      "optimized_bytes": 153,
+      "width": null,
+      "height": null,
+      "variants": []
+    },
+    {
+      "path": "index.html",
+      "type": "inline-svg",
+      "status": "optimized",
+      "original_bytes": 158,
+      "optimized_bytes": 153,
+      "width": null,
+      "height": null,
+      "variants": []
+    },
+    {
+      "path": "index.html",
+      "type": "inline-svg",
+      "status": "optimized",
+      "original_bytes": 158,
+      "optimized_bytes": 153,
+      "width": null,
+      "height": null,
+      "variants": []
+    },
+    {
+      "path": "index.html",
+      "type": "inline-svg",
+      "status": "optimized",
+      "original_bytes": 158,
+      "optimized_bytes": 153,
+      "width": null,
+      "height": null,
+      "variants": []
+    },
+    {
+      "path": "index.html",
+      "type": "inline-svg",
+      "status": "optimized",
+      "original_bytes": 158,
+      "optimized_bytes": 153,
+      "width": null,
+      "height": null,
+      "variants": []
+    },
+    {
+      "path": "index.html",
+      "type": "inline-svg",
+      "status": "optimized",
+      "original_bytes": 1208,
+      "optimized_bytes": 1172,
+      "width": null,
+      "height": null,
+      "variants": []
+    },
+    {
+      "path": "starter-logo/logo-square.png",
+      "type": "raster",
+      "status": "preserved",
+      "original_bytes": 63814,
+      "optimized_bytes": 63814,
+      "width": 210,
+      "height": 210,
+      "variants": [],
+      "sha256": "ed475e7956d3f435b3a4163bf016a60baf3c39e29682ab7e2bd308db8ee76e29"
+    },
+    {
+      "path": "starter-logo/logo-wide-dark.png",
+      "type": "raster",
+      "status": "preserved",
+      "original_bytes": 143590,
+      "optimized_bytes": 143590,
+      "width": 1156,
+      "height": 190,
+      "variants": [],
+      "sha256": "faa726bb9747d8e5c930580bad2d581ca9ade1c6859fa76d73cc04bac433742d"
+    },
+    {
+      "path": "starter-logo/logo-wide.png",
+      "type": "raster",
+      "status": "preserved",
+      "original_bytes": 274727,
+      "optimized_bytes": 274727,
+      "width": 1154,
+      "height": 193,
+      "variants": [],
+      "sha256": "6248394e9822e1af13b82a2a8ae8de306cf74bd968441e2eb85e7cd65879a501"
+    }
+  ],
+  "warnings": [],
+  "errors": []
+}

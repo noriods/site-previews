@@ -1,0 +1,300 @@
+{
+  "schema_version": 1,
+  "status": "ok",
+  "source_html": "index.generated.html",
+  "output_html": "index.html",
+  "source_sha256": "e666f8f55b24a48fe234da07c5da9ea10150b6c217f4ceeeff66755215673c9f",
+  "output_sha256": "d5c6a74ea201677248fbaca3a38745169a214e0907f462d88a7de5bd19e0337c",
+  "totals": {
+    "files_scanned": 17,
+    "files_optimized": 15,
+    "files_skipped": 2,
+    "original_bytes": 2152843,
+    "optimized_bytes": 1854949,
+    "saved_bytes": 297894
+  },
+  "assets": [
+    {
+      "path": "assets/brand-icons/facebook.svg",
+      "type": "svg",
+      "status": "optimized",
+      "original_bytes": 563,
+      "optimized_bytes": 524,
+      "width": null,
+      "height": null,
+      "variants": [],
+      "sha256": "c3d088e9dbd709c815c873bd82afd50574a2d2471d9e83afee0ab38ef9f999af"
+    },
+    {
+      "path": "assets/brand-icons/google-maps.svg",
+      "type": "svg",
+      "status": "optimized",
+      "original_bytes": 1045,
+      "optimized_bytes": 943,
+      "width": null,
+      "height": null,
+      "variants": [],
+      "sha256": "754fe15f209b0b58d003f9999dd7a550ce69417106e9e383123cacd9da92b520"
+    },
+    {
+      "path": "assets/brand-icons/instagram.svg",
+      "type": "svg",
+      "status": "optimized",
+      "original_bytes": 2122,
+      "optimized_bytes": 1647,
+      "width": null,
+      "height": null,
+      "variants": [],
+      "sha256": "0b620687f0511a81282706902d56291fe967345a109edd609c2d25ec4ea90abe"
+    },
+    {
+      "path": "assets/brand-icons/linkedin.svg",
+      "type": "svg",
+      "status": "optimized",
+      "original_bytes": 1132,
+      "optimized_bytes": 613,
+      "width": null,
+      "height": null,
+      "variants": [],
+      "sha256": "0e453e6c301cd98abbf3df5e6b9e51ec4d015c86814665947bd561a6e1253406"
+    },
+    {
+      "path": "assets/brand-icons/telegram.svg",
+      "type": "svg",
+      "status": "optimized",
+      "original_bytes": 763,
+      "optimized_bytes": 690,
+      "width": null,
+      "height": null,
+      "variants": [],
+      "sha256": "28fb715590f3aced7fe9c9633d364daea4ad7690cfee0db01c2bfae952822052"
+    },
+    {
+      "path": "assets/brand-icons/tiktok.svg",
+      "type": "svg",
+      "status": "optimized",
+      "original_bytes": 728,
+      "optimized_bytes": 715,
+      "width": null,
+      "height": null,
+      "variants": [],
+      "sha256": "079fd7dd0c5b87a2f93810272b0e815c33e7f57d047c53947fd655ba3c681f79"
+    },
+    {
+      "path": "assets/brand-icons/whatsapp.svg",
+      "type": "svg",
+      "status": "optimized",
+      "original_bytes": 1321,
+      "optimized_bytes": 824,
+      "width": null,
+      "height": null,
+      "variants": [],
+      "sha256": "7ad844191d3479dcb74c1c52a763d317aca24e3b771c72c63742213bb6086f09"
+    },
+    {
+      "path": "assets/brand-icons/x.svg",
+      "type": "svg",
+      "status": "optimized",
+      "original_bytes": 320,
+      "optimized_bytes": 308,
+      "width": null,
+      "height": null,
+      "variants": [],
+      "sha256": "3884406a4e29701fec65f5789b72279cf78f8927349a5f482c97e3b57e591011"
+    },
+    {
+      "path": "assets/brand-icons/youtube.svg",
+      "type": "svg",
+      "status": "optimized",
+      "original_bytes": 480,
+      "optimized_bytes": 446,
+      "width": null,
+      "height": null,
+      "variants": [],
+      "sha256": "5d51ab7f86626e11f61880c5e33707be65132388cf79ec922060dd6e139a9c16"
+    },
+    {
+      "path": "images/image-customer-204708cd52.webp",
+      "type": "raster",
+      "status": "optimized",
+      "original_bytes": 474124,
+      "optimized_bytes": 397332,
+      "width": 1200,
+      "height": 1200,
+      "variants": [
+        {
+          "path": "images/optimized/image-customer-204708cd52.webp-480w.webp",
+          "width": 480,
+          "height": 480,
+          "bytes": 64730,
+          "sha256": "b63d62bcb05ce42b193e52027de82ec10258fc9d7a719f3bc162686f5bd456aa"
+        },
+        {
+          "path": "images/optimized/image-customer-204708cd52.webp-960w.webp",
+          "width": 960,
+          "height": 960,
+          "bytes": 206036,
+          "sha256": "b7ffc75f8c1d8df0ad1ed6c3e550be2dca9bf00154191a224508f24f2842cdf0"
+        }
+      ],
+      "sha256": "37e73e5041565a8e56f5e5cff29c7503f1efbae3b6542b0e758541757964569e"
+    },
+    {
+      "path": "images/image-customer-5e6557a598.webp",
+      "type": "raster",
+      "status": "optimized",
+      "original_bytes": 166368,
+      "optimized_bytes": 136776,
+      "width": 790,
+      "height": 1400,
+      "variants": [
+        {
+          "path": "images/optimized/image-customer-5e6557a598.webp-480w.webp",
+          "width": 480,
+          "height": 851,
+          "bytes": 50830,
+          "sha256": "a2db791856c8c2c096ad47cf7679613644b6841bb3819e7321fe1193fb334992"
+        }
+      ],
+      "sha256": "fe7b04cb69e3fed920b102580d06bf166a922c40bdfd4ec5882b8b7b0884f1e6"
+    },
+    {
+      "path": "images/image-customer-83da01fd16.webp",
+      "type": "raster",
+      "status": "optimized",
+      "original_bytes": 301606,
+      "optimized_bytes": 252388,
+      "width": 1200,
+      "height": 1200,
+      "variants": [
+        {
+          "path": "images/optimized/image-customer-83da01fd16.webp-480w.webp",
+          "width": 480,
+          "height": 480,
+          "bytes": 46264,
+          "sha256": "6370cfea69ad988506743b072c5d5bfc61e8e6c0e3d1637663b775ea968fc7ce"
+        },
+        {
+          "path": "images/optimized/image-customer-83da01fd16.webp-960w.webp",
+          "width": 960,
+          "height": 960,
+          "bytes": 129764,
+          "sha256": "26b5c3048c31bea046b70792bcc4dff5cb91dd95ea5c0b0ce9552bf9d7893ebf"
+        }
+      ],
+      "sha256": "77f226db6a7ea1ff2f8e9d836b2b0efa3e28eebdf5ac157cea7d0a15912f00e1"
+    },
+    {
+      "path": "images/image-customer-9ebdda7ca5.webp",
+      "type": "raster",
+      "status": "optimized",
+      "original_bytes": 457264,
+      "optimized_bytes": 388208,
+      "width": 1200,
+      "height": 1200,
+      "variants": [
+        {
+          "path": "images/optimized/image-customer-9ebdda7ca5.webp-480w.webp",
+          "width": 480,
+          "height": 480,
+          "bytes": 60722,
+          "sha256": "3f0b359115eb335d1830936087b29e89fdff679cdf332ef9f9c98d9ff0710d88"
+        },
+        {
+          "path": "images/optimized/image-customer-9ebdda7ca5.webp-960w.webp",
+          "width": 960,
+          "height": 960,
+          "bytes": 198662,
+          "sha256": "af41cac7f8b6d9e3c8f34ad233120cdd15b5718801cc3661d3eef59bfb4739fb"
+        }
+      ],
+      "sha256": "81820dcb4c646a09ac5485ef0ea78e69f544b1931d2b66c4a65fc5bd9578b17d"
+    },
+    {
+      "path": "images/image-customer-e01bdf8d75.webp",
+      "type": "raster",
+      "status": "optimized",
+      "original_bytes": 236950,
+      "optimized_bytes": 197198,
+      "width": 1200,
+      "height": 900,
+      "variants": [
+        {
+          "path": "images/optimized/image-customer-e01bdf8d75.webp-480w.webp",
+          "width": 480,
+          "height": 360,
+          "bytes": 34614,
+          "sha256": "3e1cc93b58c6dd010475eb9553e723242d149af102b78e09ca9ea8a31f30d8e9"
+        },
+        {
+          "path": "images/optimized/image-customer-e01bdf8d75.webp-960w.webp",
+          "width": 960,
+          "height": 720,
+          "bytes": 104248,
+          "sha256": "4c8c85cf993b5965970b9f4715d9819e8ab1d612567badea09d726e8c39bbc5b"
+        }
+      ],
+      "sha256": "42302873f45254bdf2c81aeadd3ecb10cd96b76ec73db1281b7b1acb006b0133"
+    },
+    {
+      "path": "images/image-customer-f474a2ac8e.webp",
+      "type": "raster",
+      "status": "optimized",
+      "original_bytes": 184648,
+      "optimized_bytes": 152928,
+      "width": 1053,
+      "height": 1400,
+      "variants": [
+        {
+          "path": "images/optimized/image-customer-f474a2ac8e.webp-480w.webp",
+          "width": 480,
+          "height": 638,
+          "bytes": 43712,
+          "sha256": "66f6e637c06a21e9be5891234e51b538cdc808dcb4678a2b10a2baf1eea17bb4"
+        },
+        {
+          "path": "images/optimized/image-customer-f474a2ac8e.webp-960w.webp",
+          "width": 960,
+          "height": 1276,
+          "bytes": 108820,
+          "sha256": "17affd57f187ce3658f8226b8fe5437f75476e5bf420364dc2bfe92ba6e511aa"
+        }
+      ],
+      "sha256": "3d6a8bf2d998aa4a619f677f8992b9c9e03d2e260595365406c2e6e11d4b1fe6"
+    },
+    {
+      "path": "index.html",
+      "type": "inline-svg",
+      "status": "optimized",
+      "original_bytes": 1218,
+      "optimized_bytes": 1172,
+      "width": null,
+      "height": null,
+      "variants": []
+    },
+    {
+      "path": "starter-logo/logo-wide-dark.png",
+      "type": "raster",
+      "status": "preserved",
+      "original_bytes": 121150,
+      "optimized_bytes": 121150,
+      "width": 1294,
+      "height": 132,
+      "variants": [],
+      "sha256": "a9a56f421ab2852747396b2e32eb79574ee9a439662abfcf37aa7f990f84e0d8"
+    },
+    {
+      "path": "starter-logo/logo-wide.png",
+      "type": "raster",
+      "status": "preserved",
+      "original_bytes": 202259,
+      "optimized_bytes": 202259,
+      "width": 1297,
+      "height": 131,
+      "variants": [],
+      "sha256": "2797d4ac952de9e8ee71153c7bc2a69a9fade43c611c1899e9e51f1188876eda"
+    }
+  ],
+  "warnings": [],
+  "errors": []
+}

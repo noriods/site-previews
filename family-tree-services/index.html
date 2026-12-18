@@ -1,0 +1,553 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Family Tree Services | Tree Surgeon in Leigh-on-Sea, Essex</title>
+<meta name="description" content="Family Tree Services. Allen and his crew handle tree felling, oak and conifer pruning, garden clearance and 24/7 emergency tree work in Leigh-on-Sea, Essex and London. 5.0 stars on Google. Call 07961 252079.">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "name": "Family Tree Services",
+  "description": "Tree felling, oak and conifer pruning, garden clearance and emergency tree work, led by Allen and his crew in Leigh-on-Sea.",
+  "telephone": "07961 252079",
+  "email": "info@familytreeservices.co.uk",
+  "url": "https://www.familytreeservices.co.uk",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "222 Flemming Cres",
+    "addressLocality": "Leigh-on-Sea",
+    "addressRegion": "Essex",
+    "postalCode": "SS9 4BS",
+    "addressCountry": "GB"
+  },
+  "areaServed": ["Leigh-on-Sea", "Essex", "London"],
+  "openingHoursSpecification": {
+    "@type": "OpeningHoursSpecification",
+    "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],
+    "opens": "00:00",
+    "closes": "23:59"
+  },
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": "5.0",
+    "reviewCount": "20"
+  }
+}
+</script>
+<style>
+  :root{
+    --green:#1f3d2e;
+    --green-deep:#152a20;
+    --green-soft:#2e5340;
+    --charcoal:#222423;
+    --ink:#202322;
+    --white:#ffffff;
+    --paper:#f7f5f0;
+    --paper-2:#efece4;
+    --line:#e0dcd2;
+    --muted:#6d716c;
+    --serif:"Cormorant Garamond",Georgia,"Times New Roman",serif;
+    --sans:"Jost",system-ui,-apple-system,"Segoe UI",sans-serif;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    font-family:var(--sans);
+    background:var(--paper);
+    color:var(--ink);
+    font-size:1rem;
+    line-height:1.65;
+    -webkit-font-smoothing:antialiased;
+  }
+  img{display:block;max-width:100%}
+  a{color:inherit;text-decoration:none}
+  .wrap{width:min(1180px,92%);margin-inline:auto}
+  h1,h2,h3{font-family:var(--serif);font-weight:500;line-height:1.08;letter-spacing:-.01em}
+  .kicker{
+    font-family:var(--sans);font-size:.72rem;letter-spacing:.28em;text-transform:uppercase;
+    color:var(--green-soft);display:inline-flex;align-items:center;gap:.75rem;
+  }
+  .kicker::before{content:"";width:2.2rem;height:1px;background:var(--green-soft);opacity:.5}
+  .reveal{opacity:0;transform:translateY(26px);transition:opacity .8s ease,transform .8s ease}
+  .reveal.in{opacity:1;transform:none}
+  .reveal.d1{transition-delay:.1s}.reveal.d2{transition-delay:.2s}.reveal.d3{transition-delay:.3s}
+
+  /* ---------- header ---------- */
+  header{
+    position:sticky;top:0;z-index:60;background:var(--white);
+    border-bottom:1px solid var(--line);
+  }
+  .header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;min-height:5.2rem;padding-block:.35rem}
+  .site-logo img{width:clamp(5.75rem,12vw,8.5rem);height:auto;object-fit:contain}
+  nav.desktop{display:none;gap:2.2rem;align-items:center}
+  nav.desktop a{font-size:.82rem;letter-spacing:.14em;text-transform:uppercase;color:var(--charcoal);position:relative;padding-block:.4rem}
+  nav.desktop a::after{content:"";position:absolute;left:0;bottom:0;width:0;height:1px;background:var(--green);transition:width .3s ease}
+  nav.desktop a:hover::after{width:100%}
+  .header-actions{display:flex;align-items:center;gap:.75rem}
+  .btn{
+    display:inline-flex;align-items:center;justify-content:center;gap:.6rem;
+    font-family:var(--sans);font-size:.82rem;letter-spacing:.14em;text-transform:uppercase;
+    padding:.85rem 1.6rem;border:1px solid var(--green);cursor:pointer;transition:background .3s,color .3s;
+  }
+  .btn-solid{background:var(--green);color:var(--white)}
+  .btn-solid:hover{background:var(--green-deep)}
+  .btn-ghost{background:transparent;color:var(--green)}
+  .btn-ghost:hover{background:var(--green);color:var(--white)}
+  .btn-call-header{padding:.75rem 1.3rem}
+  .burger{background:none;border:none;color:var(--green);padding:.5rem;cursor:pointer;display:inline-flex}
+  .burger svg{width:26px;height:26px}
+  /* mobile drawer */
+  .drawer{
+    position:fixed;inset:0;z-index:70;background:var(--green-deep);color:var(--white);
+    display:flex;flex-direction:column;align-items:center;justify-content:center;gap:.4rem;
+    opacity:0;visibility:hidden;transform:translateY(-12px);transition:opacity .35s ease,visibility .35s,transform .35s ease;
+  }
+  .drawer.open{opacity:1;visibility:visible;transform:none}
+  .drawer-close{position:absolute;top:1.1rem;right:1.2rem;background:none;border:none;color:var(--white);padding:.5rem;cursor:pointer}
+  .drawer-close svg{width:28px;height:28px}
+  .drawer a{font-family:var(--serif);font-size:1.9rem;padding:.55rem 1rem;color:var(--white)}
+  .drawer .drawer-note{margin-top:1.5rem;font-family:var(--sans);font-size:.75rem;letter-spacing:.2em;text-transform:uppercase;color:#a9bcae}
+
+  /* ---------- hero ---------- */
+  .hero{padding:3.2rem 0 0;overflow:hidden}
+  .hero-grid{display:grid;gap:2.5rem;align-items:center}
+  .hero h1{font-size:clamp(2.5rem,9vw,4.4rem);margin:1.1rem 0 1.3rem}
+  .hero h1 em{font-style:italic;color:var(--green)}
+  .hero p.lede{max-width:32rem;color:var(--muted);font-size:1.02rem}
+  .hero-ctas{display:flex;flex-wrap:wrap;gap:.9rem;margin-top:1.8rem}
+  .hero-rating{display:flex;align-items:center;gap:.6rem;margin-top:1.6rem;font-size:.85rem;color:var(--charcoal)}
+  .hero-rating .stars{display:flex;gap:.15rem;color:#b98a2f}
+  .hero-rating svg{width:15px;height:15px}
+  .hero-figure{position:relative;margin:0}
+  .hero-figure img{width:100%;height:clamp(340px,58vw,560px);object-fit:cover}
+  .hero-badge{
+    position:absolute;left:1rem;bottom:1rem;background:var(--white);padding:1rem 1.2rem;
+    box-shadow:0 18px 40px rgba(21,42,32,.18);display:flex;align-items:center;gap:.8rem;
+  }
+  .hero-badge strong{font-family:var(--serif);font-size:1.6rem;color:var(--green);line-height:1}
+  .hero-badge span{font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);line-height:1.35}
+
+  /* ---------- trust strip ---------- */
+  .trust{background:var(--green-deep);color:#d9e3da;padding:1.1rem 0}
+  .trust .wrap{display:flex;flex-wrap:wrap;gap:.8rem 2.4rem;justify-content:center;align-items:center}
+  .trust-item{display:flex;align-items:center;gap:.6rem;font-size:.78rem;letter-spacing:.14em;text-transform:uppercase}
+  .trust-item svg{width:16px;height:16px;color:#9fbfa9;flex:none}
+
+  /* ---------- sections ---------- */
+  section{padding:4.2rem 0}
+  .sec-head{max-width:38rem;margin-bottom:2.6rem}
+  .sec-head h2{font-size:clamp(1.9rem,6vw,3rem);margin:.9rem 0 .8rem}
+  .sec-head p{color:var(--muted)}
+
+  /* about */
+  .about-grid{display:grid;gap:2.2rem;align-items:center}
+  .about-figure{position:relative;margin:0}
+  .about-figure img{width:100%;height:clamp(300px,64vw,520px);object-fit:cover}
+  .about-quote{
+    position:absolute;right:-.5rem;bottom:-1.4rem;background:var(--green);color:var(--white);
+    max-width:15rem;padding:1.1rem 1.2rem;font-family:var(--serif);font-style:italic;font-size:1rem;line-height:1.45;
+  }
+  .about-copy p{color:var(--muted);margin-bottom:1rem}
+  .about-copy strong{color:var(--ink);font-weight:600}
+  .about-sig{margin-top:1.4rem;font-family:var(--serif);font-style:italic;font-size:1.3rem;color:var(--green)}
+
+  /* services */
+  .services{background:var(--paper-2)}
+  .svc-list{display:grid;gap:0;border-top:1px solid var(--line)}
+  .svc{
+    display:grid;grid-template-columns:auto 1fr;gap:1.1rem 1.3rem;align-items:start;
+    padding:1.7rem .4rem;border-bottom:1px solid var(--line);transition:background .3s,padding-left .3s;
+  }
+  .svc:hover{background:rgba(31,61,46,.05);padding-left:.9rem}
+  .svc .num{font-family:var(--serif);font-size:1rem;color:var(--green-soft);padding-top:.2rem}
+  .svc h3{font-size:1.35rem;margin-bottom:.4rem}
+  .svc p{color:var(--muted);font-size:.95rem;max-width:34rem}
+  .svc .svc-icon{grid-row:1/3;grid-column:2;width:34px;height:34px;color:var(--green);justify-self:end}
+  .svc .svc-body{grid-column:2}
+
+  /* gallery */
+  .gallery-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:.8rem}
+  .gallery-grid figure{margin:0;overflow:hidden}
+  .gallery-grid img{width:100%;height:100%;object-fit:cover;transition:transform .7s ease}
+  .gallery-grid figure:hover img{transform:scale(1.04)}
+  .g-tall{grid-row:span 2}
+  .gallery-grid img{height:170px}
+  .g-tall img{height:calc(170px*2 + .8rem)}
+
+  /* reviews */
+  .reviews{background:var(--green-deep);color:#e7ede7}
+  .reviews .kicker{color:#9fbfa9}
+  .reviews .kicker::before{background:#9fbfa9}
+  .reviews h2{color:var(--white)}
+  .rating-line{display:flex;align-items:center;gap:.9rem;margin:.6rem 0 2.4rem;flex-wrap:wrap}
+  .rating-line .stars{display:flex;gap:.2rem;color:#d3a44a}
+  .rating-line svg{width:17px;height:17px}
+  .rating-line span{font-size:.9rem;color:#b8c6ba;letter-spacing:.06em}
+  .rev-grid{display:grid;gap:1rem}
+  .rev{
+    background:rgba(255,255,255,.045);border:1px solid rgba(255,255,255,.09);
+    padding:1.6rem 1.5rem;display:flex;flex-direction:column;gap:1rem;
+  }
+  .rev .stars{display:flex;gap:.15rem;color:#d3a44a}
+  .rev .stars svg{width:14px;height:14px}
+  .rev blockquote{font-family:var(--serif);font-size:1.12rem;line-height:1.5;font-style:italic}
+  .rev cite{font-style:normal;font-size:.78rem;letter-spacing:.16em;text-transform:uppercase;color:#9fbfa9}
+
+  /* contact */
+  .contact-grid{display:grid;gap:2.4rem}
+  .contact-rows{display:grid;gap:0;border-top:1px solid var(--line)}
+  .c-row{display:flex;gap:1rem;align-items:flex-start;padding:1.2rem .2rem;border-bottom:1px solid var(--line)}
+  .c-row svg{width:20px;height:20px;color:var(--green);flex:none;margin-top:.2rem}
+  .c-row h3{font-size:.75rem;font-family:var(--sans);letter-spacing:.2em;text-transform:uppercase;color:var(--muted);margin-bottom:.2rem;font-weight:500}
+  .c-row p, .c-row a{font-size:1rem;color:var(--ink)}
+  .c-row a:hover{color:var(--green)}
+  .map-frame{border:1px solid var(--line);background:var(--paper-2)}
+  .map-frame iframe{display:block;width:100%;height:340px;border:0;filter:saturate(.9)}
+  .contact-ctas{display:flex;flex-wrap:wrap;gap:.9rem;margin-top:1.6rem}
+
+  /* footer */
+  footer{background:var(--charcoal);color:#b9bcb8;padding:2.6rem 0 5.5rem}
+  .foot-inner{display:grid;gap:1.4rem;text-align:center;justify-items:center}
+  .foot-brand{font-family:var(--serif);font-size:1.4rem;color:var(--white)}
+  .foot-links{display:flex;flex-wrap:wrap;gap:1.4rem;justify-content:center;font-size:.78rem;letter-spacing:.14em;text-transform:uppercase}
+  .foot-links a:hover{color:var(--white)}
+  .foot-fine{font-size:.75rem;color:#84877f}
+
+  /* FAB */
+  .wa-fab{
+    position:fixed;right:1rem;bottom:1rem;z-index:80;width:56px;height:56px;border-radius:50%;
+    background:#25d366;display:flex;align-items:center;justify-content:center;
+    box-shadow:0 12px 28px rgba(0,0,0,.28);transition:transform .25s ease;
+  }
+  .wa-fab:hover{transform:scale(1.07)}
+  .wa-fab svg{width:28px;height:28px;color:#fff;fill:#fff}
+
+  /* ---------- desktop ---------- */
+  @media(min-width:760px){
+    section{padding:6rem 0}
+    .hero{padding-top:4.5rem}
+    .hero-grid{grid-template-columns:1.05fr .95fr;gap:3.5rem}
+    .about-grid{grid-template-columns:.9fr 1.1fr;gap:3.5rem}
+    .about-figure{margin-bottom:1.6rem}
+    .rev-grid{grid-template-columns:repeat(2,1fr);gap:1.4rem}
+    .gallery-grid{grid-template-columns:repeat(4,1fr);gap:1rem}
+    .gallery-grid img{height:200px}
+    .g-tall img{height:calc(200px*2 + 1rem)}
+    .contact-grid{grid-template-columns:1fr 1.05fr;gap:3.5rem;align-items:start}
+  }
+  @media(min-width:900px){
+    nav.desktop{display:flex}
+    .burger{display:none}
+    .svc-list{gap:0}
+  }
+</style>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<!-- ================= HEADER ================= -->
+<header>
+  <div class="wrap header-inner">
+    <a class="site-logo" href="#top" aria-label="Family Tree Services home">
+      <img src="images/image-customer-eae41e3daf.webp" alt="Family Tree Services" width="231" height="192">
+    </a>
+    <nav class="desktop" aria-label="Primary">
+      <a href="#about">About</a>
+      <a href="#services">Services</a>
+      <a href="#work">Our Work</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="header-actions">
+      <a class="btn btn-solid btn-call-header" href="tel:+447961252079">Call</a>
+      <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false">
+        <i data-lucide="menu"></i>
+      </button>
+    </div>
+  </div>
+</header>
+
+<!-- mobile drawer -->
+<div class="drawer" id="drawer" aria-hidden="true">
+  <button class="drawer-close" id="drawerClose" aria-label="Close menu"><i data-lucide="x"></i></button>
+  <a href="#about">About</a>
+  <a href="#services">Services</a>
+  <a href="#work">Our Work</a>
+  <a href="#reviews">Reviews</a>
+  <a href="#contact">Contact</a>
+  <p class="drawer-note">Open 24 hours, 7 days a week</p>
+</div>
+
+<main id="top">
+
+  <!-- ================= HERO ================= -->
+  <section class="hero" style="padding-bottom:0">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="kicker reveal">Tree Surgeon &middot; Leigh-on-Sea</span>
+        <h1 class="reveal d1">Tree Felling and Pruning in <em>Leigh-on-Sea</em>, Essex and London.</h1>
+        <p class="lede reveal d2">Allen and his crew remove, prune and clear garden trees across Leigh-on-Sea, Essex and London. They turn up on time, work safely and leave your garden spotless.</p>
+        <div class="hero-ctas reveal d3">
+          <a class="btn btn-solid" href="tel:+447961252079">Call Allen</a>
+          <a class="btn btn-ghost" href="https://wa.me/447961252079" target="_blank" rel="noopener">WhatsApp</a>
+        </div>
+        <div class="hero-rating reveal d3">
+          <span class="stars" aria-hidden="true">
+            <i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i>
+          </span>
+          <span><strong>5.0</strong> from 20 verified Google reviews</span>
+        </div>
+      </div>
+      <figure class="hero-figure reveal d2">
+        <img src="images/image-customer-d04b07d630.webp" alt="Allen and crew at work on a garden tree" width="231" height="192" loading="eager" fetchpriority="high" srcset="images/optimized/image-customer-d04b07d630.webp-480w.webp 480w, images/optimized/image-customer-d04b07d630.webp-960w.webp 960w" style="object-position: 50% 0% !important;">
+        <div class="hero-badge">
+          <strong>24/7</strong>
+          <span>Emergency tree work,<br>every day of the year</span>
+        </div>
+      </figure>
+    </div>
+  </section>
+
+  <!-- ================= TRUST STRIP ================= -->
+  <div class="trust">
+    <div class="wrap">
+      <div class="trust-item"><i data-lucide="shield-check"></i> Careful, safe work</div>
+      <div class="trust-item"><i data-lucide="clock"></i> Same-day response</div>
+      <div class="trust-item"><i data-lucide="sparkles"></i> Every garden left spotless</div>
+      <div class="trust-item"><i data-lucide="map-pin"></i> Serving Leigh-on-Sea, Essex &amp; London</div>
+    </div>
+  </div>
+
+  <!-- ================= ABOUT ================= -->
+  <section id="about">
+    <div class="wrap about-grid">
+      <figure class="about-figure reveal">
+        <img src="images/image-customer-a0b36de457.webp" alt="Tree surgeon pruning a mature tree" width="231" height="192" loading="lazy" decoding="async" srcset="images/optimized/image-customer-a0b36de457.webp-480w.webp 480w" style="object-position: 50% 29% !important;">
+        <div class="about-quote">“They arrived on time and did an amazing job.”</div>
+      </figure>
+      <div class="about-copy">
+        <span class="kicker reveal">About the team</span>
+        <h2 class="reveal d1">Allen and his crew, rated 5.0 stars on Google.</h2>
+        <p class="reveal d2">Based in <strong>Leigh-on-Sea</strong> and serving homeowners across <strong>Essex and London</strong>, Family Tree Services is led by Allen and his friendly crew with a perfect <strong>5.0-star Google rating</strong>.</p>
+        <p class="reveal d2">Whether tackling large oak pruning, removing dead garden trees on short notice, or clearing overgrown holly trees safely, the team arrives on time and leaves every garden spotless.</p>
+        <p class="about-sig reveal d3">Allen and Crew</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= SERVICES ================= -->
+  <section class="services" id="services">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker reveal">What we do</span>
+        <h2 class="reveal d1">Tree work we do for local gardens.</h2>
+        <p class="reveal d2">From one dangerous tree to a full garden clearance. We quote clearly, come when we say we will and clean up properly.</p>
+      </div>
+      <div class="svc-list">
+        <article class="svc reveal">
+          <span class="num">01</span>
+          <i class="svc-icon" data-lucide="axe"></i>
+          <div class="svc-body">
+            <h3>Tree Felling &amp; Dismantling</h3>
+            <p>Safe removal of dead, overgrown, or hazardous garden trees. We take them down section by section where space is tight.</p>
+          </div>
+        </article>
+        <article class="svc reveal">
+          <span class="num">02</span>
+          <i class="svc-icon" data-lucide="scissors"></i>
+          <div class="svc-body">
+            <h3>Oak &amp; Canopy Pruning</h3>
+            <p>Careful shaping and height reduction that respects your property and your neighbours.</p>
+          </div>
+        </article>
+        <article class="svc reveal">
+          <span class="num">03</span>
+          <i class="svc-icon" data-lucide="siren"></i>
+          <div class="svc-body">
+            <h3>Same-Day &amp; 24/7 Urgent Tree Work</h3>
+            <p>Prompt response when a dangerous tree needs sorting fast. Day, night or weekend.</p>
+          </div>
+        </article>
+        <article class="svc reveal">
+          <span class="num">04</span>
+          <i class="svc-icon" data-lucide="leaf"></i>
+          <div class="svc-body">
+            <h3>Complete Garden Debris Clearance</h3>
+            <p>Every branch and leaf cleared away cleanly before we leave.</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= GALLERY ================= -->
+  <section id="work">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker reveal">Our work</span>
+        <h2 class="reveal d1">Recent tree work in your area.</h2>
+        <p class="reveal d2">A look at recent felling, pruning and clearance jobs across Essex and London.</p>
+      </div>
+      <div class="gallery-grid">
+        <figure class="g-tall reveal"><img src="images/image-customer-f3d3221794.webp" alt="Large tree being dismantled safely" width="231" height="192" loading="lazy" decoding="async" srcset="images/optimized/image-customer-f3d3221794.webp-480w.webp 480w" style="object-position: 53% 50% !important;"></figure>
+        <figure class="reveal d1"><img src="images/image-customer-468599d6d8.webp" alt="Freshly pruned tree canopy" width="231" height="192" loading="lazy" decoding="async" srcset="images/optimized/image-customer-468599d6d8.webp-480w.webp 480w" style="object-position: 50% 69% !important;"></figure>
+        <figure class="reveal d2"><img src="images/image-customer-e81057531a.webp" alt="Crew clearing garden debris" width="231" height="192" loading="lazy" decoding="async" srcset="images/optimized/image-customer-e81057531a.webp-480w.webp 480w" style="object-position: 50% 88% !important;"></figure>
+        <figure class="reveal"><img src="images/image-customer-4e496d84a9.webp" alt="Neat garden after tree clearance" width="231" height="192" loading="lazy" decoding="async" srcset="images/optimized/image-customer-4e496d84a9.webp-480w.webp 480w" style="object-position: 50% 77% !important;"></figure>
+        <figure class="reveal d1"><img src="images/image-customer-d04b07d630.webp" alt="Tree surgeon climbing with ropes" width="231" height="192" loading="lazy" decoding="async" srcset="images/optimized/image-customer-d04b07d630.webp-480w.webp 480w, images/optimized/image-customer-d04b07d630.webp-960w.webp 960w" style="object-position: 50% 0% !important;"></figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= REVIEWS ================= -->
+  <section class="reviews" id="reviews">
+    <div class="wrap">
+      <span class="kicker reveal">Customer reviews</span>
+      <h2 class="reveal d1" style="font-size:clamp(1.9rem,6vw,3rem);margin:.9rem 0 .4rem">What our customers say.</h2>
+      <div class="rating-line reveal d1">
+        <span class="stars" aria-hidden="true">
+          <i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i>
+        </span>
+        <span>5.0 stars across 20 verified Google reviews</span>
+      </div>
+      <div class="rev-grid">
+        <article class="rev reveal">
+          <span class="stars" aria-hidden="true"><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i></span>
+          <blockquote>“We had Allen and his crew today to cut our very large oak tree. They arrived on time and did an amazing job. Friendly, polite, respectful to our property and the neighbours. When they left you wouldn’t have known they had been, apart from the tree looking so much better. We highly recommend this Family Tree Service.”</blockquote>
+          <cite>Jill Langston</cite>
+        </article>
+        <article class="rev reveal d1">
+          <span class="stars" aria-hidden="true"><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i></span>
+          <blockquote>“Amazing response and great work! Called at 10am about removing a 6m dead linden tree from the back garden. Allan arrived at 4pm to take a look and said, yup we can do it now for you. 90 minutes later gone! All debris cleared and left very tidy. And a good price too. Faultless!”</blockquote>
+          <cite>Paul Wren</cite>
+        </article>
+        <article class="rev reveal">
+          <span class="stars" aria-hidden="true"><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i></span>
+          <blockquote>“We wanted 2 huge Holly trees in our garden to be gone asap due to its spikey leaves with our young daughter and dog. Allen was very prompt at coming and cutting it down for us. Cleared away all the mess and was very quick at the job. He was also cheaper than a few other quotes I got back. Thank you so much! Would definitely recommend.”</blockquote>
+          <cite>BeccaLouisa</cite>
+        </article>
+        <article class="rev reveal d1">
+          <span class="stars" aria-hidden="true"><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i></span>
+          <blockquote>“Excellent first class service from Allan and the team. Topped, pruned and re-shaped a Tulip tree which had grown too big for the garden. No hesitation in giving 5 Stars and highly recommending them. Extremely professional in their work.”</blockquote>
+          <cite>Peter Hochrath</cite>
+        </article>
+        <article class="rev reveal">
+          <span class="stars" aria-hidden="true"><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i></span>
+          <blockquote>“My first time using Allan of Family Tree and really pleased with the works carried out. Pruned and shaped two large mature trees for me. A lot of debris to clear .. all left neat and tidy. Wouldn’t hesitate to recommend and will use again.”</blockquote>
+          <cite>Lindy Greenwood</cite>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= CONTACT ================= -->
+  <section id="contact">
+    <div class="wrap contact-grid">
+      <div>
+        <span class="kicker reveal">Get in touch</span>
+        <h2 class="reveal d1" style="font-size:clamp(1.9rem,6vw,3rem);margin:.9rem 0 .8rem">Get a free quote, day or night.</h2>
+        <p class="reveal d2" style="color:var(--muted);margin-bottom:1.6rem">Call or WhatsApp Allen for a free quote, or send an email and we will get back to you quickly.</p>
+        <div class="contact-rows reveal d2">
+          <div class="c-row">
+            <i data-lucide="phone"></i>
+            <div>
+              <h3>Telephone</h3>
+              <p><a href="tel:+447961252079">07961 252079</a></p>
+            </div>
+          </div>
+          <div class="c-row">
+            <i data-lucide="mail"></i>
+            <div>
+              <h3>Email</h3>
+              <p><a href="mailto:info@familytreeservices.co.uk">info@familytreeservices.co.uk</a></p>
+            </div>
+          </div>
+          <div class="c-row">
+            <i data-lucide="map-pin"></i>
+            <div>
+              <h3>Address</h3>
+              <p>222 Flemming Cres, Leigh-on-Sea, Essex SS9 4BS</p>
+            </div>
+          </div>
+          <div class="c-row">
+            <i data-lucide="clock"></i>
+            <div>
+              <h3>Hours</h3>
+              <p>Open 24 hours, 7 days a week</p>
+            </div>
+          </div>
+          <div class="c-row">
+            <i data-lucide="navigation"></i>
+            <div>
+              <h3>Areas served</h3>
+              <p>Serving Leigh-on-Sea, Essex &amp; London</p>
+            </div>
+          </div>
+        </div>
+        <div class="contact-ctas reveal d3">
+          <a class="btn btn-solid" href="tel:+447961252079">Call Allen</a>
+          <a class="btn btn-ghost" href="https://wa.me/447961252079" target="_blank" rel="noopener">WhatsApp</a>
+        </div>
+      </div>
+      <div class="map-frame reveal d2">
+        <iframe
+          title="Family Tree Services location on Google Maps"
+          src="https://www.google.com/maps/embed?origin=mfe&pb=!1m3!2m1!1s51.5553923%2C0.6495483!6i16"
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+          allowfullscreen></iframe>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- ================= FOOTER ================= -->
+<footer>
+  <div class="wrap foot-inner">
+    <p class="foot-brand">Family Tree Services</p>
+    <nav class="foot-links" aria-label="Footer">
+      <a href="#about">About</a>
+      <a href="#services">Services</a>
+      <a href="#work">Our Work</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <p class="foot-fine">222 Flemming Cres, Leigh-on-Sea, Essex SS9 4BS &nbsp;&middot;&nbsp; 07961 252079 &nbsp;&middot;&nbsp; info@familytreeservices.co.uk</p>
+    <p class="foot-fine">Open 24 hours, 7 days a week &nbsp;&middot;&nbsp; Serving Leigh-on-Sea, Essex &amp; London</p>
+  </div>
+</footer>
+
+<!-- WhatsApp FAB -->
+<a class="wa-fab" href="https://wa.me/447961252079" target="_blank" rel="noopener" aria-label="Chat with us on WhatsApp">
+  <svg width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52s.198-.298.298-.497c.099-.198.05-.371-.025-.52s-.669-1.612-.916-2.207c-.242-.579-.487-.5-.669-.51a13 13 0 0 0-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074s2.096 3.2 5.077 4.487c.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413s.248-1.289.173-1.413c-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.82 9.82 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.82 11.82 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.9 11.9 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.82 11.82 0 0 0-3.48-8.413"/></svg>
+</a>
+
+<script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
+<script>
+  lucide.createIcons();
+
+  // mobile drawer
+  const drawer = document.getElementById('drawer');
+  const burger = document.getElementById('burger');
+  const drawerClose = document.getElementById('drawerClose');
+  function setDrawer(open){
+    drawer.classList.toggle('open', open);
+    drawer.setAttribute('aria-hidden', String(!open));
+    burger.setAttribute('aria-expanded', String(open));
+    document.body.style.overflow = open ? 'hidden' : '';
+  }
+  burger.addEventListener('click', () => setDrawer(true));
+  drawerClose.addEventListener('click', () => setDrawer(false));
+  drawer.querySelectorAll('a').forEach(a => a.addEventListener('click', () => setDrawer(false)));
+  document.addEventListener('keydown', e => { if(e.key === 'Escape') setDrawer(false); });
+
+  // scroll reveal
+  const io = new IntersectionObserver(entries => {
+    entries.forEach(en => { if(en.isIntersecting){ en.target.classList.add('in'); io.unobserve(en.target); } });
+  }, { threshold: 0.12 });
+  document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+</script>
+<script>document.addEventListener('DOMContentLoaded', function () { if (window.lucide) lucide.createIcons(); });</script></body>
+</html>

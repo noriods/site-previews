@@ -1,0 +1,581 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Oak Landscapes Ltd | Garden Transformations, Patios and Fencing in Orpington, Kent</title>
+<meta name="description" content="Oak Landscapes Ltd: complete garden transformations, patios, regrouting, gates and fencing across Orpington, Bromley & Kent. 5.0 stars from 31 Google reviews. Call Ben and Harry on 07473 086595.">
+<link rel="icon" href="starter-logo/logo-square.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;1,9..144,300;1,9..144,400&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --green:#304818;
+    --green-deep:#243710;
+    --charcoal:#3a352e;
+    --sandstone:#c0a878;
+    --sandstone-soft:#e6ddc9;
+    --ivory:#f7f5ef;
+    --ivory-pure:#fbfaf6;
+    --ink:#2b2721;
+    --muted:#7a7468;
+    --line:rgba(48,72,24,.16);
+    --serif:'Fraunces',Georgia,serif;
+    --sans:'Inter',system-ui,sans-serif;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    font-family:var(--sans);
+    font-weight:300;
+    color:var(--ink);
+    background:var(--ivory-pure);
+    line-height:1.7;
+    -webkit-font-smoothing:antialiased;
+  }
+  img{display:block;max-width:100%}
+  a{color:inherit;text-decoration:none}
+  .wrap{width:min(1200px,92%);margin-inline:auto}
+  .eyebrow{
+    font-family:var(--sans);font-size:.72rem;letter-spacing:.28em;
+    text-transform:uppercase;color:var(--sandstone);font-weight:500;
+    display:flex;align-items:center;gap:.9rem;margin-bottom:1.4rem;
+  }
+  .eyebrow::before{content:"";width:2.4rem;height:1px;background:var(--sandstone)}
+  h1,h2,h3{font-family:var(--serif);font-weight:300;line-height:1.12;letter-spacing:-.01em}
+  h1{font-size:clamp(2.5rem,7.5vw,4.6rem)}
+  h2{font-size:clamp(2rem,5vw,3.2rem)}
+  .lede{font-size:1.05rem;color:var(--muted);max-width:34rem}
+  em{font-style:italic}
+
+  /* ---------- reveal animation ---------- */
+  .reveal{opacity:0;transform:translateY(26px);transition:opacity .9s cubic-bezier(.22,.61,.36,1),transform .9s cubic-bezier(.22,.61,.36,1)}
+  .reveal.in{opacity:1;transform:none}
+  .d1{transition-delay:.12s}.d2{transition-delay:.24s}.d3{transition-delay:.36s}
+
+  /* ---------- header ---------- */
+  header{
+    position:sticky;top:0;z-index:60;
+    background:var(--ivory);
+    border-bottom:1px solid var(--line);
+  }
+  .hdr{display:flex;align-items:center;gap:1rem;padding:.85rem 0}
+  .logo-link{display:flex;flex:1 1 auto;min-width:0}
+  .logo-link img{display:block;width:auto;height:auto;max-width:100%;max-height:48px}
+  .hdr-actions{display:flex;align-items:center;gap:.6rem;flex:none}
+  .btn{
+    display:inline-flex;align-items:center;justify-content:center;gap:.55rem;
+    font-family:var(--sans);font-weight:500;font-size:.8rem;letter-spacing:.12em;text-transform:uppercase;
+    padding:.8rem 1.5rem;border-radius:2px;cursor:pointer;border:1px solid transparent;
+    transition:background .3s,color .3s,border-color .3s;
+  }
+  .btn-solid{background:var(--green);color:var(--ivory)}
+  .btn-solid:hover{background:var(--green-deep)}
+  .btn-ghost{border-color:var(--green);color:var(--green)}
+  .btn-ghost:hover{background:var(--green);color:var(--ivory)}
+  .btn-lg{padding:1.05rem 2.3rem;font-size:.85rem}
+  .nav-desktop{display:none}
+  .burger{
+    background:none;border:1px solid var(--line);border-radius:2px;
+    width:44px;height:44px;display:flex;align-items:center;justify-content:center;
+    color:var(--green);cursor:pointer;
+  }
+  .burger svg{width:22px;height:22px}
+  .burger .icon-close{display:none}
+  .mobile-nav{
+    display:none;background:var(--ivory);border-bottom:1px solid var(--line);
+  }
+  .mobile-nav.open{display:block}
+  .mobile-nav ul{list-style:none;padding:1.2rem 0 1.6rem}
+  .mobile-nav a{
+    display:block;padding:.85rem 0;font-family:var(--serif);font-size:1.4rem;
+    border-bottom:1px solid var(--line);
+  }
+  .mobile-nav .btn{margin-top:1.2rem;width:100%}
+
+  /* ---------- hero ---------- */
+  .hero{padding:3.5rem 0 4.5rem}
+  .hero-grid{display:grid;gap:2.8rem}
+  .hero h1{color:var(--green);margin-bottom:1.5rem}
+  .hero h1 em{color:var(--charcoal)}
+  .hero-cta{display:flex;flex-wrap:wrap;gap:.9rem;margin-top:2.2rem}
+  .hero-media{position:relative;overflow:hidden}
+  .hero-media img{width:100%;height:420px;object-fit:cover}
+  .hero-badge{
+    position:absolute;left:1.2rem;bottom:1.2rem;background:rgba(251,250,246,.94);
+    padding:1rem 1.3rem;display:flex;align-items:center;gap:.9rem;backdrop-filter:blur(4px);
+  }
+  .hero-badge .stars{color:var(--sandstone);display:flex;gap:2px}
+  .hero-badge .stars svg{width:15px;height:15px}
+  .hero-badge strong{font-family:var(--serif);font-weight:500;font-size:1rem;display:block;color:var(--green)}
+  .hero-badge span{font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+
+  /* ---------- marquee strip ---------- */
+  .strip{background:var(--green);color:var(--sandstone-soft);padding:1.1rem 0;overflow:hidden}
+  .strip-track{display:flex;gap:3rem;white-space:nowrap;animation:slide 34s linear infinite;width:max-content}
+  .strip-track span{font-size:.75rem;letter-spacing:.3em;text-transform:uppercase;display:flex;align-items:center;gap:3rem}
+  .strip-track i{width:5px;height:5px;border-radius:50%;background:var(--sandstone);flex:none}
+  @keyframes slide{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+
+  /* ---------- services ---------- */
+  .services{padding:5.5rem 0}
+  .services-head{max-width:38rem;margin-bottom:3rem}
+  .svc{border-top:1px solid var(--line);padding:2.2rem 0;display:grid;gap:1.4rem}
+  .svc:last-of-type{border-bottom:1px solid var(--line)}
+  .svc-num{font-family:var(--serif);font-style:italic;color:var(--sandstone);font-size:.95rem}
+  .svc h3{font-size:1.55rem;color:var(--green);margin-bottom:.5rem}
+  .svc p{color:var(--muted);font-size:.95rem;max-width:32rem}
+  .svc-icon{color:var(--green)}
+  .svc-icon svg{width:30px;height:30px;stroke-width:1.2}
+
+  /* ---------- about ---------- */
+  .about{background:var(--ivory);padding:5.5rem 0}
+  .about-grid{display:grid;gap:3rem;align-items:start}
+  .about-media{position:relative}
+  .about-media img{width:100%;height:380px;object-fit:cover}
+  .about-media .accent{
+    position:absolute;top:-1rem;right:1rem;width:52%;height:58%;object-fit:cover;
+    border:8px solid var(--ivory);z-index:2;
+  }
+  .about h2{color:var(--green);margin-bottom:1.3rem}
+  .about p{color:var(--muted);margin-bottom:1.1rem;max-width:36rem}
+  .about .sig{font-family:var(--serif);font-style:italic;font-size:1.3rem;color:var(--green);margin-top:1.6rem}
+  .about-facts{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--line);border:1px solid var(--line);margin-top:2.2rem}
+  .fact{background:var(--ivory);padding:1.3rem 1.1rem}
+  .fact strong{font-family:var(--serif);font-weight:500;font-size:1.35rem;color:var(--green);display:block}
+  .fact span{font-size:.7rem;letter-spacing:.18em;text-transform:uppercase;color:var(--muted)}
+
+  /* ---------- gallery ---------- */
+  .gallery{padding:5.5rem 0}
+  .gal-grid{display:grid;grid-template-columns:1fr 1fr;gap:.7rem;margin-top:2.6rem}
+  .gal-grid img{width:100%;height:100%;object-fit:cover;aspect-ratio:1/1}
+  .gal-grid img:first-child{grid-column:1/-1;aspect-ratio:16/9}
+  .gal-grid img:nth-child(2){aspect-ratio:auto;grid-row:span 1}
+
+  /* ---------- reviews ---------- */
+  .reviews{background:var(--green);color:var(--ivory);padding:5.5rem 0}
+  .reviews .eyebrow{color:var(--sandstone)}
+  .reviews h2{color:var(--ivory);max-width:26rem}
+  .rev-grid{display:grid;gap:1px;background:rgba(247,245,239,.14);border:1px solid rgba(247,245,239,.14);margin-top:3rem}
+  .rev{background:var(--green);padding:2rem 1.6rem}
+  .rev .stars{display:flex;gap:3px;color:var(--sandstone);margin-bottom:1.1rem}
+  .rev .stars svg{width:14px;height:14px;fill:var(--sandstone)}
+  .rev blockquote{font-family:var(--serif);font-weight:300;font-size:1.08rem;line-height:1.5;font-style:italic}
+  .rev cite{display:block;margin-top:1.3rem;font-family:var(--sans);font-style:normal;font-size:.72rem;letter-spacing:.2em;text-transform:uppercase;color:var(--sandstone-soft)}
+
+  /* ---------- contact ---------- */
+  .contact{padding:5.5rem 0}
+  .contact-grid{display:grid;gap:3rem}
+  .contact h2{color:var(--green);margin-bottom:1.2rem}
+  .contact-list{list-style:none;margin-top:2rem;display:grid;gap:1.4rem}
+  .contact-list li{display:flex;gap:1.1rem;align-items:flex-start}
+  .contact-list svg{width:20px;height:20px;stroke-width:1.3;color:var(--green);flex:none;margin-top:.2rem}
+  .contact-list strong{display:block;font-weight:500;font-size:.7rem;letter-spacing:.2em;text-transform:uppercase;color:var(--muted);margin-bottom:.2rem}
+  .contact-list a,.contact-list p{font-family:var(--serif);font-size:1.2rem;color:var(--ink)}
+  .contact-list a:hover{color:var(--green)}
+  .map{width:100%;height:340px;border:1px solid var(--line);filter:grayscale(15%)}
+  iframe{display:block;width:100%;height:100%;border:0}
+
+  /* ---------- footer ---------- */
+  footer{background:var(--green);color:var(--sandstone-soft);padding:3.5rem 0 8rem}
+  .foot{display:grid;gap:2rem}
+  .foot img{max-height:56px;width:auto;height:auto}
+  .foot p{font-size:.85rem;max-width:26rem;color:rgba(247,245,239,.72)}
+  .foot-links{list-style:none;display:flex;flex-wrap:wrap;gap:1.6rem}
+  .foot-links a{font-size:.75rem;letter-spacing:.16em;text-transform:uppercase;color:var(--sandstone-soft)}
+  .foot-links a:hover{color:var(--ivory)}
+  .foot-fine{font-size:.72rem;color:rgba(247,245,239,.5);border-top:1px solid rgba(247,245,239,.14);padding-top:1.4rem}
+
+  /* ---------- whatsapp fab ---------- */
+  .fab{
+    position:fixed;right:1.1rem;bottom:1.1rem;z-index:70;
+    width:56px;height:56px;border-radius:50%;
+    background:#25D366;color:#fff;display:flex;align-items:center;justify-content:center;
+    box-shadow:0 8px 24px rgba(0,0,0,.25);transition:transform .3s;
+  }
+  .fab:hover{transform:scale(1.07)}
+  .fab svg{width:28px;height:28px}
+
+  /* ---------- desktop ---------- */
+  @media(min-width:760px){
+    .hero{padding:5rem 0 6.5rem}
+    .hero-grid{grid-template-columns:1fr 1.05fr;align-items:center;gap:4rem}
+    .hero-media{order:-1}
+    .hero-media img{height:560px}
+    .services{padding:7rem 0}
+    .svc{grid-template-columns:5rem 1fr 2.2fr;align-items:start;gap:2rem;padding:3rem 0}
+    .about{padding:7rem 0}
+    .about-grid{grid-template-columns:1fr 1.1fr;gap:5rem;align-items:center}
+    .about-media img{height:520px}
+    .gallery{padding:7rem 0}
+    .gal-grid{grid-template-columns:repeat(3,1fr);gap:1rem}
+    .gal-grid img:first-child{aspect-ratio:16/10}
+    .gal-grid img:nth-child(2){grid-column:span 1;aspect-ratio:1/1}
+    .rev-grid{grid-template-columns:1fr 1fr}
+    .contact{padding:7rem 0}
+    .contact-grid{grid-template-columns:1fr 1fr;gap:5rem;align-items:start}
+    .map{height:460px}
+    footer{padding:4.5rem 0 3rem}
+    .foot{grid-template-columns:1fr auto;align-items:end}
+    .foot-fine{margin-top:3rem}
+  }
+  @media(min-width:1000px){
+    .nav-desktop{display:flex;list-style:none;gap:2.2rem}
+    .nav-desktop a{font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;color:var(--charcoal);border-bottom:1px solid transparent;padding-bottom:2px;transition:border-color .3s}
+    .nav-desktop a:hover{border-color:var(--green)}
+    .burger{display:none}
+    .mobile-nav{display:none !important}
+    .rev-grid{grid-template-columns:repeat(3,1fr)}
+  }
+</style>
+<style data-starter-logo-fit>img[src*="starter-logo/logo-"]{object-fit:contain!important;object-position:left center}</style></head>
+<body>
+
+<!-- ================= HEADER ================= -->
+<header>
+  <div class="wrap hdr">
+    <a class="logo-link" href="#top" aria-label="Oak Landscapes Ltd — home">
+      <img src="starter-logo/logo-wide.png" alt="Oak Landscapes Ltd">
+    </a>
+    <nav aria-label="Primary">
+      <ul class="nav-desktop">
+        <li><a href="#services">Services</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#work">Our Work</a></li>
+        <li><a href="#reviews">Reviews</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+    <div class="hdr-actions">
+      <a class="btn btn-solid" href="tel:07473086595">Call</a>
+      <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false" aria-controls="mobileNav">
+        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="1.6" class="icon-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="1.6" class="icon-close" viewBox="0 0 24 24"><path d="m6 6 12 12m0-12L6 18"/></svg>
+      </button>
+    </div>
+  </div>
+  <div class="mobile-nav" id="mobileNav">
+    <div class="wrap">
+      <ul>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#work">Our Work</a></li>
+        <li><a href="#reviews">Reviews</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <a class="btn btn-ghost" href="tel:07473086595">Call</a>
+      <div style="height:1.4rem"></div>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- ================= HERO ================= -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div class="hero-media reveal">
+        <img src="./images/image-customer-9c87fd58b0.webp" alt="A transformed garden by Oak Landscapes" loading="eager" fetchpriority="high" srcset="images/optimized/image-customer-9c87fd58b0.webp-480w.webp 480w, images/optimized/image-customer-9c87fd58b0.webp-960w.webp 960w" style="object-position: 3% 50% !important;">
+        <div class="hero-badge">
+          <div class="stars" aria-hidden="true">
+            <svg width="20" height="20" fill="currentColor" viewBox="0 0 24 24"><path d="m12 2 3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg>
+            <svg width="20" height="20" fill="currentColor" viewBox="0 0 24 24"><path d="m12 2 3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg>
+            <svg width="20" height="20" fill="currentColor" viewBox="0 0 24 24"><path d="m12 2 3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg>
+            <svg width="20" height="20" fill="currentColor" viewBox="0 0 24 24"><path d="m12 2 3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg>
+            <svg width="20" height="20" fill="currentColor" viewBox="0 0 24 24"><path d="m12 2 3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg>
+          </div>
+          <div><strong>5.0 rating</strong><span>31 Google reviews</span></div>
+        </div>
+      </div>
+      <div>
+        <p class="eyebrow reveal">Orpington &middot; Bromley &middot; Kent</p>
+        <h1 class="reveal d1">Garden Transformations, Patios &amp; Fencing in Orpington, Kent</h1>
+        <p class="lede reveal d2">Ben and Harry transform gardens across Orpington, Bromley and Kent. Full garden makeovers, patios, regrouting, gates and fencing. You get a detailed quote, tidy work and they are open 7 days a week.</p>
+        <div class="hero-cta reveal d3">
+          <a class="btn btn-solid btn-lg" href="tel:07473086595">Call Ben &amp; Harry</a>
+          <a class="btn btn-ghost btn-lg" href="#contact">Get a Quote</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= STRIP ================= -->
+  <div class="strip" aria-hidden="true">
+    <div class="strip-track">
+      <span>Garden Transformations <i></i> Patios &amp; Paving <i></i> Regrouting <i></i> Gates &amp; Fencing <i></i> Open 7 Days a Week <i></i></span>
+      <span>Garden Transformations <i></i> Patios &amp; Paving <i></i> Regrouting <i></i> Gates &amp; Fencing <i></i> Open 7 Days a Week <i></i></span>
+    </div>
+  </div>
+
+  <!-- ================= SERVICES ================= -->
+  <section class="services" id="services">
+    <div class="wrap">
+      <div class="services-head">
+        <p class="eyebrow reveal">What we do</p>
+        <h2 class="reveal d1">Garden services across Orpington, Bromley and Kent</h2>
+      </div>
+
+      <div class="svc reveal">
+        <span class="svc-num">01</span>
+        <div class="svc-icon"><i data-lucide="trees"></i></div>
+        <div>
+          <h3>Complete Garden Makeovers</h3>
+          <p>We take your garden from tired to transformed. Full design and build work, planned around how your family actually uses the space.</p>
+        </div>
+      </div>
+
+      <div class="svc reveal">
+        <span class="svc-num">02</span>
+        <div class="svc-icon"><i data-lucide="layout-grid"></i></div>
+        <div>
+          <h3>Patios, Paving &amp; Regrouting</h3>
+          <p>New stone patios and pathways, plus specialist patio restoration. We reset loose slabs and finish the joints clean.</p>
+        </div>
+      </div>
+
+      <div class="svc reveal">
+        <span class="svc-num">03</span>
+        <div class="svc-icon"><i data-lucide="fence"></i></div>
+        <div>
+          <h3>Garden Gates &amp; Fencing</h3>
+          <p>Custom side gates, timber fencing and neat boundary finishes, matched to your garden and built to last.</p>
+        </div>
+      </div>
+
+      <div class="svc reveal">
+        <span class="svc-num">04</span>
+        <div class="svc-icon"><i data-lucide="clipboard-list"></i></div>
+        <div>
+          <h3>Detailed Transparent Quotes</h3>
+          <p>You get an itemised cost breakdown, so you always know exactly what you are paying for. And we keep the site tidy throughout.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= ABOUT ================= -->
+  <section class="about" id="about">
+    <div class="wrap about-grid">
+      <div class="about-media reveal">
+        <img src="./images/image-customer-5ad1f443ca.webp" alt="Landscaping work by Ben and Harry" loading="lazy" decoding="async" srcset="images/optimized/image-customer-5ad1f443ca.webp-480w.webp 480w, images/optimized/image-customer-5ad1f443ca.webp-960w.webp 960w">
+        <img class="accent" src="./images/image-customer-4f7ca49435.webp" alt="Detail of a finished Oak Landscapes project" loading="lazy" decoding="async" srcset="images/optimized/image-customer-4f7ca49435.webp-480w.webp 480w, images/optimized/image-customer-4f7ca49435.webp-960w.webp 960w" style="object-position: 50% 100% !important;">
+      </div>
+      <div>
+        <p class="eyebrow reveal">About Oak Landscapes</p>
+        <h2 class="reveal d1">Run by Ben and Harry in Orpington, Kent</h2>
+        <p class="reveal d2">Ben and Harry run Oak Landscapes Ltd on a simple promise: clear communication from the first quote to the final sweep-up. Customers often mention the little details. They match a new gate to existing fencing, plan the hardware around broadband cables, and leave your garden cleaner than they found it.</p>
+        <p class="reveal d2">That approach has earned a spotless 5.0-star rating across 31 verified Google reviews, with customers recommending them without hesitation for complete garden revamps, patio installations, regrouting and custom gates.</p>
+        <p class="sig reveal d3">Ben &amp; Harry</p>
+        <div class="about-facts reveal d3">
+          <div class="fact"><strong>5.0</strong><span>Google rating</span></div>
+          <div class="fact"><strong>31</strong><span>Verified reviews</span></div>
+          <div class="fact"><strong>7 days</strong><span>Open every week</span></div>
+          <div class="fact"><strong>Kent</strong><span>Where we work</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= GALLERY ================= -->
+  <section class="gallery" id="work">
+    <div class="wrap">
+      <p class="eyebrow reveal">Our work</p>
+      <h2 class="reveal d1">See our recent garden work</h2>
+      <div class="gal-grid">
+        <img class="reveal" src="./images/image-customer-6ab662143c.webp" alt="Completed garden transformation" loading="lazy" decoding="async" srcset="images/optimized/image-customer-6ab662143c.webp-480w.webp 480w, images/optimized/image-customer-6ab662143c.webp-960w.webp 960w">
+        <img class="reveal" src="./images/image-customer-d6b88e6e02.webp" alt="Patio and paving project" loading="lazy" decoding="async" srcset="images/optimized/image-customer-d6b88e6e02.webp-480w.webp 480w, images/optimized/image-customer-d6b88e6e02.webp-960w.webp 960w">
+        <img class="reveal" src="./images/image-customer-8ffa38a169.webp" alt="Garden gate and fencing work" loading="lazy" decoding="async" srcset="images/optimized/image-customer-8ffa38a169.webp-480w.webp 480w, images/optimized/image-customer-8ffa38a169.webp-960w.webp 960w">
+        <img class="reveal" src="./images/image-customer-9c87fd58b0.webp" alt="Finished landscaping detail" loading="lazy" decoding="async" srcset="images/optimized/image-customer-9c87fd58b0.webp-480w.webp 480w, images/optimized/image-customer-9c87fd58b0.webp-960w.webp 960w">
+        <img class="reveal" src="./images/image-customer-5ad1f443ca.webp" alt="Garden borders and stonework" loading="lazy" decoding="async" srcset="images/optimized/image-customer-5ad1f443ca.webp-480w.webp 480w, images/optimized/image-customer-5ad1f443ca.webp-960w.webp 960w">
+        <img class="reveal" src="./images/image-customer-4f7ca49435.webp" alt="Restored patio finish" loading="lazy" decoding="async" srcset="images/optimized/image-customer-4f7ca49435.webp-480w.webp 480w, images/optimized/image-customer-4f7ca49435.webp-960w.webp 960w">
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= REVIEWS ================= -->
+  <section class="reviews" id="reviews">
+    <div class="wrap">
+      <p class="eyebrow reveal">Reviews</p>
+      <h2 class="reveal d1">Rated 5.0 by 31 Google reviews</h2>
+      <div class="rev-grid">
+        <article class="rev reveal">
+          <div class="stars" aria-label="5 stars">
+            <svg width="20" height="20" viewBox="0 0 24 24"><path d="m12 2 3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg><svg width="20" height="20" viewBox="0 0 24 24"><path d="m12 2 3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg><svg width="20" height="20" viewBox="0 0 24 24"><path d="m12 2 3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg><svg width="20" height="20" viewBox="0 0 24 24"><path d="m12 2 3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg><svg width="20" height="20" viewBox="0 0 24 24"><path d="m12 2 3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg>
+          </div>
+          <blockquote>“They did an incredible job of regrouting our patio. A very detailed and clear quote helped us understand the cost breakdown. They treated our garden with utmost respect and kept a very tidy site throughout.”</blockquote>
+          <cite>Marc Farrelly</cite>
+        </article>
+        <article class="rev reveal d1">
+          <div class="stars" aria-label="5 stars">
+            <svg width="20" height="20" viewBox="0 0 24 24"><path d="m12 2 3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg><svg width="20" height="20" viewBox="0 0 24 24"><path d="m12 2 3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg><svg width="20" height="20" viewBox="0 0 24 24"><path d="m12 2 3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg><svg width="20" height="20" viewBox="0 0 24 24"><path d="m12 2 3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg><svg width="20" height="20" viewBox="0 0 24 24"><path d="m12 2 3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg>
+          </div>
+          <blockquote>“It's these extra considerations and attention to detail that really make a difference. Ben even made adjustments so our broadband cables could still pass through. We are so pleased with the result.”</blockquote>
+          <cite>Darcie B</cite>
+        </article>
+        <article class="rev reveal d2">
+          <div class="stars" aria-label="5 stars">
+            <svg width="20" height="20" viewBox="0 0 24 24"><path d="m12 2 3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg><svg width="20" height="20" viewBox="0 0 24 24"><path d="m12 2 3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg><svg width="20" height="20" viewBox="0 0 24 24"><path d="m12 2 3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg><svg width="20" height="20" viewBox="0 0 24 24"><path d="m12 2 3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg><svg width="20" height="20" viewBox="0 0 24 24"><path d="m12 2 3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg>
+          </div>
+          <blockquote>“The communication from start to finish was spot on. The quality of work was excellent and the end result was exactly what I wanted. They cleaned up perfectly after they left.”</blockquote>
+          <cite>Roya D</cite>
+        </article>
+        <article class="rev reveal">
+          <div class="stars" aria-label="5 stars">
+            <svg width="20" height="20" viewBox="0 0 24 24"><path d="m12 2 3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg><svg width="20" height="20" viewBox="0 0 24 24"><path d="m12 2 3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg><svg width="20" height="20" viewBox="0 0 24 24"><path d="m12 2 3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg><svg width="20" height="20" viewBox="0 0 24 24"><path d="m12 2 3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg><svg width="20" height="20" viewBox="0 0 24 24"><path d="m12 2 3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg>
+          </div>
+          <blockquote>“Oak Landscapes did an excellent job of rejuvenating our patio and replacing a section of fence. Communication was brilliant throughout and the garden was left clean and tidy every day.”</blockquote>
+          <cite>Claire Harris</cite>
+        </article>
+        <article class="rev reveal d1">
+          <div class="stars" aria-label="5 stars">
+            <svg width="20" height="20" viewBox="0 0 24 24"><path d="m12 2 3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg><svg width="20" height="20" viewBox="0 0 24 24"><path d="m12 2 3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg><svg width="20" height="20" viewBox="0 0 24 24"><path d="m12 2 3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg><svg width="20" height="20" viewBox="0 0 24 24"><path d="m12 2 3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg><svg width="20" height="20" viewBox="0 0 24 24"><path d="m12 2 3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg>
+          </div>
+          <blockquote>“Couldn't recommend highly enough! They've done such a transformation with real attention to detail, working incredibly hard during a persistent heatwave. Front garden and driveway next!!”</blockquote>
+          <cite>Tom Wackett</cite>
+        </article>
+        <article class="rev reveal d2">
+          <div class="stars" aria-label="5 stars">
+            <svg width="20" height="20" viewBox="0 0 24 24"><path d="m12 2 3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg><svg width="20" height="20" viewBox="0 0 24 24"><path d="m12 2 3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg><svg width="20" height="20" viewBox="0 0 24 24"><path d="m12 2 3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg><svg width="20" height="20" viewBox="0 0 24 24"><path d="m12 2 3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg><svg width="20" height="20" viewBox="0 0 24 24"><path d="m12 2 3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg>
+          </div>
+          <blockquote>“Ben and Harry are lovely guys to have around and we would not hesitate to use them again.”</blockquote>
+          <cite>Claire Harris</cite>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= CONTACT ================= -->
+  <section class="contact" id="contact">
+    <div class="wrap contact-grid">
+      <div>
+        <p class="eyebrow reveal">Get in touch</p>
+        <h2 class="reveal d1">Call or WhatsApp Ben and Harry for a detailed garden quote</h2>
+        <p class="lede reveal d2">Every job starts with an itemised quote, so you know the full cost before we lift a shovel. No hidden extras.</p>
+        <ul class="contact-list reveal d2">
+          <li>
+            <i data-lucide="phone"></i>
+            <div><strong>Telephone</strong><a href="tel:07473086595">07473 086595</a></div>
+          </li>
+          <li>
+            <i data-lucide="message-circle"></i>
+            <div><strong>WhatsApp</strong><a href="https://wa.me/447473086595" target="_blank" rel="noopener">Message us on WhatsApp</a></div>
+          </li>
+          <li>
+            <i data-lucide="mail"></i>
+            <div><strong>Email</strong><a href="mailto:oaklandscapes22@gmail.com">oaklandscapes22@gmail.com</a></div>
+          </li>
+          <li>
+            <i data-lucide="map-pin"></i>
+            <div><strong>Based at</strong><p>5 Dane Cl, Orpington, Kent BR6 7DS</p></div>
+          </li>
+          <li>
+            <i data-lucide="clock"></i>
+            <div><strong>Hours</strong><p>Open 7 days a week</p></div>
+          </li>
+        </ul>
+        <div class="hero-cta reveal d3">
+          <a class="btn btn-solid btn-lg" href="tel:07473086595">Call</a>
+          <a class="btn btn-ghost btn-lg" href="https://wa.me/447473086595" target="_blank" rel="noopener">WhatsApp</a>
+        </div>
+      </div>
+      <div class="reveal d1">
+        <div class="map">
+          <iframe
+            title="Oak Landscapes Ltd on Google Maps"
+            src="https://www.google.com/maps/embed?origin=mfe&pb=!1m2!2m1!1s5+Dane+Cl%2C+Orpington%2C+Kent+BR6+7DS"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            allowfullscreen></iframe>
+        </div>
+        <p style="margin-top:1rem;font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)">Serving Orpington, Bromley &amp; Kent &middot; <a href="https://www.google.com/maps/place/Oak+Landscapes+Ltd/data=!4m7!3m6!1s0xa77da8e1115aaf01:0x684d49e8b6393d5c!8m2!3d51.3607288!4d0.0771892!16s%2Fg%2F11kp_027yf!19sChIJAa9aEeGofacRXD05tuhJTWg?authuser=0&hl=en&g_ep=EgoyMDI2MTIxNi4wIJJjKgBIAVAD&rclk=1" target="_blank" rel="noopener" style="color:var(--green);border-bottom:1px solid var(--line)">Open in Google Maps</a></p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- ================= FOOTER ================= -->
+<footer>
+  <div class="wrap foot">
+    <div>
+      <img src="starter-logo/logo-wide-dark.png" alt="Oak Landscapes Ltd">
+      <p style="margin-top:1.2rem">Complete garden transformations, patios, regrouting, gates and fencing, serving Orpington, Bromley &amp; Kent. Call or WhatsApp Ben and Harry on 07473 086595.</p>
+    </div>
+    <ul class="foot-links">
+      <li><a href="#services">Services</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#work">Our Work</a></li>
+      <li><a href="#reviews">Reviews</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </div>
+  <div class="wrap">
+    <p class="foot-fine">&copy; <span id="yr"></span> Oak Landscapes Ltd &middot; 5 Dane Cl, Orpington, Kent BR6 7DS &middot; Open 7 days a week</p>
+  </div>
+</footer>
+
+<!-- ================= WHATSAPP FAB ================= -->
+<a class="fab" href="https://wa.me/447473086595" target="_blank" rel="noopener" aria-label="Chat with Oak Landscapes on WhatsApp">
+  <svg width="20" height="20" fill="currentColor" aria-hidden="true" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52s.198-.298.298-.497c.099-.198.05-.371-.025-.52s-.669-1.612-.916-2.207c-.242-.579-.487-.5-.669-.51a13 13 0 0 0-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074s2.096 3.2 5.077 4.487c.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413s.248-1.289.173-1.413c-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.82 9.82 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.82 11.82 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.9 11.9 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.82 11.82 0 0 0-3.48-8.413"/></svg>
+</a>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "name": "Oak Landscapes Ltd",
+  "description": "Complete garden transformations, patios, regrouting, gates and fencing in Orpington, Kent. 5.0-star rating across 31 Google reviews.",
+  "telephone": "07473 086595",
+  "email": "oaklandscapes22@gmail.com",
+  "url": "https://www.google.com/maps/place/Oak+Landscapes+Ltd/data=!4m7!3m6!1s0xa77da8e1115aaf01:0x684d49e8b6393d5c!8m2!3d51.3607288!4d0.0771892!16s%2Fg%2F11kp_027yf!19sChIJAa9aEeGofacRXD05tuhJTWg?authuser=0&hl=en",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "5 Dane Cl",
+    "addressLocality": "Orpington",
+    "addressRegion": "Kent",
+    "postalCode": "BR6 7DS",
+    "addressCountry": "GB"
+  },
+  "areaServed": ["Orpington", "Bromley", "Kent"],
+  "openingHours": "Mo-Su 00:00-23:59",
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": "5.0",
+    "reviewCount": "31"
+  }
+}
+</script>
+
+<script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
+<script>
+  lucide.createIcons();
+
+  // Mobile menu
+  const burger = document.getElementById('burger');
+  const mobileNav = document.getElementById('mobileNav');
+  burger.addEventListener('click', () => {
+    const open = mobileNav.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open);
+    burger.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+    burger.querySelector('.icon-menu').style.display = open ? 'none' : 'block';
+    burger.querySelector('.icon-close').style.display = open ? 'block' : 'none';
+  });
+  mobileNav.querySelectorAll('a').forEach(a => a.addEventListener('click', () => {
+    mobileNav.classList.remove('open');
+    burger.setAttribute('aria-expanded', 'false');
+    burger.setAttribute('aria-label', 'Open menu');
+    burger.querySelector('.icon-menu').style.display = 'block';
+    burger.querySelector('.icon-close').style.display = 'none';
+  }));
+
+  // Scroll reveal
+  const io = new IntersectionObserver(entries => {
+    entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
+  }, { threshold: 0.12 });
+  document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+
+  // Footer year
+  document.getElementById('yr').textContent = new Date().getFullYear();
+</script>
+<script>document.addEventListener('DOMContentLoaded', function () { if (window.lucide) lucide.createIcons(); });</script></body>
+</html>

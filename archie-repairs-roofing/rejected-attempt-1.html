@@ -1,0 +1,328 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Archie Repairs | Roofing Specialist in Chester, Tarporley &amp; Cheshire</title>
+<meta name="description" content="Family-run roofing specialist in Chester. Roof repairs, chimney lead flashing, new roofs, roof windows &amp; guttering. 4.9★ from 71 Google reviews. Call Archie on 07424 421627.">
+<link rel="icon" href="starter-logo/logo-wide.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --charcoal:#26262a;
+  --charcoal-2:#303034;
+  --terracotta:#c03018;
+  --terracotta-soft:#c06030;
+  --stone:#f6f2ec;
+  --stone-2:#efe8dd;
+  --ink:#2b2b2e;
+  --muted:#6b6862;
+  --white:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(38,38,42,.10);
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:'Inter',sans-serif;color:var(--ink);background:var(--stone);line-height:1.6;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:inherit}
+h1,h2,h3{font-family:'Fraunces',serif;font-weight:600;line-height:1.15}
+.wrap{width:min(1140px,100% - 2.5rem);margin-inline:auto}
+.eyebrow{display:inline-flex;align-items:center;gap:.5rem;font-size:.78rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--terracotta)}
+.eyebrow::before{content:"";width:26px;height:2px;background:var(--terracotta);border-radius:2px}
+.section{padding:4.5rem 0}
+.section-head{max-width:620px;margin-bottom:2.5rem}
+.section-head h2{font-size:clamp(1.7rem,4.5vw,2.4rem);margin-top:.6rem}
+.section-head p{color:var(--muted);margin-top:.8rem}
+.btn{display:inline-flex;align-items:center;gap:.55rem;font-weight:600;font-size:.95rem;padding:.85rem 1.5rem;border-radius:999px;text-decoration:none;border:0;cursor:pointer;transition:transform .2s ease,box-shadow .2s ease,background .2s ease}
+.btn svg{width:18px;height:18px}
+.btn-primary{background:var(--terracotta);color:#fff;box-shadow:0 8px 20px rgba(192,48,24,.28)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 26px rgba(192,48,24,.35)}
+.btn-ghost{background:transparent;color:#fff;border:1.5px solid rgba(255,255,255,.35)}
+.btn-ghost:hover{border-color:#fff;transform:translateY(-2px)}
+.btn-dark{background:var(--charcoal);color:#fff}
+.btn-dark:hover{transform:translateY(-2px);box-shadow:var(--shadow)}
+
+/* Header */
+header{position:sticky;top:0;z-index:60;background:var(--stone);border-bottom:1px solid rgba(38,38,42,.08);transition:box-shadow .25s ease}
+header.scrolled{box-shadow:0 6px 24px rgba(38,38,42,.10)}
+.nav{display:flex;align-items:center;gap:1rem;min-height:68px}
+.logo-link{display:flex;flex:1 1 auto;min-width:0;align-items:center;text-decoration:none}
+.logo-link img{display:block;width:auto;height:auto;max-width:100%;max-height:48px}
+.nav-actions{flex:none;display:flex;align-items:center;gap:.6rem}
+.nav .btn{padding:.6rem 1.15rem;font-size:.88rem}
+.burger{display:none;background:none;border:1.5px solid rgba(38,38,42,.2);border-radius:10px;width:44px;height:44px;align-items:center;justify-content:center;color:var(--charcoal);cursor:pointer}
+.burger svg{width:22px;height:22px}
+.mobile-menu{display:none;background:var(--stone);border-bottom:1px solid rgba(38,38,42,.08);padding:.5rem 0 1.25rem}
+.mobile-menu.open{display:block}
+.mobile-menu a{display:flex;align-items:center;gap:.7rem;padding:.8rem 0;text-decoration:none;font-weight:600;color:var(--charcoal);border-bottom:1px solid rgba(38,38,42,.07)}
+.mobile-menu a svg{width:18px;height:18px;color:var(--terracotta)}
+.mobile-menu .btn{width:100%;justify-content:center;margin-top:1rem}
+
+/* Hero */
+.hero{position:relative;background:var(--charcoal);color:#fff;overflow:hidden;padding:4.5rem 0 5rem}
+.glow{position:absolute;border-radius:50%;filter:blur(90px);opacity:.5;pointer-events:none}
+.glow-a{width:420px;height:420px;background:var(--terracotta);top:-160px;right:-120px;animation:drift 12s ease-in-out infinite alternate}
+.glow-b{width:340px;height:340px;background:var(--terracotta-soft);bottom:-140px;left:-100px;opacity:.35;animation:drift 15s ease-in-out infinite alternate-reverse}
+@keyframes drift{from{transform:translate(0,0)}to{transform:translate(-40px,30px)}}
+.hero .wrap{position:relative;z-index:2}
+.hero-grid{display:grid;gap:2.5rem}
+.badge{display:inline-flex;align-items:center;gap:.6rem;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);padding:.45rem .9rem;border-radius:999px;font-size:.82rem;font-weight:600;color:#f0e9df}
+.badge .dot{width:8px;height:8px;border-radius:50%;background:var(--terracotta-soft);box-shadow:0 0 10px var(--terracotta-soft)}
+.hero h1{font-size:clamp(2.2rem,7.5vw,3.9rem);margin:1.1rem 0 .9rem;letter-spacing:-.01em}
+.hero h1 em{font-style:normal;color:#e8a488}
+.hero p.lede{color:rgba(255,255,255,.78);font-size:1.05rem;max-width:540px}
+.hero-ctas{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.8rem}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:2.6rem;border-top:1px solid rgba(255,255,255,.14);padding-top:1.6rem}
+.hero-stats .num{font-family:'Fraunces',serif;font-size:1.6rem;font-weight:700;color:#e8a488}
+.hero-stats .lbl{font-size:.8rem;color:rgba(255,255,255,.65);margin-top:.15rem}
+.hero-card{background:rgba(255,255,255,.06);backdrop-filter:blur(8px);border:1px solid rgba(255,255,255,.14);border-radius:var(--radius);padding:1.5rem}
+.hero-card h3{font-size:1.15rem;margin-bottom:1rem}
+.hero-card ul{list-style:none;display:grid;gap:.7rem}
+.hero-card li{display:flex;gap:.7rem;align-items:flex-start;font-size:.94rem;color:rgba(255,255,255,.85)}
+.hero-card li svg{width:18px;height:18px;color:#e8a488;flex:none;margin-top:3px}
+.hero-card .hours{margin-top:1.1rem;padding-top:1rem;border-top:1px solid rgba(255,255,255,.12);font-size:.85rem;color:rgba(255,255,255,.65)}
+
+/* Services */
+.services-grid{display:grid;gap:1.1rem}
+.svc{background:var(--white);border-radius:var(--radius);padding:1.6rem;border:1px solid rgba(38,38,42,.07);box-shadow:0 4px 14px rgba(38,38,42,.05);transition:transform .25s ease,box-shadow .25s ease;position:relative;overflow:hidden}
+.svc::after{content:"";position:absolute;left:0;top:0;bottom:0;width:4px;background:var(--terracotta);transform:scaleY(0);transform-origin:top;transition:transform .3s ease}
+.svc:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.svc:hover::after{transform:scaleY(1)}
+.svc .icon{width:48px;height:48px;border-radius:12px;background:var(--stone-2);display:flex;align-items:center;justify-content:center;margin-bottom:1rem;color:var(--terracotta)}
+.svc .icon svg{width:22px;height:22px}
+.svc h3{font-size:1.12rem;margin-bottom:.5rem}
+.svc p{color:var(--muted);font-size:.94rem}
+
+/* Why */
+.why{background:var(--charcoal);color:#fff}
+.why .section-head p{color:rgba(255,255,255,.65)}
+.why .eyebrow{color:#e8a488}
+.why .eyebrow::before{background:#e8a488}
+.why-grid{display:grid;gap:1rem}
+.why-item{display:flex;gap:1rem;align-items:flex-start;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.1);border-radius:var(--radius);padding:1.3rem}
+.why-item svg{width:22px;height:22px;color:#e8a488;flex:none;margin-top:2px}
+.why-item h3{font-size:1.02rem;margin-bottom:.25rem}
+.why-item p{font-size:.9rem;color:rgba(255,255,255,.68)}
+
+/* Reviews */
+.reviews-grid{display:grid;gap:1.1rem}
+.review{background:var(--white);border-radius:var(--radius);padding:1.6rem;border:1px solid rgba(38,38,42,.07);box-shadow:0 4px 14px rgba(38,38,42,.05);display:flex;flex-direction:column}
+.stars{display:flex;gap:2px;color:var(--terracotta);margin-bottom:.9rem}
+.stars svg{width:16px;height:16px;fill:currentColor}
+.review blockquote{font-size:.93rem;color:#4c4a46;flex:1}
+.review .who{display:flex;align-items:center;gap:.8rem;margin-top:1.2rem}
+.review .who img{width:46px;height:46px;border-radius:50%;object-fit:cover;object-position:center 20%}
+.review .who .name{font-weight:700;font-size:.92rem}
+.review .who .meta{font-size:.78rem;color:var(--muted)}
+.review .who .badge-v{margin-left:auto;display:inline-flex;align-items:center;gap:.3rem;font-size:.72rem;font-weight:700;color:var(--terracotta);background:rgba(192,48,24,.08);padding:.3rem .6rem;border-radius:999px;white-space:nowrap}
+.review .who .badge-v svg{width:12px;height:12px}
+
+/* About + map */
+.about-grid{display:grid;gap:2.2rem}
+.about-copy p{color:var(--muted);margin-top:.9rem}
+.about-copy .facts{display:grid;gap:.7rem;margin-top:1.6rem}
+.about-copy .facts li{display:flex;gap:.7rem;align-items:flex-start;list-style:none;font-size:.94rem}
+.about-copy .facts svg{width:18px;height:18px;color:var(--terracotta);flex:none;margin-top:3px}
+.map-card{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);border:1px solid rgba(38,38,42,.08);background:var(--white)}
+.map-card iframe{width:100%;height:300px;border:0;display:block}
+.map-card .map-foot{padding:1.1rem 1.3rem;display:flex;gap:.7rem;align-items:flex-start;font-size:.9rem}
+.map-card .map-foot svg{width:18px;height:18px;color:var(--terracotta);flex:none;margin-top:3px}
+
+/* CTA band */
+.cta-band{background:linear-gradient(135deg,var(--terracotta),#8e1f0e);color:#fff;border-radius:calc(var(--radius) + 4px);padding:2.6rem 1.6rem;text-align:center;position:relative;overflow:hidden}
+.cta-band::before{content:"";position:absolute;width:280px;height:280px;border-radius:50%;background:rgba(255,255,255,.12);filter:blur(60px);top:-100px;right:-60px}
+.cta-band h2{font-size:clamp(1.6rem,4.5vw,2.2rem);position:relative}
+.cta-band p{margin:.7rem auto 1.6rem;max-width:480px;color:rgba(255,255,255,.85);position:relative;font-size:.98rem}
+.cta-band .btn-white{background:#fff;color:var(--terracotta);position:relative;font-weight:700}
+.cta-band .btn-white:hover{transform:translateY(-2px);box-shadow:0 12px 26px rgba(0,0,0,.25)}
+.cta-band .phones{display:flex;flex-wrap:wrap;justify-content:center;gap:1.4rem;margin-top:1.5rem;position:relative;font-weight:600;font-size:.95rem}
+.cta-band .phones a{display:inline-flex;align-items:center;gap:.5rem;color:#fff;text-decoration:none}
+.cta-band .phones svg{width:16px;height:16px}
+
+/* Footer */
+footer{background:var(--charcoal);color:rgba(255,255,255,.7);padding:3rem 0 7rem}
+.foot-grid{display:grid;gap:2rem}
+footer .logo-link img{max-height:42px}
+footer h4{color:#fff;font-size:.85rem;letter-spacing:.1em;text-transform:uppercase;margin-bottom:.9rem;font-family:'Inter',sans-serif;font-weight:700}
+footer ul{list-style:none;display:grid;gap:.55rem;font-size:.92rem}
+footer a{text-decoration:none}
+footer a:hover{color:#fff}
+footer .contact-line{display:flex;gap:.6rem;align-items:flex-start;font-size:.92rem;margin-bottom:.55rem}
+footer .contact-line svg{width:16px;height:16px;color:#e8a488;flex:none;margin-top:3px}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:2.4rem;padding-top:1.4rem;font-size:.8rem;color:rgba(255,255,255,.5)}
+
+/* FAB */
+.fab{position:fixed;right:18px;bottom:18px;z-index:70;width:58px;height:58px;border-radius:50%;background:#25d366;display:flex;align-items:center;justify-content:center;box-shadow:0 10px 24px rgba(37,211,102,.45);transition:transform .2s ease}
+.fab:hover{transform:scale(1.08)}
+.fab svg{width:28px;height:28px;color:#fff;fill:#fff}
+
+/* Reveal */
+.reveal{opacity:0;transform:translateY(26px);transition:opacity .7s ease,transform .7s ease}
+.reveal.in{opacity:1;transform:none}
+
+@media(min-width:720px){
+  .services-grid{grid-template-columns:repeat(2,1fr)}
+  .why-grid{grid-template-columns:repeat(2,1fr)}
+  .reviews-grid{grid-template-columns:repeat(2,1fr)}
+  .about-grid{grid-template-columns:1.1fr 1fr;align-items:start}
+  .foot-grid{grid-template-columns:1.4fr 1fr 1fr}
+  .section{padding:5.5rem 0}
+}
+@media(min-width:960px){
+  .hero{padding:6.5rem 0 6rem}
+  .hero-grid{grid-template-columns:1.25fr .85fr;align-items:center;gap:3.5rem}
+  .hero-stats{max-width:520px}
+  .services-grid{grid-template-columns:repeat(4,1fr)}
+  .reviews-grid{grid-template-columns:repeat(3,1fr)}
+  .why-grid{grid-template-columns:repeat(3,1fr)}
+  .cta-band{padding:3.5rem 2rem}
+}
+@media(max-width:899px){
+  .nav .btn.btn-primary{display:none}
+  .burger{display:flex}
+}
+</style>
+</head>
+<body>
+
+<header id="header">
+  <div class="wrap nav">
+    <a href="#top" class="logo-link" aria-label="Archie Repairs Building and Roofing Services — home">
+      <img src="starter-logo/logo-wide.png" alt="Archie Repairs Building and Roofing Services logo">
+    </a>
+    <div class="nav-actions">
+      <a href="tel:07424421627" class="btn btn-primary">Call</a>
+      <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu">
+        <svg id="burgerIcon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="4" y1="7" x2="20" y2="7"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="17" x2="20" y2="17"/></svg>
+      </button>
+    </div>
+  </div>
+  <nav class="mobile-menu" id="mobileMenu" aria-label="Mobile navigation">
+    <div class="wrap">
+      <a href="#services"><i data-lucide="hammer"></i>Services</a>
+      <a href="#why"><i data-lucide="shield-check"></i>Why Archie</a>
+      <a href="#reviews"><i data-lucide="star"></i>Reviews</a>
+      <a href="#about"><i data-lucide="map-pin"></i>Find Us</a>
+      <a href="tel:07424421627" class="btn btn-primary">Call 07424 421627</a>
+    </div>
+  </nav>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="glow glow-a"></div>
+    <div class="glow glow-b"></div>
+    <div class="wrap hero-grid">
+      <div>
+        <span class="badge"><span class="dot"></span>Family-run roofing specialist · Chester</span>
+        <h1>Roofs repaired properly, <em>the first time</em>.</h1>
+        <p class="lede">From chimney flashing leaks other roofers missed to partial and full new roofs, roof windows and guttering — Archie and his team look after homes across Chester, Tarporley &amp; Cheshire.</p>
+        <div class="hero-ctas">
+          <a href="tel:07424421627" class="btn btn-primary"><i data-lucide="phone"></i>Call Archie</a>
+          <a href="#services" class="btn btn-ghost"><i data-lucide="arrow-down"></i>Our Services</a>
+        </div>
+        <div class="hero-stats">
+          <div><div class="num">4.9★</div><div class="lbl">Google rating</div></div>
+          <div><div class="num">71</div><div class="lbl">Verified reviews</div></div>
+          <div><div class="num">Family</div><div class="lbl">Run &amp; owned</div></div>
+        </div>
+      </div>
+      <div class="hero-card">
+        <h3>Free roofing quotes</h3>
+        <ul>
+          <li><i data-lucide="check-circle-2"></i>Prompt emergency call-outs after storm damage</li>
+          <li><i data-lucide="check-circle-2"></i>Honest advice and clear, reasonable pricing</li>
+          <li><i data-lucide="check-circle-2"></i>Clean, tidy work — your home left as we found it</li>
+          <li><i data-lucide="check-circle-2"></i>Trusted for tricky flashing leaks others miss</li>
+        </ul>
+        <div class="hours">Monday–Saturday 8:00 AM–8:00 PM · Sunday closed</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services -->
+  <section class="section" id="services">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="eyebrow">Services</span>
+        <h2>Every roofline job, done with a keen eye for detail</h2>
+        <p>Whether it is one slipped tile or a whole new roof, Archie treats your home like his own — and will not sign off a job until it meets his very high standard.</p>
+      </div>
+      <div class="services-grid">
+        <article class="svc reveal">
+          <div class="icon"><i data-lucide="wrench"></i></div>
+          <h3>Roof Leak &amp; Broken Tile Repairs</h3>
+          <p>Prompt diagnostics and weatherproof repairs for storm and solar-panel damage, so a small problem never becomes a soaked ceiling.</p>
+        </article>
+        <article class="svc reveal">
+          <div class="icon"><i data-lucide="layers"></i></div>
+          <h3>Chimney &amp; Lead Flashing Repairs</h3>
+          <p>Permanent fixes for persistent chimney leaks and flashing failures — properly stepped lead, secure ridge tiles and sound flaunching.</p>
+        </article>
+        <article class="svc reveal">
+          <div class="icon"><i data-lucide="home"></i></div>
+          <h3>New Roofs &amp; Roof Windows</h3>
+          <p>High-craft partial and full roof replacements plus skylight installations that transform dark spaces with natural light.</p>
+        </article>
+        <article class="svc reveal">
+          <div class="icon"><i data-lucide="droplets"></i></div>
+          <h3>Guttering &amp; Insulation Services</h3>
+          <p>Reliable roofline maintenance across Chester, Tarporley and Cheshire to keep rainwater moving and your home protected.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Why -->
+  <section class="section why" id="why">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="eyebrow">Why homeowners choose Archie</span>
+        <h2>A perfectionist on the roof, and a pleasure to deal with</h2>
+        <p>Punctual, professional, polite and open from the get-go — the qualities Chester homeowners mention again and again in their reviews.</p>
+      </div>
+      <div class="why-grid">
+        <div class="why-item reveal">
+          <i data-lucide="search"></i>
+          <div><h3>He finds what others miss</h3><p>Unstepped lead, cracked mortar, loose ridge tiles — Archie diagnoses the real cause before quoting the real fix.</p></div>
+        </div>
+        <div class="why-item reveal">
+          <i data-lucide="camera"></i>
+          <div><h3>Photos and honest advice</h3><p>Extra issues are photographed and shown to you, with clear options — never pressure, never surprises.</p></div>
+        </div>
+        <div class="why-item reveal">
+          <i data-lucide="badge-check"></i>
+          <div><h3>Work he is proud to sign off</h3><p>Precision lead flashing, dressed ridges and careful tile matching. If it is not up to standard, he keeps going.</p></div>
+        </div>
+        <div class="why-item reveal">
+          <i data-lucide="zap"></i>
+          <div><h3>Fast when it matters</h3><p>Emergency call-outs during storms and short-notice slots so damp and leaks are sorted quickly.</p></div>
+        </div>
+        <div class="why-item reveal">
+          <i data-lucide="sparkles"></i>
+          <div><h3>Clean and tidy throughout</h3><p>Nothing left lying around before the team leaves — a small thing that matters, especially with pets at home.</p></div>
+        </div>
+        <div class="why-item reveal">
+          <i data-lucide="handshake"></i>
+          <div><h3>Family-run, locally trusted</h3><p>Based in Chester and serving Cheshire, with repeat work for the same families year after year.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Reviews -->
+  <section class="section" id="reviews">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="eyebrow">Reviews</span>
+        <h2>4.9 stars across 71 verified Google reviews</h2>
+        <p>Real words from homeowners across Chester and Tarporley who trusted Archie with their roofs.</p>
+      </div>
+      <div class="reviews-grid">
+        <article class="review reveal">
+          <div class="stars"><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="

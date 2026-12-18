@@ -1,0 +1,533 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Branching Out Tree Work And Hedge Cutting | Tunbridge Wells</title>
+<meta name="description" content="Tree work, hedge cutting, overhanging tree reduction and garden clearance in Tunbridge Wells and West Kent. 5.0 stars across 41 Google reviews. Call Nick on 07849 463404.">
+<link rel="icon" href="starter-logo/logo-square.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,400;9..144,500;9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --emerald:#184818;
+    --emerald-deep:#0e2b0e;
+    --moss:#789078;
+    --sage:#aebba9;
+    --charcoal:#33372f;
+    --ink:#25291f;
+    --off-white:#f6f4ee;
+    --paper:#fdfcf9;
+    --line:#e3ded2;
+    --serif:"Fraunces",Georgia,serif;
+    --sans:"Inter",system-ui,sans-serif;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{font-family:var(--sans);background:var(--off-white);color:var(--charcoal);line-height:1.65;font-size:1rem;-webkit-font-smoothing:antialiased}
+  img{display:block;max-width:100%}
+  a{color:inherit;text-decoration:none}
+  ul{list-style:none}
+  .wrap{width:min(1180px,100% - 2.5rem);margin-inline:auto}
+  .serif{font-family:var(--serif)}
+
+  /* ---------- reveal animation ---------- */
+  .reveal{opacity:0;transform:translateY(26px);transition:opacity .9s cubic-bezier(.22,.61,.36,1),transform .9s cubic-bezier(.22,.61,.36,1)}
+  .reveal.in{opacity:1;transform:none}
+  .d1{transition-delay:.12s}.d2{transition-delay:.24s}.d3{transition-delay:.36s}
+  @media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}}
+
+  /* ---------- header ---------- */
+  header{position:sticky;top:0;z-index:60;background:var(--off-white);border-bottom:1px solid var(--line)}
+  .bar{display:flex;align-items:center;gap:1rem;padding:.8rem 0;min-height:64px}
+  .logo-link{display:flex;flex:1 1 auto;min-width:0;align-items:center}
+  .logo-link img{display:block;width:auto;height:auto;max-width:100%;max-height:48px}
+  .bar-actions{flex:none;display:flex;align-items:center;gap:.6rem}
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:.5rem;font-family:var(--sans);font-weight:600;font-size:.85rem;letter-spacing:.04em;padding:.72rem 1.4rem;border-radius:999px;border:1px solid transparent;cursor:pointer;transition:background .3s,color .3s,border-color .3s}
+  .btn i{width:1.05em;height:1.05em}
+  .btn-solid{background:var(--emerald);color:var(--off-white)}
+  .btn-solid:hover{background:var(--emerald-deep)}
+  .btn-ghost{border-color:var(--emerald);color:var(--emerald)}
+  .btn-ghost:hover{background:var(--emerald);color:var(--off-white)}
+  .btn-lg{padding:1rem 2rem;font-size:.95rem}
+  .hamburger{display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;border:1px solid var(--line);border-radius:999px;background:transparent;color:var(--emerald);cursor:pointer;transition:background .3s,color .3s}
+  .hamburger:hover{background:var(--emerald);color:var(--off-white)}
+  .hamburger i{width:20px;height:20px}
+  .btn-header-call{display:none}
+  @media(min-width:860px){.btn-header-call{display:inline-flex}.hamburger{display:none}}
+
+  /* mobile menu */
+  .menu{position:fixed;inset:0;z-index:70;background:var(--off-white);display:flex;flex-direction:column;padding:1.2rem 1.25rem 2.5rem;transform:translateX(100%);transition:transform .45s cubic-bezier(.22,.61,.36,1);visibility:hidden}
+  .menu.open{transform:none;visibility:visible}
+  .menu-top{display:flex;align-items:center;justify-content:space-between}
+  .menu-top img{max-height:40px;width:auto}
+  .menu-close{width:44px;height:44px;border:1px solid var(--line);border-radius:999px;background:transparent;color:var(--emerald);display:inline-flex;align-items:center;justify-content:center;cursor:pointer}
+  .menu nav{margin-top:3rem;display:flex;flex-direction:column;gap:.4rem}
+  .menu nav a{font-family:var(--serif);font-size:2rem;font-weight:400;color:var(--ink);padding:.55rem 0;border-bottom:1px solid var(--line);transition:color .3s}
+  .menu nav a:hover{color:var(--emerald)}
+  .menu-foot{margin-top:auto;display:flex;flex-direction:column;gap:.8rem}
+  .menu-foot a{font-size:.9rem;color:var(--charcoal);display:flex;align-items:center;gap:.6rem}
+  .menu-foot i{width:16px;height:16px;color:var(--emerald)}
+
+  /* ---------- hero ---------- */
+  .hero{padding:3.5rem 0 4rem}
+  .hero-grid{display:grid;gap:2.5rem;align-items:center}
+  .kicker{display:inline-flex;align-items:center;gap:.6rem;font-size:.72rem;font-weight:600;letter-spacing:.22em;text-transform:uppercase;color:var(--emerald)}
+  .kicker::before{content:"";width:2rem;height:1px;background:var(--moss)}
+  h1{font-family:var(--serif);font-weight:400;font-size:clamp(2.5rem,8.5vw,4.6rem);line-height:1.06;color:var(--ink);letter-spacing:-.01em;margin:1.2rem 0 1.4rem}
+  h1 em{font-style:italic;color:var(--emerald)}
+  .lede{font-size:1.05rem;color:#54584c;max-width:34rem}
+  .hero-cta{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:2rem}
+  .hero-rating{display:flex;align-items:center;gap:.7rem;margin-top:2.2rem;font-size:.85rem;color:var(--charcoal)}
+  .stars{display:flex;gap:2px;color:#b98a2e}
+  .stars i{width:15px;height:15px;fill:currentColor}
+  .hero-media{position:relative}
+  .hero-media img{width:100%;height:min(72vw,420px);object-fit:cover;border-radius:4px}
+  .hero-badge{position:absolute;left:1rem;bottom:1rem;background:var(--emerald);color:var(--off-white);padding:.9rem 1.2rem;border-radius:4px;font-size:.78rem;line-height:1.45;max-width:210px}
+  .hero-badge strong{font-family:var(--serif);font-size:1.3rem;font-weight:500;display:block;line-height:1.2}
+  @media(min-width:900px){
+    .hero{padding:5.5rem 0 6rem}
+    .hero-grid{grid-template-columns:1.05fr .95fr;gap:4.5rem}
+    .hero-media img{height:540px}
+    .hero-badge{left:1.6rem;bottom:1.6rem;padding:1.2rem 1.4rem}
+  }
+
+  /* ---------- marquee strip ---------- */
+  .strip{background:var(--emerald);color:var(--off-white);padding:.9rem 0;overflow:hidden}
+  .strip-track{display:flex;gap:3rem;white-space:nowrap;animation:slide 30s linear infinite;font-family:var(--serif);font-size:.95rem;font-style:italic;letter-spacing:.05em}
+  .strip-track i{width:14px;height:14px;vertical-align:-2px;margin-right:.6rem;opacity:.7}
+  @keyframes slide{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+
+  /* ---------- generic section ---------- */
+  section{padding:4.5rem 0}
+  .sec-head{max-width:44rem;margin-bottom:2.8rem}
+  h2{font-family:var(--serif);font-weight:400;font-size:clamp(1.9rem,5.5vw,2.9rem);line-height:1.12;color:var(--ink);margin:1rem 0 1rem;letter-spacing:-.01em}
+  h2 em{font-style:italic;color:var(--emerald)}
+  .sec-head p{color:#54584c}
+
+  /* ---------- about ---------- */
+  .about{background:var(--paper);border-block:1px solid var(--line)}
+  .about-grid{display:grid;gap:2.5rem}
+  .about-media{position:relative}
+  .about-media img{width:100%;height:min(70vw,380px);object-fit:cover;border-radius:4px}
+  .about-media img+img{position:absolute;right:-.5rem;bottom:-2rem;width:45%;height:26vw;max-height:180px;object-fit:cover;border:5px solid var(--paper);border-radius:4px}
+  .facts{margin-top:2rem;display:grid;grid-template-columns:1fr 1fr;gap:1.4rem}
+  .fact .num{font-family:var(--serif);font-size:2.1rem;color:var(--emerald);line-height:1}
+  .fact .lbl{font-size:.75rem;letter-spacing:.14em;text-transform:uppercase;color:#6d7264;margin-top:.35rem}
+  @media(min-width:900px){
+    .about-grid{grid-template-columns:1fr 1.1fr;gap:5rem;align-items:center}
+    .about-media img{height:520px}
+  }
+
+  /* ---------- services ---------- */
+  .svc-list{border-top:1px solid var(--line)}
+  .svc{display:grid;grid-template-columns:auto 1fr;gap:1.2rem;align-items:start;padding:1.7rem 0;border-bottom:1px solid var(--line);transition:background .3s}
+  .svc-num{font-family:var(--serif);font-style:italic;color:var(--moss);font-size:1.05rem;padding-top:.2rem}
+  .svc h3{font-family:var(--serif);font-weight:500;font-size:1.35rem;color:var(--ink);display:flex;align-items:center;gap:.7rem;margin-bottom:.35rem}
+  .svc h3 i{width:20px;height:20px;color:var(--emerald);flex:none}
+  .svc p{font-size:.95rem;color:#54584c;max-width:38rem}
+  @media(min-width:900px){
+    .svc{grid-template-columns:5rem 1fr;align-items:center;padding:2.2rem 0}
+    .svc:hover{background:rgba(24,72,24,.03)}
+  }
+
+  /* ---------- reviews (editorial asymmetric) ---------- */
+  .reviews{background:var(--emerald-deep);color:var(--off-white)}
+  .reviews .sec-head p{color:#c4cfc0}
+  .rev-grid{display:grid;gap:1.2rem}
+  .rev-card{background:rgba(246,244,238,.05);border:1px solid rgba(246,244,238,.12);border-radius:4px;padding:1.8rem 1.6rem;display:flex;flex-direction:column;gap:1rem}
+  .rev-card blockquote{font-family:var(--serif);font-weight:300;font-size:1.1rem;line-height:1.55;color:#eef0e8;flex:1}
+  .rev-card blockquote::before{content:"\201C";font-size:2rem;color:var(--sage);display:block;line-height:.4;margin-bottom:.8rem}
+  .rev-meta{display:flex;align-items:center;justify-content:space-between;gap:1rem;border-top:1px solid rgba(246,244,238,.12);padding-top:1rem}
+  .rev-meta .who{font-size:.85rem;font-weight:600;letter-spacing:.03em}
+  .rev-meta .stars i{width:13px;height:13px}
+  .rev-lead{grid-column:1/-1}
+  .rev-lead blockquote{font-size:clamp(1.35rem,4.5vw,1.9rem)}
+  .rev-lead blockquote::before{color:var(--moss)}
+  @media(min-width:760px){.rev-grid{grid-template-columns:1fr 1fr}.rev-lead{grid-column:1/-1}}
+  @media(min-width:1024px){
+    .rev-grid{grid-template-columns:repeat(12,1fr);gap:1.4rem}
+    .rev-lead{grid-column:1/8}
+    .rev-card:not(.rev-lead){grid-column:auto/span 6}
+    .rev-grid .rev-card:nth-of-type(2){grid-column:8/13;grid-row:1}
+    .rev-grid .rev-card:nth-of-type(3){grid-column:1/6}
+    .rev-grid .rev-card:nth-of-type(4){grid-column:6/11}
+    .rev-grid .rev-card:nth-of-type(5){grid-column:11/13;align-self:end}
+    .rev-grid .rev-card:nth-of-type(5) blockquote{font-size:.95rem}
+  }
+
+  /* ---------- gallery ---------- */
+  .gal{display:grid;grid-template-columns:1fr 1fr;gap:.7rem}
+  .gal img{width:100%;height:100%;object-fit:cover;border-radius:4px;aspect-ratio:1}
+  .gal figure:first-child{grid-column:1/-1;aspect-ratio:16/10}
+  .gal img{transition:transform .8s cubic-bezier(.22,.61,.36,1)}
+  .gal figure{overflow:hidden;border-radius:4px}
+  .gal figure:hover img{transform:scale(1.04)}
+  @media(min-width:860px){
+    .gal{grid-template-columns:repeat(4,1fr);gap:1rem}
+    .gal figure:first-child{grid-column:1/3;grid-row:1/3;aspect-ratio:auto}
+    .gal figure:not(:first-child){aspect-ratio:1}
+  }
+
+  /* ---------- contact ---------- */
+  .contact{background:var(--paper);border-top:1px solid var(--line)}
+  .contact-grid{display:grid;gap:2.6rem}
+  .c-row{display:flex;gap:1rem;align-items:flex-start;padding:1.3rem 0;border-bottom:1px solid var(--line)}
+  .c-row i{width:20px;height:20px;color:var(--emerald);flex:none;margin-top:.2rem}
+  .c-row .lbl{font-size:.7rem;letter-spacing:.18em;text-transform:uppercase;color:#6d7264;margin-bottom:.2rem}
+  .c-row .val{font-family:var(--serif);font-size:1.15rem;color:var(--ink)}
+  .c-row .val a:hover{color:var(--emerald)}
+  .map{border-radius:4px;overflow:hidden;border:1px solid var(--line);min-height:340px}
+  .map iframe{width:100%;height:100%;min-height:340px;border:0;display:block;filter:saturate(.85)}
+  @media(min-width:900px){
+    .contact-grid{grid-template-columns:1fr 1.15fr;gap:4rem;align-items:start}
+  }
+
+  /* ---------- footer ---------- */
+  footer{background:var(--emerald-deep);color:#c4cfc0;padding:3rem 0 2rem}
+  .foot-top{display:flex;flex-direction:column;gap:1.6rem;align-items:flex-start}
+  .foot-top img{max-height:52px;width:auto}
+  .foot-contact{display:flex;flex-direction:column;gap:.5rem;font-size:.92rem}
+  .foot-contact a{display:flex;align-items:center;gap:.55rem}
+  .foot-contact a:hover{color:var(--off-white)}
+  .foot-contact i{width:15px;height:15px;color:var(--sage)}
+  .foot-base{margin-top:2.5rem;padding-top:1.4rem;border-top:1px solid rgba(246,244,238,.12);display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;font-size:.78rem;color:#8fa08c}
+  @media(min-width:860px){.foot-top{flex-direction:row;justify-content:space-between;align-items:center}}
+
+  /* ---------- FAB ---------- */
+  .fab{position:fixed;right:1.1rem;bottom:1.1rem;z-index:55;width:56px;height:56px;border-radius:999px;background:#1e9e4a;color:#fff;display:flex;align-items:center;justify-content:center;box-shadow:0 8px 24px rgba(0,0,0,.25);transition:transform .3s}
+  .fab:hover{transform:translateY(-3px)}
+  .fab i{width:26px;height:26px}
+  .fab svg{width:26px;height:26px;fill:currentColor}
+</style>
+<style data-starter-logo-fit>img[src*="starter-logo/logo-"]{object-fit:contain!important;object-position:left center}</style></head>
+<body>
+
+<!-- ============ HEADER ============ -->
+<header>
+  <div class="wrap bar">
+    <a class="logo-link" href="#top" aria-label="Branching Out Tree Work And Hedge Cutting — home">
+      <img src="starter-logo/logo-wide.png" alt="Branching Out Tree Work And Hedge Cutting">
+    </a>
+    <div class="bar-actions">
+      <a class="btn btn-ghost btn-header-call" href="tel:07849463404"><i data-lucide="phone"></i>Call</a>
+      <a class="btn btn-solid" href="#contact">Quote</a>
+      <button class="hamburger" id="menuBtn" aria-label="Open menu" aria-expanded="false"><i data-lucide="menu"></i></button>
+    </div>
+  </div>
+</header>
+
+<!-- ============ MOBILE MENU ============ -->
+<div class="menu" id="menu" aria-hidden="true">
+  <div class="menu-top">
+    <img src="starter-logo/logo-wide.png" alt="Branching Out Tree Work And Hedge Cutting">
+    <button class="menu-close" id="menuClose" aria-label="Close menu"><i data-lucide="x"></i></button>
+  </div>
+  <nav>
+    <a href="#about">About</a>
+    <a href="#services">Services</a>
+    <a href="#reviews">Reviews</a>
+    <a href="#gallery">Work</a>
+    <a href="#contact">Contact</a>
+  </nav>
+  <div class="menu-foot">
+    <a href="tel:07849463404"><i data-lucide="phone"></i>07849 463404</a>
+    <a href="mailto:info@branchingouttreeservice.co.uk"><i data-lucide="mail"></i>info@branchingouttreeservice.co.uk</a>
+    <a href="https://wa.me/447849463404" target="_blank" rel="noopener"><i data-lucide="message-circle"></i>WhatsApp Nick</a>
+  </div>
+</div>
+
+<main id="top">
+
+  <!-- ============ HERO ============ -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="kicker reveal">Tunbridge Wells &amp; West Kent</span>
+        <h1 class="reveal d1">Tree Work and Hedge Cutting in Tunbridge Wells, <em>Left Spotless</em></h1>
+        <p class="lede reveal d2">Pruning, hedge cutting, overhanging branch reduction and garden clearance across Tunbridge Wells and West Kent. Nick and his crew do the work themselves, and 41 Google reviews give them a perfect 5.0.</p>
+        <div class="hero-cta reveal d2">
+          <a class="btn btn-solid btn-lg" href="tel:07849463404"><i data-lucide="phone"></i>Call Nick</a>
+          <a class="btn btn-ghost btn-lg" href="https://wa.me/447849463404" target="_blank" rel="noopener"><i data-lucide="message-circle"></i>WhatsApp</a>
+        </div>
+        <div class="hero-rating reveal d3">
+          <span class="stars">
+            <i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i>
+          </span>
+          5.0 from 41 verified Google reviews
+        </div>
+      </div>
+      <div class="hero-media reveal d1">
+        <img src="./images/image-customer-0f4c9bdef0.webp" alt="Neatly pruned garden trees and hedges in Tunbridge Wells" loading="eager" fetchpriority="high" srcset="images/optimized/image-customer-0f4c9bdef0.webp-480w.webp 480w, images/optimized/image-customer-0f4c9bdef0.webp-960w.webp 960w" style="object-position: 50% 50% !important; aspect-ratio: 89 / 50 !important; height: auto !important; max-height: none !important; min-height: 0 !important; object-fit: contain !important;">
+        <div class="hero-badge">
+          <strong>41 reviews,<br>every one 5 stars</strong>
+          Prompt quotes, tidy work, spotless gardens
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ STRIP ============ -->
+  <div class="strip" aria-hidden="true">
+    <div class="strip-track">
+      <span><i data-lucide="scissors"></i>Tall hedge cutting &amp; shaping</span>
+      <span><i data-lucide="trees"></i>Tree pruning &amp; felling</span>
+      <span><i data-lucide="leaf"></i>Overhanging branch reduction</span>
+      <span><i data-lucide="trash-2"></i>Full debris clearance</span>
+      <span><i data-lucide="clock"></i>Open 7 days, 8am–6pm</span>
+      <span><i data-lucide="scissors"></i>Tall hedge cutting &amp; shaping</span>
+      <span><i data-lucide="trees"></i>Tree pruning &amp; felling</span>
+      <span><i data-lucide="leaf"></i>Overhanging branch reduction</span>
+      <span><i data-lucide="trash-2"></i>Full debris clearance</span>
+      <span><i data-lucide="clock"></i>Open 7 days, 8am–6pm</span>
+    </div>
+  </div>
+
+  <!-- ============ ABOUT ============ -->
+  <section class="about" id="about">
+    <div class="wrap about-grid">
+      <div class="about-media reveal">
+        <img src="./images/image-customer-7f1c78a9fd.webp" alt="Nick and team at work restoring a garden hedge" loading="lazy" decoding="async" srcset="images/optimized/image-customer-7f1c78a9fd.webp-480w.webp 480w, images/optimized/image-customer-7f1c78a9fd.webp-960w.webp 960w" style="object-position: 50% 73% !important;">
+        <img src="./images/image-customer-4b54334093.webp" alt="Freshly shaped conifer trees after trimming" loading="lazy" decoding="async" srcset="images/optimized/image-customer-4b54334093.webp-480w.webp 480w, images/optimized/image-customer-4b54334093.webp-960w.webp 960w" style="object-position: 50% 0% !important;">
+      </div>
+      <div>
+        <span class="kicker reveal">About the business</span>
+        <h2 class="reveal d1">Run by Nick and his dependable crew</h2>
+        <p class="reveal d2">We serve Tunbridge Wells and West Kent, and our 41 Google reviews all give us 5.0 stars. Nick quotes promptly and fairly. He and his crew trim tall laurel, olive and conifer trees neatly, cut back overhanging branches carefully, and rake up after themselves so your garden is spotless when they leave.</p>
+        <div class="facts reveal d3">
+          <div class="fact"><div class="num serif">5.0</div><div class="lbl">Google rating</div></div>
+          <div class="fact"><div class="num serif">41</div><div class="lbl">Verified reviews</div></div>
+          <div class="fact"><div class="num serif">7</div><div class="lbl">Days a week, 8–6</div></div>
+          <div class="fact"><div class="num serif">100%</div><div class="lbl">Debris cleared</div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ SERVICES ============ -->
+  <section id="services">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="kicker">Services</span>
+        <h2>Tree work and hedge cutting services</h2>
+        <p>From one overhanging branch to a full garden clearance, you get a clear quote first and a tidy garden when we finish.</p>
+      </div>
+      <div class="svc-list">
+        <div class="svc reveal">
+          <span class="svc-num">01</span>
+          <div>
+            <h3><i data-lucide="scissors"></i>Tree Pruning &amp; Overhanging Limb Cuts</h3>
+            <p>Careful reduction of overgrown garden and boundary trees, cut back neatly and considerately.</p>
+          </div>
+        </div>
+        <div class="svc reveal">
+          <span class="svc-num">02</span>
+          <div>
+            <h3><i data-lucide="align-start-vertical"></i>Tall Hedge Cutting &amp; Shaping</h3>
+            <p>Crisp trimming for laurel, conifer, yew and privacy hedges, cut back to a clean, even line.</p>
+          </div>
+        </div>
+        <div class="svc reveal">
+          <span class="svc-num">03</span>
+          <div>
+            <h3><i data-lucide="trees"></i>Tree Felling &amp; Section Dismantling</h3>
+            <p>Safe removal of unwanted or storm-damaged trees, dismantled in controlled sections.</p>
+          </div>
+        </div>
+        <div class="svc reveal">
+          <span class="svc-num">04</span>
+          <div>
+            <h3><i data-lucide="trash-2"></i>Thorough Debris Clearance</h3>
+            <p>We rake up even the smallest twigs and clippings and take them away. You'd never know we'd been.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ REVIEWS ============ -->
+  <section class="reviews" id="reviews">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="kicker" style="color:var(--sage)">Google reviews</span>
+        <h2 style="color:var(--off-white)">Real reviews from <em style="color:var(--sage)">Nick's customers</em></h2>
+        <p>A perfect 5.0 stars across 41 verified Google reviews.</p>
+      </div>
+      <div class="rev-grid">
+        <article class="rev-card rev-lead reveal">
+          <blockquote>So good to find a company who are a pleasure to deal with from start to completion. Nick came promptly to provide a very reasonable quote which we accepted. He and Dan returned within a few days and made an outstanding job of restoring our hedges and giving us back the enjoyment of our garden.</blockquote>
+          <div class="rev-meta">
+            <span class="who">Eric Brannan</span>
+            <span class="stars"><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i></span>
+          </div>
+        </article>
+        <article class="rev-card reveal">
+          <blockquote>Nick and Finn did an excellent job trimming my tall laurel, olive and conifer trees. They arrived on time, were professional and cleared up after. Would definitely recommend!</blockquote>
+          <div class="rev-meta">
+            <span class="who">Karen Collinson</span>
+            <span class="stars"><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i></span>
+          </div>
+        </article>
+        <article class="rev-card reveal">
+          <blockquote>Nick &amp; team did a lovely , very neat job of cutting back the overgrown tree, that leans over into ours. , reliable guys ..very professional in manner. Even cleared all the smaller debris left, at end of job .. Highly recommend ! Puntual</blockquote>
+          <div class="rev-meta">
+            <span class="who">Paula Thomas</span>
+            <span class="stars"><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i></span>
+          </div>
+        </article>
+        <article class="rev-card reveal">
+          <blockquote>When you've never used someone before it can be hard to know what to expect. I'm really happy that I rang Nick and for his speedy response. From the initial chat and quote I found Nick really personable and more than happy to talk through the job. He's just finished tidying up my conifers and apart from the nice newly shaped trees you'd never know he's been as everything was left really tidy and cuttings have been taken away. Would I recommend Nick, hell yes.</blockquote>
+          <div class="rev-meta">
+            <span class="who">Mark</span>
+            <span class="stars"><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i></span>
+          </div>
+        </article>
+        <article class="rev-card reveal">
+          <blockquote>An excellent service from start to finish. I particularly appreciated the prompt responses to my texts and calls. The communication was 10/10. Nick was polite, friendly and attentive. He is neat, tidy and respectful. . I will definitely be using his services again.</blockquote>
+          <div class="rev-meta">
+            <span class="who">Issy Richmond</span>
+            <span class="stars"><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i></span>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ GALLERY ============ -->
+  <section id="gallery">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="kicker">Recent work</span>
+        <h2>Recent tree and hedge work in Tunbridge Wells</h2>
+      </div>
+      <div class="gal reveal">
+        <figure><img src="./images/image-customer-4f4dedbf3b.webp" alt="Tall hedge freshly cut to an even line" loading="lazy" decoding="async" srcset="images/optimized/image-customer-4f4dedbf3b.webp-480w.webp 480w" style="object-position: 50% 55% !important;"></figure>
+        <figure><img src="./images/image-customer-0a7c40acf7.webp" alt="Overhanging tree branches carefully reduced" loading="lazy" decoding="async" srcset="images/optimized/image-customer-0a7c40acf7.webp-480w.webp 480w, images/optimized/image-customer-0a7c40acf7.webp-960w.webp 960w" style="object-position: 50% 18% !important;"></figure>
+        <figure><img src="./images/image-customer-2736e1ec7a.webp" alt="Garden fully cleared after tree work" loading="lazy" decoding="async" srcset="images/optimized/image-customer-2736e1ec7a.webp-480w.webp 480w, images/optimized/image-customer-2736e1ec7a.webp-960w.webp 960w"></figure>
+        <figure><img src="./images/image-customer-0f4c9bdef0.webp" alt="Neatly trimmed garden trees in Kent" loading="lazy" decoding="async" srcset="images/optimized/image-customer-0f4c9bdef0.webp-480w.webp 480w, images/optimized/image-customer-0f4c9bdef0.webp-960w.webp 960w" style="object-position: 100% 50% !important;"></figure>
+        <figure><img src="./images/image-customer-7f1c78a9fd.webp" alt="Hedge cutting work in progress" loading="lazy" decoding="async" srcset="images/optimized/image-customer-7f1c78a9fd.webp-480w.webp 480w, images/optimized/image-customer-7f1c78a9fd.webp-960w.webp 960w"></figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CONTACT ============ -->
+  <section class="contact" id="contact">
+    <div class="wrap contact-grid">
+      <div>
+        <span class="kicker reveal">Free quote</span>
+        <h2 class="reveal d1">Get your free quote from Nick</h2>
+        <p class="reveal d2" style="color:#54584c;margin-bottom:1.6rem">Call or WhatsApp Nick on 07849 463404 for a free Tunbridge Wells quote, or send an email and he'll come back to you promptly.</p>
+        <div class="reveal d2">
+          <div class="c-row">
+            <i data-lucide="phone"></i>
+            <div><div class="lbl">Telephone</div><div class="val"><a href="tel:07849463404">07849 463404</a></div></div>
+          </div>
+          <div class="c-row">
+            <i data-lucide="message-circle"></i>
+            <div><div class="lbl">WhatsApp</div><div class="val"><a href="https://wa.me/447849463404" target="_blank" rel="noopener">Message Nick directly</a></div></div>
+          </div>
+          <div class="c-row">
+            <i data-lucide="mail"></i>
+            <div><div class="lbl">Email</div><div class="val"><a href="mailto:info@branchingouttreeservice.co.uk">info@branchingouttreeservice.co.uk</a></div></div>
+          </div>
+          <div class="c-row">
+            <i data-lucide="map-pin"></i>
+            <div><div class="lbl">Address</div><div class="val">28 Brokes Way, Tunbridge Wells, Kent TN4 0AS</div></div>
+          </div>
+          <div class="c-row">
+            <i data-lucide="clock"></i>
+            <div><div class="lbl">Hours</div><div class="val">Monday to Sunday, 8:00am – 6:00pm</div></div>
+          </div>
+        </div>
+      </div>
+      <div class="map reveal d1">
+        <iframe title="Branching Out Tree Work And Hedge Cutting — Tunbridge Wells" src="https://www.google.com/maps/embed?origin=mfe&pb=!1m3!2m1!1s51.1548249%2C0.272825!6i14" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer>
+  <div class="wrap foot-top">
+    <img src="starter-logo/logo-wide-dark.png" alt="Branching Out Tree Work And Hedge Cutting">
+    <div class="foot-contact">
+      <a href="tel:07849463404"><i data-lucide="phone"></i>07849 463404</a>
+      <a href="mailto:info@branchingouttreeservice.co.uk"><i data-lucide="mail"></i>info@branchingouttreeservice.co.uk</a>
+      <a href="https://wa.me/447849463404" target="_blank" rel="noopener"><i data-lucide="message-circle"></i>WhatsApp Nick</a>
+      <a href="https://www.google.com/maps/place/Branching+Out+Tree+Work+And+Hedge+Cutting/data=!4m7!3m6!1s0x47df45dc2790cf35:0x9a923c1037283f9c!8m2!3d51.1548249!4d0.272825!16s%2Fg%2F11bccd3p5q" target="_blank" rel="noopener"><i data-lucide="map-pin"></i>Serving Tunbridge Wells &amp; West Kent</a>
+    </div>
+  </div>
+  <div class="wrap foot-base">
+    <span>&copy; <span id="yr"></span> Branching Out Tree Work And Hedge Cutting</span>
+    <span>Open Monday to Sunday, 8:00am – 6:00pm</span>
+  </div>
+</footer>
+
+<!-- ============ WHATSAPP FAB ============ -->
+<a class="fab" href="https://wa.me/447849463404" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+  <svg width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.52s.198-.298.297-.497c.099-.198.05-.371-.025-.52s-.669-1.612-.916-2.207c-.242-.579-.487-.5-.669-.51a13 13 0 0 0-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074s2.096 3.2 5.077 4.487c.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413s.248-1.289.173-1.413c-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.82 9.82 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.82 11.82 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.9 11.9 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.82 11.82 0 0 0-3.48-8.413"/></svg>
+</a>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "name": "Branching Out Tree Work And Hedge Cutting",
+  "description": "Tree work, hedge cutting, overhanging tree reduction and garden clearance in Tunbridge Wells and West Kent.",
+  "telephone": "07849 463404",
+  "email": "info@branchingouttreeservice.co.uk",
+  "url": "https://www.branchingouttreeservice.co.uk",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "28 Brokes Way",
+    "addressLocality": "Tunbridge Wells",
+    "addressRegion": "Kent",
+    "postalCode": "TN4 0AS",
+    "addressCountry": "GB"
+  },
+  "openingHours": "Mo-Su 08:00-18:00",
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": "5.0",
+    "reviewCount": "41"
+  },
+  "areaServed": ["Tunbridge Wells", "West Kent"],
+  "geo": { "@type": "GeoCoordinates", "latitude": 51.1548249, "longitude": 0.272825 }
+}
+</script>
+
+<script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
+<script>
+  lucide.createIcons();
+
+  // mobile menu
+  var menu = document.getElementById('menu');
+  var menuBtn = document.getElementById('menuBtn');
+  var menuClose = document.getElementById('menuClose');
+  function setMenu(open){
+    menu.classList.toggle('open', open);
+    menu.setAttribute('aria-hidden', String(!open));
+    menuBtn.setAttribute('aria-expanded', String(open));
+    document.body.style.overflow = open ? 'hidden' : '';
+  }
+  menuBtn.addEventListener('click', function(){ setMenu(true); });
+  menuClose.addEventListener('click', function(){ setMenu(false); });
+  menu.querySelectorAll('nav a, .menu-foot a').forEach(function(a){
+    a.addEventListener('click', function(){ setMenu(false); });
+  });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') setMenu(false); });
+
+  // reveal on scroll
+  var io = new IntersectionObserver(function(entries){
+    entries.forEach(function(en){
+      if(en.isIntersecting){ en.target.classList.add('in'); io.unobserve(en.target); }
+    });
+  }, { threshold: 0.12 });
+  document.querySelectorAll('.reveal').forEach(function(el){ io.observe(el); });
+
+  document.getElementById('yr').textContent = new Date().getFullYear();
+</script>
+<script>document.addEventListener('DOMContentLoaded', function () { if (window.lucide) lucide.createIcons(); });</script></body>
+</html>

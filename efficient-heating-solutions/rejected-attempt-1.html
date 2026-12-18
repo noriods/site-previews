@@ -1,0 +1,362 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Efficient Heating Solutions | Boiler Installations, Servicing & Plumbing in Leeds</title>
+<meta name="description" content="Worcester Bosch Accredited boiler installations, servicing and plumbing in Meanwood, Leeds. Which? Trusted Trader. Call Phil on 07868 703384 for a competitive quote.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --blue:#0c2d5a;
+  --blue-deep:#08203f;
+  --blue-mid:#154a8f;
+  --accent:#e8562a;
+  --accent-soft:#fdeae3;
+  --white:#ffffff;
+  --off:#f5f7fa;
+  --ink:#1b2534;
+  --muted:#5b6b80;
+  --line:#e2e8f0;
+  --shadow:0 10px 30px rgba(8,32,63,.12);
+  --radius:14px;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:'Manrope',sans-serif;color:var(--ink);background:var(--white);line-height:1.6;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit;text-decoration:none}
+.wrap{width:100%;max-width:1120px;margin:0 auto;padding:0 20px}
+section{padding:64px 0}
+h1,h2,h3{line-height:1.2;font-weight:800;letter-spacing:-.01em}
+h2{font-size:clamp(1.6rem,4.5vw,2.3rem);color:var(--blue-deep)}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:.75rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);margin-bottom:14px}
+.eyebrow::before{content:"";width:26px;height:2px;background:var(--accent);border-radius:2px}
+.lead{color:var(--muted);font-size:1.02rem;margin-top:12px;max-width:56ch}
+
+/* ---------- Buttons ---------- */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;font-weight:700;font-size:.98rem;padding:14px 26px;border-radius:999px;border:0;cursor:pointer;transition:transform .2s ease,box-shadow .2s ease,background .2s ease}
+.btn i,.btn svg{width:18px;height:18px}
+.btn-accent{background:var(--accent);color:#fff;box-shadow:0 6px 18px rgba(232,86,42,.35)}
+.btn-accent:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(232,86,42,.45)}
+.btn-blue{background:var(--blue);color:#fff}
+.btn-blue:hover{background:var(--blue-mid);transform:translateY(-2px)}
+.btn-ghost{background:rgba(255,255,255,.14);color:#fff;border:1.5px solid rgba(255,255,255,.55);backdrop-filter:blur(4px)}
+.btn-ghost:hover{background:rgba(255,255,255,.24);transform:translateY(-2px)}
+
+/* ---------- Header ---------- */
+header{position:sticky;top:0;z-index:60;background:var(--white);border-bottom:1px solid var(--line)}
+.hdr{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:66px}
+.brand{display:flex;flex-direction:column;line-height:1.15}
+.brand strong{font-size:1.06rem;font-weight:800;color:var(--blue-deep);letter-spacing:-.01em}
+.brand small{font-size:.68rem;color:var(--muted);font-weight:600;letter-spacing:.02em}
+.hdr-actions{display:flex;align-items:center;gap:10px}
+.hdr-call{display:none;align-items:center;gap:8px;background:var(--accent);color:#fff;font-weight:800;font-size:.95rem;padding:11px 24px;border-radius:999px;box-shadow:0 5px 16px rgba(232,86,42,.32);transition:transform .2s,box-shadow .2s}
+.hdr-call:hover{transform:translateY(-2px);box-shadow:0 9px 22px rgba(232,86,42,.42)}
+.hdr-call i{width:17px;height:17px}
+.burger{display:inline-flex;flex-direction:column;justify-content:center;align-items:center;gap:5px;width:44px;height:44px;border:1.5px solid var(--line);border-radius:12px;background:#fff;cursor:pointer}
+.burger span{display:block;width:20px;height:2px;background:var(--blue-deep);border-radius:2px;transition:transform .25s ease,opacity .2s ease}
+.burger.open span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.burger.open span:nth-child(2){opacity:0}
+.burger.open span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+.mobile-menu{display:none;background:var(--white);border-top:1px solid var(--line);padding:14px 20px 22px}
+.mobile-menu.open{display:block;animation:slideDown .28s ease}
+@keyframes slideDown{from{opacity:0;transform:translateY(-8px)}to{opacity:1;transform:translateY(0)}}
+.mobile-menu nav{display:flex;flex-direction:column}
+.mobile-menu a{padding:13px 4px;font-weight:700;color:var(--blue-deep);border-bottom:1px solid var(--line);display:flex;justify-content:space-between;align-items:center}
+.mobile-menu a i{width:16px;height:16px;color:var(--accent)}
+.mobile-menu .btn{margin-top:16px;width:100%}
+
+/* ---------- Hero ---------- */
+.hero{position:relative;color:#fff;padding:0;overflow:hidden}
+.hero-media{position:absolute;inset:0}
+.hero-media img{width:100%;height:100%;object-fit:cover;object-position:center 35%}
+.hero-media::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(8,32,63,.93) 0%,rgba(8,32,63,.78) 45%,rgba(8,32,63,.35) 100%)}
+.hero-inner{position:relative;z-index:2;padding:88px 0 72px}
+.hero-badge{display:inline-flex;align-items:center;gap:10px;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.3);border-radius:999px;padding:8px 16px;font-size:.78rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;backdrop-filter:blur(4px)}
+.hero-badge i{width:15px;height:15px;color:#ffb59c}
+.hero h1{font-size:clamp(2.1rem,7.5vw,3.6rem);margin:22px 0 0;max-width:20ch}
+.hero h1 em{font-style:normal;color:#ffb08e}
+.hero p{margin-top:18px;font-size:1.05rem;color:rgba(255,255,255,.88);max-width:46ch}
+.hero-ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.hero-stats{display:flex;flex-wrap:wrap;gap:12px;margin-top:36px}
+.stat{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.22);border-radius:var(--radius);padding:14px 18px;backdrop-filter:blur(4px);min-width:135px}
+.stat b{display:flex;align-items:center;gap:7px;font-size:1.15rem}
+.stat b i{width:17px;height:17px;color:#ffb08e}
+.stat span{display:block;font-size:.76rem;color:rgba(255,255,255,.75);font-weight:600;margin-top:2px}
+
+/* ---------- Trust strip ---------- */
+.strip{background:var(--blue-deep);color:#fff;padding:0}
+.strip .wrap{display:grid;grid-template-columns:1fr;gap:0;padding:0}
+.strip-item{display:flex;align-items:center;gap:14px;padding:20px 6px;border-bottom:1px solid rgba(255,255,255,.12)}
+.strip-item i{width:22px;height:22px;color:var(--accent);flex-shrink:0}
+.strip-item div b{display:block;font-size:.95rem}
+.strip-item div span{font-size:.8rem;color:rgba(255,255,255,.7)}
+
+/* ---------- Services ---------- */
+.svc-grid{display:grid;grid-template-columns:1fr;gap:18px;margin-top:36px}
+.svc{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:26px;transition:transform .25s ease,box-shadow .25s ease;position:relative;overflow:hidden}
+.svc::before{content:"";position:absolute;left:0;top:0;bottom:0;width:4px;background:var(--accent);transform:scaleY(0);transform-origin:top;transition:transform .3s ease}
+.svc:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.svc:hover::before{transform:scaleY(1)}
+.svc-icon{width:48px;height:48px;border-radius:12px;background:var(--accent-soft);display:flex;align-items:center;justify-content:center;margin-bottom:16px}
+.svc-icon i{width:23px;height:23px;color:var(--accent)}
+.svc h3{font-size:1.1rem;color:var(--blue-deep);margin-bottom:8px}
+.svc p{font-size:.92rem;color:var(--muted)}
+
+/* ---------- About ---------- */
+.about{background:var(--off)}
+.about-grid{display:grid;grid-template-columns:1fr;gap:36px;align-items:center}
+.about-imgs{position:relative}
+.about-imgs img{border-radius:var(--radius);box-shadow:var(--shadow);width:100%;object-fit:cover;aspect-ratio:4/3}
+.about-imgs .small{position:absolute;bottom:-28px;right:0;width:52%;aspect-ratio:1/1;border:6px solid var(--off)}
+.badge-chip{display:inline-flex;align-items:center;gap:8px;background:#fff;border:1px solid var(--line);border-radius:999px;padding:8px 15px;font-size:.8rem;font-weight:700;color:var(--blue-deep);box-shadow:0 4px 12px rgba(8,32,63,.08)}
+.badge-chip i{width:15px;height:15px;color:var(--accent)}
+.chips{display:flex;flex-wrap:wrap;gap:9px;margin-top:22px}
+.checks{margin-top:22px;display:grid;gap:12px}
+.checks li{list-style:none;display:flex;gap:11px;font-size:.95rem;color:var(--ink)}
+.checks li i{width:19px;height:19px;color:var(--accent);flex-shrink:0;margin-top:3px}
+
+/* ---------- Reviews ---------- */
+.rev-head{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:16px}
+.rating-pill{display:flex;align-items:center;gap:10px;background:var(--accent-soft);border-radius:12px;padding:12px 18px}
+.rating-pill b{font-size:1.3rem;color:var(--blue-deep)}
+.stars{display:flex;gap:2px}
+.stars i{width:16px;height:16px;color:var(--accent);fill:var(--accent)}
+.rev-grid{display:grid;grid-template-columns:1fr;gap:18px;margin-top:34px}
+.rev{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:24px;display:flex;flex-direction:column}
+.rev .stars{margin-bottom:12px}
+.rev p{font-size:.92rem;color:var(--muted);flex:1}
+.rev footer{margin-top:16px;display:flex;align-items:center;gap:11px}
+.avatar{width:38px;height:38px;border-radius:50%;background:var(--blue);color:#fff;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:.9rem;flex-shrink:0}
+.rev-name{font-weight:700;font-size:.9rem;color:var(--blue-deep)}
+.rev-sub{font-size:.75rem;color:var(--muted);display:flex;align-items:center;gap:4px}
+.rev-sub i{width:12px;height:12px;color:#1a8a4a}
+
+/* ---------- Process ---------- */
+.process{background:var(--blue-deep);color:#fff}
+.process h2{color:#fff}
+.process .lead{color:rgba(255,255,255,.75)}
+.steps{display:grid;grid-template-columns:1fr;gap:18px;margin-top:36px}
+.step{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.14);border-radius:var(--radius);padding:26px}
+.step-num{font-size:2rem;font-weight:800;color:var(--accent);line-height:1}
+.step h3{margin:12px 0 8px;font-size:1.05rem}
+.step p{font-size:.9rem;color:rgba(255,255,255,.75)}
+
+/* ---------- Gallery ---------- */
+.gal{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:34px}
+.gal img{width:100%;height:100%;object-fit:cover;border-radius:12px;aspect-ratio:1/1;transition:transform .3s ease}
+.gal img:hover{transform:scale(1.03)}
+
+/* ---------- Contact ---------- */
+.contact{background:var(--off)}
+.contact-grid{display:grid;grid-template-columns:1fr;gap:32px;margin-top:34px}
+.card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:26px;box-shadow:0 4px 14px rgba(8,32,63,.06)}
+.card h3{display:flex;align-items:center;gap:10px;font-size:1.05rem;color:var(--blue-deep);margin-bottom:16px}
+.card h3 i{width:19px;height:19px;color:var(--accent)}
+.hours{width:100%}
+.hours div{display:flex;justify-content:space-between;gap:16px;padding:9px 0;border-bottom:1px solid var(--line);font-size:.9rem}
+.hours div:last-child{border-bottom:0}
+.hours dt{color:var(--ink);font-weight:600}
+.hours dd{color:var(--muted);text-align:right}
+.hours dd.closed{color:var(--accent);font-weight:700}
+.addr{font-size:.95rem;color:var(--muted);line-height:1.7;margin-bottom:18px}
+.addr b{color:var(--blue-deep)}
+.contact-lines{display:grid;gap:10px;margin-bottom:4px}
+.contact-lines a{display:flex;align-items:center;gap:10px;font-weight:700;color:var(--blue-deep);padding:12px 14px;border:1.5px solid var(--line);border-radius:12px;font-size:.95rem;transition:border-color .2s,background .2s}
+.contact-lines a:hover{border-color:var(--accent);background:var(--accent-soft)}
+.contact-lines a i{width:18px;height:18px;color:var(--accent)}
+.map{border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);box-shadow:var(--shadow);min-height:320px}
+.map iframe{width:100%;height:100%;min-height:320px;border:0;display:block}
+
+/* ---------- CTA banner ---------- */
+.cta-banner{background:linear-gradient(120deg,var(--blue) 0%,var(--blue-mid) 100%);color:#fff;text-align:center;position:relative;overflow:hidden}
+.cta-banner::before,.cta-banner::after{content:"";position:absolute;border-radius:50%;filter:blur(70px);opacity:.5}
+.cta-banner::before{width:300px;height:300px;background:var(--accent);top:-120px;left:-80px}
+.cta-banner::after{width:260px;height:260px;background:#2f6fc4;bottom:-120px;right:-60px}
+.cta-banner .wrap{position:relative;z-index:2}
+.cta-banner h2{color:#fff}
+.cta-banner p{color:rgba(255,255,255,.85);margin:14px auto 0;max-width:52ch}
+.cta-banner .btns{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;margin-top:28px}
+
+/* ---------- Footer ---------- */
+footer{background:var(--blue-deep);color:rgba(255,255,255,.8);padding:48px 0 28px}
+.foot-grid{display:grid;grid-template-columns:1fr;gap:30px}
+.foot-brand strong{color:#fff;font-size:1.15rem;font-weight:800;display:block}
+.foot-brand small{display:block;font-size:.75rem;margin-top:4px;color:rgba(255,255,255,.6)}
+.foot-col h4{color:#fff;font-size:.85rem;text-transform:uppercase;letter-spacing:.1em;margin-bottom:14px}
+.foot-col a,.foot-col span{display:block;font-size:.9rem;padding:5px 0}
+.foot-col a:hover{color:#ffb08e}
+.foot-base{border-top:1px solid rgba(255,255,255,.14);margin-top:36px;padding-top:20px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px;font-size:.78rem;color:rgba(255,255,255,.55)}
+
+/* ---------- FAB ---------- */
+.fab{position:fixed;right:18px;bottom:18px;z-index:70;display:flex;align-items:center;gap:9px;background:#25d366;color:#fff;font-weight:800;font-size:.92rem;padding:14px 20px;border-radius:999px;box-shadow:0 8px 24px rgba(37,211,102,.45);transition:transform .2s,box-shadow .2s}
+.fab i{width:20px;height:20px}
+.fab:hover{transform:translateY(-3px) scale(1.02);box-shadow:0 12px 30px rgba(37,211,102,.55)}
+
+/* ---------- Reveal animation ---------- */
+.reveal{opacity:0;transform:translateY(24px);transition:opacity .7s ease,transform .7s ease}
+.reveal.in{opacity:1;transform:none}
+.reveal.d1{transition-delay:.08s}.reveal.d2{transition-delay:.16s}.reveal.d3{transition-delay:.24s}.reveal.d4{transition-delay:.32s}
+@media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}}
+
+/* ---------- Desktop ---------- */
+@media (min-width:640px){
+  .svc-grid{grid-template-columns:1fr 1fr}
+  .steps{grid-template-columns:1fr 1fr 1fr}
+  .strip .wrap{grid-template-columns:1fr 1fr}
+  .strip-item{border-bottom:0;border-right:1px solid rgba(255,255,255,.12)}
+  .strip-item:last-child{border-right:0}
+  .rev-grid{grid-template-columns:1fr 1fr}
+  .gal{grid-template-columns:repeat(3,1fr)}
+}
+@media (min-width:900px){
+  section{padding:88px 0}
+  .hdr-call{display:inline-flex}
+  .burger{display:none}
+  .mobile-menu{display:none!important}
+  .hero-inner{padding:130px 0 110px}
+  .hero-stats{gap:16px}
+  .svc-grid{grid-template-columns:repeat(4,1fr)}
+  .about-grid{grid-template-columns:1.05fr 1fr;gap:56px}
+  .about-imgs .small{bottom:-34px}
+  .rev-grid{grid-template-columns:repeat(3,1fr)}
+  .steps{grid-template-columns:repeat(3,1fr)}
+  .contact-grid{grid-template-columns:1fr 1fr}
+  .contact-grid .wide{grid-column:1/-1}
+  .gal{grid-template-columns:repeat(6,1fr)}
+  .gal img{aspect-ratio:3/4}
+  .foot-grid{grid-template-columns:2fr 1fr 1fr 1fr}
+  .strip .wrap{grid-template-columns:repeat(4,1fr);padding:0 20px}
+  .strip-item{padding:26px 18px}
+}
+</style>
+</head>
+<body>
+
+<!-- ===== Header ===== -->
+<header>
+  <div class="wrap hdr">
+    <a href="#top" class="brand" aria-label="Efficient Heating Solutions — home">
+      <strong>Efficient Heating Solutions</strong>
+      <small>Boiler installations, servicing &amp; plumbing</small>
+    </a>
+    <div class="hdr-actions">
+      <a href="tel:+447868703384" class="hdr-call" aria-label="Call Phil on 07868 703384"><i data-lucide="phone"></i>Call</a>
+      <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+  <div class="mobile-menu" id="mobileMenu">
+    <nav>
+      <a href="#services">Services <i data-lucide="chevron-right"></i></a>
+      <a href="#about">About Phil <i data-lucide="chevron-right"></i></a>
+      <a href="#reviews">Reviews <i data-lucide="chevron-right"></i></a>
+      <a href="#contact">Contact <i data-lucide="chevron-right"></i></a>
+    </nav>
+    <a href="tel:+447868703384" class="btn btn-accent" style="width:100%"><i data-lucide="phone"></i>Call Phil — 07868 703384</a>
+  </div>
+</header>
+
+<!-- ===== Hero ===== -->
+<section class="hero" id="top">
+  <div class="hero-media" aria-hidden="true">
+    <img src="./images/image-customer-7fefb2e934.webp" alt="Efficient Heating Solutions branded van in Leeds" fetchpriority="high">
+  </div>
+  <div class="wrap hero-inner">
+    <span class="hero-badge"><i data-lucide="shield-check"></i>Worcester Bosch Accredited &amp; Which? Trusted Trader</span>
+    <h1>Warm homes, <em>tidy work</em>, fair prices — Leeds.</h1>
+    <p>From rapid short-notice combi boiler replacements to annual servicing and emergency plumbing call-outs, Phil delivers tidy, trusted workmanship across Meanwood and Greater Leeds.</p>
+    <div class="hero-ctas">
+      <a href="tel:+447868703384" class="btn btn-accent"><i data-lucide="phone"></i>Call 07868 703384</a>
+      <a href="https://wa.me/447868703384" class="btn btn-ghost"><i data-lucide="message-circle"></i>WhatsApp Phil</a>
+    </div>
+    <div class="hero-stats">
+      <div class="stat reveal"><b><i data-lucide="star"></i>4.7 / 5</b><span>48 verified Google reviews</span></div>
+      <div class="stat reveal d1"><b><i data-lucide="award"></i>10+ years</b><span>Trusted by local families</span></div>
+      <div class="stat reveal d2"><b><i data-lucide="map-pin"></i>Meanwood</b><span>Serving Greater Leeds</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Trust strip ===== -->
+<div class="strip">
+  <div class="wrap">
+    <div class="strip-item reveal"><i data-lucide="badge-check"></i><div><b>Worcester Bosch Accredited</b><span>Specialist installations &amp; upgrades</span></div></div>
+    <div class="strip-item reveal d1"><i data-lucide="shield-check"></i><div><b>Which? Trusted Trader</b><span>Vetted for quality &amp; fair pricing</span></div></div>
+    <div class="strip-item reveal d2"><i data-lucide="clock"></i><div><b>Rapid local response</b><span>Short-notice fits &amp; emergencies</span></div></div>
+    <div class="strip-item reveal d3"><i data-lucide="sparkles"></i><div><b>Tidy workmanship</b><span>Left clean, every single visit</span></div></div>
+  </div>
+</div>
+
+<!-- ===== Services ===== -->
+<section id="services">
+  <div class="wrap">
+    <span class="eyebrow reveal">What Phil does</span>
+    <h2 class="reveal">Heating &amp; plumbing, done properly</h2>
+    <p class="lead reveal">Every job gets the same treatment: honest advice, a competitive quote, and workmanship you won't need to call anyone else about.</p>
+    <div class="svc-grid">
+      <article class="svc reveal">
+        <div class="svc-icon"><i data-lucide="flame"></i></div>
+        <h3>Worcester Bosch Combi Boiler Installations</h3>
+        <p>Accredited boiler replacements and upgrades with minimal disruption — fitted neatly, commissioned fully and explained clearly.</p>
+      </article>
+      <article class="svc reveal d1">
+        <div class="svc-icon"><i data-lucide="clipboard-check"></i></div>
+        <h3>Annual Boiler Servicing &amp; Safety Checks</h3>
+        <p>Reliable yearly maintenance to keep your heating running efficiently and catch small issues before they become big ones.</p>
+      </article>
+      <article class="svc reveal d2">
+        <div class="svc-icon"><i data-lucide="git-branch"></i></div>
+        <h3>Heating Pipework &amp; Radiator Work</h3>
+        <p>Neat pipe rerouting, system upgrades, and clean kitchen and utility installations — pipes hidden where they should be.</p>
+      </article>
+      <article class="svc reveal d3">
+        <div class="svc-icon"><i data-lucide="wrench"></i></div>
+        <h3>Prompt Plumbing &amp; Emergency Call-Outs</h3>
+        <p>Fast local response for leaks, appliance plumbing and no-heating breakdowns — often within the hour.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ===== About ===== -->
+<section id="about" class="about">
+  <div class="wrap about-grid">
+    <div class="about-imgs reveal">
+      <img src="./images/image-customer-23801fd816.webp" alt="Phil the heating engineer at work in a Leeds home">
+      <img class="small" src="./images/image-customer-dfa935374f.webp" alt="Detail of neat, professional heating pipework">
+    </div>
+    <div>
+      <span class="eyebrow reveal">Meet Phil</span>
+      <h2 class="reveal">The local engineer families call back, year after year</h2>
+      <p class="lead reveal">Based in Meanwood, Leeds, Efficient Heating Solutions is run by Phil — a Which? Trusted Trader and Worcester Bosch accredited heating engineer trusted by local families for over 10 years. From rapid short-notice combi boiler replacements and neat pipework rerouting to annual boiler servicing and emergency plumbing call-outs, Phil delivers tidy workmanship at fair, competitive prices.</p>
+      <div class="checks reveal">
+        <li><i data-lucide="badge-check"></i>Which? Trusted Trader — vetted for quality, trading practices and price fairness</li>
+        <li><i data-lucide="award"></i>Worcester Bosch Accredited installer for boilers and guarantees</li>
+        <li><i data-lucide="phone-incoming"></i>Answers quickly, quotes competitively, and turns up when he says he will</li>
+        <li><i data-lucide="home"></i>Leaves every home as tidy as he found it — often tidier</li>
+      </div>
+      <div class="chips reveal">
+        <span class="badge-chip"><i data-lucide="shield-check"></i>Which? Trusted Trader</span>
+        <span class="badge-chip"><i data-lucide="flame"></i>Worcester Bosch Accredited</span>
+        <span class="badge-chip"><i data-lucide="star"></i>4.7★ on Google</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Reviews ===== -->
+<section id="reviews">
+  <div class="wrap">
+    <div class="rev-head">
+      <div>
+        <span class="eyebrow reveal">Verified reviews</span>
+        <h2 class="reveal">Rated 4.7 by Leeds homeowners</h2>
+      </div>
+      <div class="rating-pill reveal d1">
+        <div class="stars" aria-label="4.7 out of 5 stars">
+          <i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i

@@ -1,0 +1,607 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tree Brothers | Tree Felling &amp; Stump Removal in Hemel Hempstead, Hertfordshire</title>
+<meta name="description" content="Tree Brothers: family-run tree felling, technical pruning near cables, stump grinding and site clearance across Hemel Hempstead and Hertfordshire. 5.0 stars from 87 Google reviews. Call Dylan on 07592 468183.">
+<link rel="icon" type="image/png" href="starter-logo/logo-square.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,400;9..144,500&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --green:#004818;
+    --green-deep:#023512;
+    --oak:#d8a878;
+    --oak-soft:#e8d5bc;
+    --cream:#f7f4ee;
+    --cream-2:#efeae0;
+    --ink:#22261f;
+    --muted:#6b6f64;
+    --white:#fdfcfa;
+    --serif:"Fraunces", Georgia, serif;
+    --sans:"Manrope", system-ui, sans-serif;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{font-family:var(--sans);background:var(--cream);color:var(--ink);line-height:1.65;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+  img{display:block;max-width:100%}
+  a{color:inherit;text-decoration:none}
+  ul{list-style:none}
+  .wrap{width:100%;max-width:1200px;margin:0 auto;padding:0 20px}
+
+  /* ---------- reveal animation ---------- */
+  .rv{opacity:0;transform:translateY(26px);transition:opacity .9s cubic-bezier(.22,.6,.2,1),transform .9s cubic-bezier(.22,.6,.2,1)}
+  .rv.in{opacity:1;transform:none}
+  .rv.d1{transition-delay:.1s}.rv.d2{transition-delay:.2s}.rv.d3{transition-delay:.3s}
+  @media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}}
+
+  /* ---------- header ---------- */
+  header{position:sticky;top:0;z-index:60;background:var(--cream);border-bottom:1px solid rgba(0,72,24,.1)}
+  .hd{display:flex;align-items:center;gap:14px;padding:12px 20px;max-width:1240px;margin:0 auto}
+  .logo-link{display:flex;flex:1 1 auto;min-width:0;align-items:center}
+  .logo-link img{display:block;width:auto;height:auto;max-width:100%;max-height:48px}
+  .hd-actions{flex:none;display:flex;align-items:center;gap:10px}
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;font-family:var(--sans);font-weight:600;font-size:.92rem;padding:11px 22px;border-radius:999px;border:none;cursor:pointer;transition:background .25s,color .25s,transform .25s}
+  .btn-solid{background:var(--green);color:var(--white)}
+  .btn-solid:hover{background:var(--green-deep);transform:translateY(-1px)}
+  .btn-oak{background:var(--oak);color:var(--green-deep)}
+  .btn-oak:hover{background:#c99a68}
+  .hd-actions .btn{padding:10px 20px}
+  .hd-tel{display:none}
+  .burger{display:inline-flex;flex:none;width:44px;height:44px;align-items:center;justify-content:center;background:transparent;border:1px solid rgba(0,72,24,.2);border-radius:999px;color:var(--green);cursor:pointer}
+  .burger i{width:20px;height:20px}
+  @media(min-width:860px){
+    .hd-tel{display:inline-flex}
+    .burger{display:none}
+  }
+  /* mobile menu */
+  .mm{position:fixed;inset:0;z-index:70;background:var(--green);color:var(--cream);display:flex;flex-direction:column;padding:20px;transform:translateX(100%);transition:transform .45s cubic-bezier(.7,0,.3,1);visibility:hidden}
+  .mm.open{transform:none;visibility:visible}
+  .mm-top{display:flex;justify-content:space-between;align-items:center}
+  .mm-top img{max-height:40px;width:auto}
+  .mm-close{width:44px;height:44px;border:1px solid rgba(247,244,238,.3);border-radius:999px;background:transparent;color:var(--cream);display:flex;align-items:center;justify-content:center;cursor:pointer}
+  .mm nav{margin-top:8vh;display:flex;flex-direction:column;gap:4px}
+  .mm nav a{font-family:var(--serif);font-weight:400;font-size:clamp(1.9rem,7vw,2.6rem);padding:12px 0;border-bottom:1px solid rgba(247,244,238,.12);display:flex;justify-content:space-between;align-items:center;opacity:0;transform:translateY(14px);transition:opacity .5s,transform .5s}
+  .mm.open nav a{opacity:1;transform:none}
+  .mm.open nav a:nth-child(2){transition-delay:.06s}
+  .mm.open nav a:nth-child(3){transition-delay:.12s}
+  .mm.open nav a:nth-child(4){transition-delay:.18s}
+  .mm.open nav a:nth-child(5){transition-delay:.24s}
+  .mm nav a i{width:18px;height:18px;color:var(--oak)}
+  .mm-cta{margin-top:auto;display:flex;flex-direction:column;gap:10px;padding-bottom:4vh}
+  .mm-cta .btn{width:100%}
+
+  /* ---------- hero ---------- */
+  .hero{padding:56px 0 40px}
+  .hero .wrap{display:grid;grid-template-columns:1fr;gap:36px;align-items:end}
+  .eyebrow{display:inline-flex;align-items:center;gap:10px;font-size:.75rem;font-weight:700;letter-spacing:.22em;text-transform:uppercase;color:var(--green)}
+  .eyebrow::before{content:"";width:34px;height:1px;background:var(--oak)}
+  h1{font-family:var(--serif);font-weight:300;font-size:clamp(2.5rem,10vw,4.6rem);line-height:1.06;color:var(--green);letter-spacing:-.01em;margin:18px 0 20px}
+  h1 em{font-style:italic;font-weight:400;color:var(--green)}
+  .hero-sub{font-size:1.05rem;color:var(--muted);max-width:44ch}
+  .hero-ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+  .hero-ctas .btn i{width:18px;height:18px}
+  .hero-rating{display:flex;align-items:center;gap:10px;margin-top:26px;font-size:.88rem;color:var(--muted)}
+  .hero-rating .stars{display:flex;gap:2px;color:var(--oak)}
+  .hero-rating .stars i{width:15px;height:15px;fill:var(--oak)}
+  .hero-media{position:relative}
+  .hero-media .ph{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:2px}
+  .hero-badge{position:absolute;left:-14px;bottom:26px;background:var(--green);color:var(--cream);padding:16px 20px;border-radius:2px;max-width:210px}
+  .hero-badge strong{display:block;font-family:var(--serif);font-size:1.7rem;font-weight:400;line-height:1.1}
+  .hero-badge span{font-size:.75rem;letter-spacing:.08em;text-transform:uppercase;color:var(--oak-soft)}
+  @media(min-width:860px){
+    .hero{padding:80px 0 70px}
+    .hero .wrap{grid-template-columns:1.05fr .95fr;gap:70px;align-items:center}
+    .hero-media{justify-self:end;width:min(460px,100%)}
+    .hero-media .ph{aspect-ratio:4/5}
+    .hero-badge{left:-56px;bottom:40px}
+  }
+
+  /* ---------- statement strip ---------- */
+  .strip{background:var(--green);color:var(--cream);padding:64px 0}
+  .strip p{font-family:var(--serif);font-weight:300;font-size:clamp(1.5rem,4.5vw,2.3rem);line-height:1.35;max-width:24em}
+  .strip p em{color:var(--oak);font-style:italic}
+  .strip-meta{display:flex;flex-wrap:wrap;gap:14px 40px;margin-top:34px;font-size:.85rem;color:rgba(247,244,238,.75)}
+  .strip-meta span{display:inline-flex;align-items:center;gap:9px}
+  .strip-meta i{width:16px;height:16px;color:var(--oak)}
+
+  /* ---------- about ---------- */
+  .about{padding:80px 0}
+  .about .wrap{display:grid;grid-template-columns:1fr;gap:40px}
+  .about-media{position:relative;padding-left:22px;padding-bottom:22px}
+  .about-media::before{content:"";position:absolute;left:0;top:0;bottom:22px;width:22px;background:var(--oak)}
+  .about-media img{width:100%;aspect-ratio:1/1;object-fit:cover;border-radius:2px}
+  .about-copy h2{font-family:var(--serif);font-weight:300;font-size:clamp(1.9rem,6vw,2.8rem);line-height:1.15;color:var(--green);margin:16px 0 18px}
+  .about-copy p{color:var(--muted);max-width:52ch;margin-bottom:16px}
+  .about-points{display:grid;gap:14px;margin-top:26px}
+  .about-points li{display:flex;gap:14px;align-items:flex-start;font-size:.95rem}
+  .about-points i{flex:none;width:18px;height:18px;color:var(--green);margin-top:3px}
+  @media(min-width:860px){
+    .about{padding:110px 0}
+    .about .wrap{grid-template-columns:.9fr 1.1fr;gap:80px;align-items:center}
+    .about-media{padding-left:34px;padding-bottom:34px}
+    .about-media::before{width:34px;bottom:34px}
+  }
+
+  /* ---------- services ---------- */
+  .services{background:var(--white);padding:80px 0}
+  .sec-head{max-width:640px;margin-bottom:48px}
+  .sec-head h2{font-family:var(--serif);font-weight:300;font-size:clamp(1.9rem,6vw,2.8rem);line-height:1.15;color:var(--green);margin-top:16px}
+  .svc{border-top:1px solid rgba(0,72,24,.14)}
+  .svc:last-child{border-bottom:1px solid rgba(0,72,24,.14)}
+  .svc-row{display:grid;grid-template-columns:auto 1fr;gap:16px;padding:26px 0;align-items:start}
+  .svc-num{font-family:var(--serif);font-style:italic;color:var(--oak);font-size:1.05rem;padding-top:4px}
+  .svc-row h3{font-family:var(--serif);font-weight:400;font-size:1.3rem;color:var(--green);margin-bottom:6px}
+  .svc-row p{font-size:.95rem;color:var(--muted);max-width:58ch}
+  .svc-row i{width:20px;height:20px;color:var(--green);margin-top:6px}
+  .svc-row .svc-body{grid-column:2}
+  @media(min-width:860px){
+    .services{padding:110px 0}
+    .svc-row{grid-template-columns:80px 28px 1fr;gap:20px;padding:34px 0}
+    .svc-row h3{font-size:1.55rem}
+    .svc-row .svc-body{grid-column:3}
+  }
+
+  /* ---------- gallery ---------- */
+  .gallery{padding:80px 0}
+  .gal{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+  .gal figure{margin:0;overflow:hidden;border-radius:2px}
+  .gal img{width:100%;height:100%;object-fit:cover;aspect-ratio:1/1;transition:transform 1.2s cubic-bezier(.2,.6,.2,1)}
+  .gal figure:hover img{transform:scale(1.045)}
+  .gal figure:nth-child(1){grid-column:1/-1}
+  .gal figure:nth-child(1) img{aspect-ratio:16/10}
+  .gal figure:nth-child(2){grid-row:span 1}
+  .gal figure:nth-child(5){grid-column:1/-1}
+  .gal figure:nth-child(5) img{aspect-ratio:16/10}
+  .gal-cap{margin-top:22px;font-size:.85rem;color:var(--muted);display:flex;align-items:center;gap:10px}
+  .gal-cap i{width:16px;height:16px;color:var(--oak)}
+  @media(min-width:860px){
+    .gallery{padding:110px 0}
+    .gal{grid-template-columns:repeat(4,1fr);gap:16px}
+    .gal figure:nth-child(1){grid-column:1/3;grid-row:1/3}
+    .gal figure:nth-child(1) img{aspect-ratio:3/4;height:100%}
+    .gal figure:nth-child(5){grid-column:1/-1;grid-row:auto}
+  }
+
+  /* ---------- reviews ---------- */
+  .reviews{background:var(--cream-2);padding:80px 0}
+  .rev-top{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:24px;margin-bottom:48px}
+  .rev-score{display:flex;align-items:center;gap:16px}
+  .rev-score strong{font-family:var(--serif);font-weight:300;font-size:3.4rem;color:var(--green);line-height:1}
+  .rev-score .stars{display:flex;gap:3px;color:var(--oak)}
+  .rev-score .stars i{width:18px;height:18px;fill:var(--oak)}
+  .rev-score small{display:block;font-size:.82rem;color:var(--muted);margin-top:6px}
+  .rev-list{display:grid;gap:20px}
+  .rev{background:var(--white);border-radius:2px;padding:30px 26px;display:flex;flex-direction:column;gap:16px}
+  .rev .stars{display:flex;gap:2px;color:var(--oak)}
+  .rev .stars i{width:15px;height:15px;fill:var(--oak)}
+  .rev blockquote{font-family:var(--serif);font-weight:300;font-size:1.08rem;line-height:1.55;color:var(--ink)}
+  .rev cite{font-style:normal;font-size:.85rem;font-weight:700;color:var(--green);display:flex;align-items:center;gap:8px}
+  .rev cite::before{content:"";width:22px;height:1px;background:var(--oak)}
+  @media(min-width:860px){
+    .reviews{padding:110px 0}
+    .rev-list{grid-template-columns:1fr 1fr;gap:24px}
+    .rev:nth-child(1){grid-column:1/-1;max-width:760px}
+    .rev blockquote{font-size:1.15rem}
+  }
+
+  /* ---------- contact ---------- */
+  .contact{padding:80px 0 70px}
+  .contact .wrap{display:grid;gap:40px}
+  .c-block h2{font-family:var(--serif);font-weight:300;font-size:clamp(1.9rem,6vw,2.8rem);line-height:1.15;color:var(--green);margin:16px 0 14px}
+  .c-block p{color:var(--muted);max-width:46ch;margin-bottom:26px}
+  .c-list{display:grid;gap:0;border-top:1px solid rgba(0,72,24,.14)}
+  .c-list a,.c-list div.c-row{display:flex;gap:14px;align-items:flex-start;padding:18px 0;border-bottom:1px solid rgba(0,72,24,.14);font-size:.95rem}
+  .c-list i{flex:none;width:19px;height:19px;color:var(--green);margin-top:2px}
+  .c-list small{display:block;font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-bottom:2px}
+  .c-list strong{font-weight:600;color:var(--ink)}
+  .map{width:100%;height:300px;border:none;border-radius:2px;filter:saturate(.85)}
+  @media(min-width:860px){
+    .contact{padding:110px 0}
+    .contact .wrap{grid-template-columns:1fr 1fr;gap:70px;align-items:start}
+    .map{height:460px}
+  }
+
+  /* ---------- footer ---------- */
+  footer{background:var(--green-deep);color:var(--cream);padding:60px 0 40px}
+  .ft{display:grid;gap:36px}
+  .ft-logo{max-height:56px;width:auto}
+  .ft p{color:rgba(247,244,238,.66);font-size:.92rem;max-width:44ch}
+  .ft-cols{display:grid;gap:24px}
+  .ft h4{font-size:.72rem;letter-spacing:.2em;text-transform:uppercase;color:var(--oak);margin-bottom:12px}
+  .ft ul{display:grid;gap:8px;font-size:.92rem}
+  .ft ul a{color:rgba(247,244,238,.85);transition:color .2s}
+  .ft ul a:hover{color:var(--oak)}
+  .ft-bar{margin-top:48px;padding-top:22px;border-top:1px solid rgba(247,244,238,.14);display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between;font-size:.8rem;color:rgba(247,244,238,.5)}
+  @media(min-width:860px){
+    .ft{grid-template-columns:1.2fr 1fr 1fr;gap:60px}
+    .ft-cols{display:contents}
+  }
+
+  /* ---------- FAB ---------- */
+  .fab{position:fixed;right:18px;bottom:18px;z-index:50;width:58px;height:58px;border-radius:999px;background:#25D366;color:#fff;display:flex;align-items:center;justify-content:center;box-shadow:0 8px 24px rgba(0,0,0,.22);transition:transform .25s}
+  .fab:hover{transform:scale(1.07)}
+  .fab i{width:28px;height:28px}
+  .fab svg{fill:#fff}
+  @media(min-width:860px){.fab{right:28px;bottom:28px;width:62px;height:62px}}
+</style>
+<style data-starter-logo-fit>img[src*="starter-logo/logo-"]{object-fit:contain!important;object-position:left center}</style></head>
+<body>
+
+<!-- ================= HEADER ================= -->
+<header>
+  <div class="hd">
+    <a class="logo-link" href="#top" aria-label="Tree Brothers home">
+      <img src="starter-logo/logo-wide.png" alt="Tree Brothers logo" width="1256" height="193">
+    </a>
+    <div class="hd-actions">
+      <a class="btn btn-oak hd-tel" href="tel:+447592468183">Call</a>
+      <a class="btn btn-solid" href="#contact">Quote</a>
+      <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false">
+        <i data-lucide="menu"></i>
+      </button>
+    </div>
+  </div>
+</header>
+
+<!-- ================= MOBILE MENU ================= -->
+<div class="mm" id="mm" aria-hidden="true">
+  <div class="mm-top">
+    <img src="starter-logo/logo-wide-dark.png" alt="Tree Brothers" width="1258" height="195" style="max-height:40px;width:auto">
+    <button class="mm-close" id="mmClose" aria-label="Close menu"><i data-lucide="x"></i></button>
+  </div>
+  <nav>
+    <a href="#about">About <i data-lucide="arrow-right"></i></a>
+    <a href="#services">Services <i data-lucide="arrow-right"></i></a>
+    <a href="#work">Our work <i data-lucide="arrow-right"></i></a>
+    <a href="#reviews">Reviews <i data-lucide="arrow-right"></i></a>
+    <a href="#contact">Contact <i data-lucide="arrow-right"></i></a>
+  </nav>
+  <div class="mm-cta">
+    <a class="btn btn-oak" href="tel:+447592468183"><i data-lucide="phone"></i> Call Dylan 07592 468183</a>
+    <a class="btn btn-solid" style="background:var(--cream);color:var(--green)" href="https://wa.me/447592468183" target="_blank" rel="noopener"><i data-lucide="message-circle"></i> WhatsApp us</a>
+  </div>
+</div>
+
+<main id="top">
+
+  <!-- ================= HERO ================= -->
+  <section class="hero">
+    <div class="wrap">
+      <div class="rv in">
+        <span class="eyebrow">Tree Felling &middot; Hemel Hempstead</span>
+        <h1>Tree Felling &amp; Stump Removal in <em>Hemel Hempstead</em></h1>
+        <p class="hero-sub">Dylan and his brothers fell, prune, grind and clear across Hertfordshire. Fair quotes, a friendly family crew and a perfect 5.0-star record.</p>
+        <div class="hero-ctas">
+          <a class="btn btn-solid" href="tel:+447592468183"><i data-lucide="phone"></i> 07592 468183</a>
+          <a class="btn btn-oak" href="https://wa.me/447592468183" target="_blank" rel="noopener"><i data-lucide="message-circle"></i> WhatsApp</a>
+        </div>
+        <div class="hero-rating">
+          <span class="stars" aria-hidden="true">
+            <i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i>
+          </span>
+          5.0 from 87 verified Google reviews
+        </div>
+      </div>
+      <div class="hero-media rv d2">
+        <img class="ph" src="./images/image-customer-c064ff225d.webp" alt="Dylan and the Tree Brothers team working on a garden tree clearance" loading="eager" fetchpriority="high" srcset="images/optimized/image-customer-c064ff225d.webp-480w.webp 480w, images/optimized/image-customer-c064ff225d.webp-960w.webp 960w">
+        <div class="hero-badge">
+          <strong>5.0 / 5.0</strong>
+          <span>87 Google reviews</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= STATEMENT ================= -->
+  <section class="strip">
+    <div class="wrap">
+      <p class="rv"><em>Big garden clearances</em>, tricky sycamore felling beside overhead cables, stump grinding and site clearance. Every job finished properly, priced fairly and tidied up completely.</p>
+      <div class="strip-meta rv d1">
+        <span><i data-lucide="trees"></i> Hertfordshire family crew</span>
+        <span><i data-lucide="clock"></i> Mon–Fri, 7:30am–6:30pm</span>
+        <span><i data-lucide="shield-check"></i> 5.0 stars from 87 reviews</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= ABOUT ================= -->
+  <section class="about" id="about">
+    <div class="wrap">
+      <div class="about-media rv">
+        <img src="./images/image-customer-79b95e9d0a.webp" alt="Tree Brothers crew member pruning a tree in a Hertfordshire garden" loading="lazy" decoding="async" srcset="images/optimized/image-customer-79b95e9d0a.webp-480w.webp 480w" style="object-position: 50% 100% !important;">
+      </div>
+      <div class="about-copy">
+        <span class="eyebrow rv">About Tree Brothers</span>
+        <h2 class="rv d1">Run by Dylan and his brothers in Hemel Hempstead.</h2>
+        <p class="rv d2">Tree Brothers is a family-run business. We charge honest Hertfordshire prices, work safely around homes, cables and gardens, and clean up properly when the job is done.</p>
+        <p class="rv d2">We have cleared nine trees and ground out twenty stumps in one two-day job. We have taken down huge sycamores in tight residential gardens. And we hold a perfect 5.0-star rating across 87 verified Google reviews.</p>
+        <ul class="about-points rv d3">
+          <li><i data-lucide="check"></i> Fair, written quotes with no surprises</li>
+          <li><i data-lucide="check"></i> Controlled rigging near cables, roofs and fences</li>
+          <li><i data-lucide="check"></i> Friendly, considerate crew who keep you informed at every stage</li>
+          <li><i data-lucide="check"></i> Gardens left clean and tidy on completion</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= SERVICES ================= -->
+  <section class="services" id="services">
+    <div class="wrap">
+      <div class="sec-head rv">
+        <span class="eyebrow">What we do</span>
+        <h2>Tree services for homes and gardens across Hertfordshire.</h2>
+      </div>
+      <div class="svc rv">
+        <div class="svc-row">
+          <span class="svc-num">01</span>
+          <i data-lucide="trees"></i>
+          <div class="svc-body">
+            <h3>Large Tree Felling &amp; Sycamore Removal</h3>
+            <p>We take down big trees safely in tight residential gardens, section by section, protecting your home and fences the whole time.</p>
+          </div>
+        </div>
+      </div>
+      <div class="svc rv">
+        <div class="svc-row">
+          <span class="svc-num">02</span>
+          <i data-lucide="zap"></i>
+          <div class="svc-body">
+            <h3>Technical Pruning Near Cables &amp; Roofs</h3>
+            <p>Controlled rigging around overhead lines and structures, trimming trees carefully back to the green line without risk.</p>
+          </div>
+        </div>
+      </div>
+      <div class="svc rv">
+        <div class="svc-row">
+          <span class="svc-num">03</span>
+          <i data-lucide="circle-dot"></i>
+          <div class="svc-body">
+            <h3>Stump Grinding &amp; Full Site Clearance</h3>
+            <p>We clear any number of stumps and overgrown plots, from one stubborn stump to twenty on a single job.</p>
+          </div>
+        </div>
+      </div>
+      <div class="svc rv">
+        <div class="svc-row">
+          <span class="svc-num">04</span>
+          <i data-lucide="handshake"></i>
+          <div class="svc-body">
+            <h3>Fair Quotes &amp; a Friendly Family Crew</h3>
+            <p>Honest Hertfordshire pricing, clear communication from first call to final sweep, and tidy gardens on completion.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= GALLERY ================= -->
+  <section class="gallery" id="work">
+    <div class="wrap">
+      <div class="sec-head rv">
+        <span class="eyebrow">Our work</span>
+        <h2>Recent tree work in Hertfordshire gardens.</h2>
+      </div>
+      <div class="gal">
+        <figure class="rv"><img src="./images/image-customer-5695f61bd3.webp" alt="Large tree being safely dismantled by the Tree Brothers team" loading="lazy" decoding="async" srcset="images/optimized/image-customer-5695f61bd3.webp-480w.webp 480w, images/optimized/image-customer-5695f61bd3.webp-960w.webp 960w" style="object-position: 50% 100% !important;"></figure>
+        <figure class="rv d1"><img src="./images/image-customer-3e75fb3205.webp" alt="Tree stump ground down and garden cleared by Tree Brothers" loading="lazy" decoding="async" srcset="images/optimized/image-customer-3e75fb3205.webp-480w.webp 480w, images/optimized/image-customer-3e75fb3205.webp-960w.webp 960w" style="object-position: 50% 42% !important;"></figure>
+        <figure class="rv d2"><img src="./images/image-customer-ca2d05a8d1.webp" alt="Tree pruned carefully back from overhead cables" loading="lazy" decoding="async" srcset="images/optimized/image-customer-ca2d05a8d1.webp-480w.webp 480w" style="object-position: 50% 42% !important;"></figure>
+        <figure class="rv d1"><img src="./images/image-customer-8dfd3d4170.webp" alt="Overgrown garden plot cleared and tidied by Tree Brothers" loading="lazy" decoding="async" srcset="images/optimized/image-customer-8dfd3d4170.webp-480w.webp 480w, images/optimized/image-customer-8dfd3d4170.webp-960w.webp 960w" style="object-position: 50% 80% !important;"></figure>
+        <figure class="rv d2"><img src="./images/image-customer-c064ff225d.webp" alt="Dylan and his brothers on site during a full garden clearance" loading="lazy" decoding="async" srcset="images/optimized/image-customer-c064ff225d.webp-480w.webp 480w, images/optimized/image-customer-c064ff225d.webp-960w.webp 960w" style="object-position: 50% 100% !important; aspect-ratio: 9 / 10 !important; height: auto !important; max-height: none !important; min-height: 0 !important;"></figure>
+      </div>
+      <p class="gal-cap rv"><i data-lucide="image"></i> Every job photographed before, during and after, just as our customers like to share.</p>
+    </div>
+  </section>
+
+  <!-- ================= REVIEWS ================= -->
+  <section class="reviews" id="reviews">
+    <div class="wrap">
+      <div class="rev-top rv">
+        <div>
+          <span class="eyebrow">Customer reviews</span>
+          <h2 style="font-family:var(--serif);font-weight:300;font-size:clamp(1.9rem,6vw,2.8rem);line-height:1.15;color:var(--green);margin-top:16px">What our customers say.</h2>
+        </div>
+        <div class="rev-score">
+          <strong>5.0</strong>
+          <div>
+            <span class="stars" aria-hidden="true">
+              <i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i>
+            </span>
+            <small>87 verified Google reviews</small>
+          </div>
+        </div>
+      </div>
+      <div class="rev-list">
+        <article class="rev rv">
+          <span class="stars" aria-label="5 out of 5 stars"><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i></span>
+          <blockquote>&ldquo;I couldn&rsquo;t recommend Dylan and Tree Brothers more. They came and took on a 2 day epic job for us in the blazing sun and did wonders. 9 trees cleared, 20 stumps gone, trees trimmed back to green line, garden cleared and tidied. Very good communication and service throughout the job. Will use their services again recommend to friends and family.&rdquo;</blockquote>
+          <cite>Andy Pereira</cite>
+        </article>
+        <article class="rev rv">
+          <span class="stars" aria-label="5 out of 5 stars"><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i></span>
+          <blockquote>&ldquo;We would highly recommend the Tree Brothers. They cut numerous trees for us, some of which were quite tricky due to overhead cables. Dylan and his team were very professional and friendly. They left the front and back garden very tidy once the tree works were completed. Photos below are before, during and after in the front garden.&rdquo;</blockquote>
+          <cite>Jana Gajdosova</cite>
+        </article>
+        <article class="rev rv d1">
+          <span class="stars" aria-label="5 out of 5 stars"><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i></span>
+          <blockquote>&ldquo;Dylan and his brothers did a great job felling the huge Sycamore trees in my back garden. The quote was very reasonable considering the location and the challenging surroundings. They completed the task in timely fashion meeting our exact requirements in a highly professional manner and went the extra mile to accommodate all our requirements. I have no hesitation recommending these guys. Very happy with the work they did for us. Many thanks :)&rdquo;</blockquote>
+          <cite>Bernard Henderson</cite>
+        </article>
+        <article class="rev rv">
+          <span class="stars" aria-label="5 out of 5 stars"><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i></span>
+          <blockquote>&ldquo;Great service from Dylan from start to finish. Work was done to a high standard, on time and price was very competitive. I highly recommend The Tree Brothers&rdquo;</blockquote>
+          <cite>Craig Whitefoot</cite>
+        </article>
+        <article class="rev rv d1">
+          <span class="stars" aria-label="5 out of 5 stars"><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i></span>
+          <blockquote>&ldquo;Dylan and the team have done a fantastic job of removing several trees from our garden, they are professional, considerate, friendly and kept us informed at all times. They went above and beyond and we&rsquo;ll definitely be recommending them to friends and family in the future!&rdquo;</blockquote>
+          <cite>Nishma B</cite>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= CONTACT ================= -->
+  <section class="contact" id="contact">
+    <div class="wrap">
+      <div class="c-block rv">
+        <span class="eyebrow">Get a free quote</span>
+        <h2>Call or WhatsApp Dylan on 07592 468183.</h2>
+        <p>Tell us about the tree, the stumps or the plot and we will come back with a fair quote for your Hertfordshire garden. Prefer email? We're at <a href="mailto:treebrothersinfo@gmail.com" style="color:var(--green);font-weight:600;border-bottom:1px solid var(--oak)">treebrothersinfo@gmail.com</a>.</p>
+        <div class="hero-ctas">
+          <a class="btn btn-solid" href="tel:+447592468183"><i data-lucide="phone"></i> 07592 468183</a>
+          <a class="btn btn-oak" href="https://wa.me/447592468183" target="_blank" rel="noopener"><i data-lucide="message-circle"></i> WhatsApp Dylan</a>
+        </div>
+      </div>
+      <div class="c-block rv d1">
+        <div class="c-list">
+          <a href="tel:+447592468183">
+            <i data-lucide="phone"></i>
+            <span><small>Telephone</small><strong>07592 468183</strong></span>
+          </a>
+          <a href="https://wa.me/447592468183" target="_blank" rel="noopener">
+            <i data-lucide="message-circle"></i>
+            <span><small>WhatsApp</small><strong>Message us any time</strong></span>
+          </a>
+          <a href="mailto:treebrothersinfo@gmail.com">
+            <i data-lucide="mail"></i>
+            <span><small>Email</small><strong>treebrothersinfo@gmail.com</strong></span>
+          </a>
+          <div class="c-row">
+            <i data-lucide="map-pin"></i>
+            <span><small>Based at</small><strong>Chaulden House Gardens, Hemel Hempstead, Hertfordshire HP1 2BP</strong></span>
+          </div>
+          <div class="c-row">
+            <i data-lucide="clock"></i>
+            <span><small>Hours</small><strong>Monday–Friday 7:30am–6:30pm<br>Saturday &amp; Sunday closed</strong></span>
+          </div>
+          <div class="c-row">
+            <i data-lucide="navigation"></i>
+            <span><small>Areas served</small><strong>Serving Hemel Hempstead &amp; Hertfordshire</strong></span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= MAP ================= -->
+  <section style="padding-bottom:80px">
+    <div class="wrap rv">
+      <iframe class="map" title="Tree Brothers location on Google Maps" loading="lazy" allowfullscreen
+        src="https://www.google.com/maps/embed?origin=mfe&pb=!1m3!2m1!1sChaulden+House+Gardens%2C+Hemel+Hempstead%2C+Hertfordshire+HP1+2BP!6i15"></iframe>
+    </div>
+  </section>
+
+</main>
+
+<!-- ================= FOOTER ================= -->
+<footer>
+  <div class="wrap">
+    <div class="ft">
+      <div>
+        <img class="ft-logo" src="starter-logo/logo-wide-dark.png" alt="Tree Brothers" width="1258" height="195">
+        <p style="margin-top:18px">Family-run tree felling, pruning, stump grinding and site clearance across Hemel Hempstead and Hertfordshire. 5.0 stars from 87 verified Google reviews.</p>
+      </div>
+      <div class="ft-cols">
+        <div>
+          <h4>Explore</h4>
+          <ul>
+            <li><a href="#about">About</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#work">Our work</a></li>
+            <li><a href="#reviews">Reviews</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Get in touch</h4>
+          <ul>
+            <li><a href="tel:+447592468183">07592 468183</a></li>
+            <li><a href="mailto:treebrothersinfo@gmail.com">treebrothersinfo@gmail.com</a></li>
+            <li><span style="color:rgba(247,244,238,.85)">Chaulden House Gardens,<br>Hemel Hempstead, Hertfordshire HP1 2BP</span></li>
+            <li><span style="color:rgba(247,244,238,.6)">Mon–Fri 7:30am–6:30pm</span></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="ft-bar">
+      <span>&copy; <span data-current-year>2026</span> Tree Brothers. All rights reserved.</span>
+      <span>Serving Hemel Hempstead &amp; Hertfordshire</span>
+    </div>
+  </div>
+</footer>
+
+<!-- ================= WHATSAPP FAB ================= -->
+<a class="fab" href="https://wa.me/447592468183" target="_blank" rel="noopener" aria-label="Chat with Tree Brothers on WhatsApp">
+  <svg width="28" height="28" aria-hidden="true" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52s.198-.298.298-.497c.099-.198.05-.371-.025-.52s-.669-1.612-.916-2.207c-.242-.579-.487-.5-.669-.51a13 13 0 0 0-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074s2.096 3.2 5.077 4.487c.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413s.248-1.289.173-1.413c-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.82 9.82 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.82 11.82 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.9 11.9 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.82 11.82 0 0 0-3.48-8.413"/></svg>
+</a>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "name": "Tree Brothers",
+  "description": "Family-run tree felling, stump removal, technical cable-clearance pruning and site clearance serving Hemel Hempstead and Hertfordshire. 5.0 stars from 87 verified Google reviews.",
+  "telephone": "+447592468183",
+  "email": "treebrothersinfo@gmail.com",
+  "url": "https://www.google.com/maps/place/Tree+Brothers",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Chaulden House Gardens",
+    "addressLocality": "Hemel Hempstead",
+    "addressRegion": "Hertfordshire",
+    "postalCode": "HP1 2BP",
+    "addressCountry": "GB"
+  },
+  "areaServed": ["Hemel Hempstead", "Hertfordshire"],
+  "openingHoursSpecification": [
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"],
+      "opens": "07:30",
+      "closes": "18:30"
+    }
+  ],
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": "5.0",
+    "reviewCount": "87"
+  },
+  "priceRange": "££"
+}
+</script>
+
+<script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
+<script>
+  // Icons
+  lucide.createIcons();
+
+  // Mobile menu
+  const mm = document.getElementById('mm');
+  const burger = document.getElementById('burger');
+  const mmClose = document.getElementById('mmClose');
+  function setMenu(open){
+    mm.classList.toggle('open', open);
+    mm.setAttribute('aria-hidden', String(!open));
+    burger.setAttribute('aria-expanded', String(open));
+    document.body.style.overflow = open ? 'hidden' : '';
+  }
+  burger.addEventListener('click', () => setMenu(true));
+  mmClose.addEventListener('click', () => setMenu(false));
+  mm.querySelectorAll('a').forEach(a => a.addEventListener('click', () => setMenu(false)));
+  document.addEventListener('keydown', e => { if(e.key === 'Escape') setMenu(false); });
+
+  // Scroll reveal
+  const io = new IntersectionObserver(entries => {
+    entries.forEach(en => {
+      if(en.isIntersecting){ en.target.classList.add('in'); io.unobserve(en.target); }
+    });
+  }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+  document.querySelectorAll('.rv').forEach(el => io.observe(el));
+</script>
+<script data-current-year-script>document.querySelectorAll('[data-current-year]').forEach(e=>e.textContent=new Date().getFullYear())</script>
+<script>document.addEventListener('DOMContentLoaded', function () { if (window.lucide) lucide.createIcons(); });</script></body>
+</html>

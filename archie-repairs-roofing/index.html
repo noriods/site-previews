@@ -1,0 +1,495 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Archie Repairs | Roof Repairs, Chimney Flashing &amp; New Roofs in Chester</title>
+<meta name="description" content="Family-run roofing specialist in Chester. 4.9 stars from 71 Google reviews. Roof repairs, chimney lead flashing, new roofs, roof windows and guttering across Chester, Tarporley &amp; Cheshire. Call 07424 421627.">
+<link rel="icon" href="starter-logo/logo-wide.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,400;9..144,500;9..144,600&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --charcoal:#2c3336;
+    --charcoal-deep:#232a2d;
+    --terracotta:#a94f2e;
+    --terracotta-soft:#c06030;
+    --stone:#f6f2ea;
+    --stone-deep:#efe9dd;
+    --ink-muted:#5c6468;
+    --line:rgba(44,51,54,.14);
+    --white:#fdfcf9;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    font-family:'Jost',sans-serif;
+    background:var(--stone);
+    color:var(--charcoal);
+    font-weight:300;
+    line-height:1.65;
+    -webkit-font-smoothing:antialiased;
+  }
+  img{display:block;max-width:100%}
+  a{color:inherit;text-decoration:none}
+  h1,h2,h3{font-family:'Fraunces',serif;font-weight:400;line-height:1.12;letter-spacing:-.01em}
+  .wrap{width:min(1200px,100% - 2.5rem);margin-inline:auto}
+  .label{
+    font-size:.7rem;letter-spacing:.28em;text-transform:uppercase;
+    color:var(--terracotta);font-weight:500;display:flex;align-items:center;gap:.9rem;
+  }
+  .label::after{content:"";height:1px;width:44px;background:var(--terracotta);opacity:.5}
+  .btn{
+    display:inline-flex;align-items:center;justify-content:center;gap:.6rem;
+    font-family:'Jost',sans-serif;font-size:.85rem;letter-spacing:.14em;text-transform:uppercase;
+    padding:1rem 2rem;border:1px solid var(--charcoal);background:var(--charcoal);color:var(--stone);
+    transition:background .3s,color .3s,border-color .3s;cursor:pointer;font-weight:400;
+  }
+  .btn:hover{background:var(--terracotta);border-color:var(--terracotta);color:var(--white)}
+  .btn.ghost{background:transparent;color:var(--charcoal)}
+  .btn.ghost:hover{background:var(--charcoal);color:var(--stone)}
+  .btn.on-dark{border-color:var(--stone);background:transparent;color:var(--stone)}
+  .btn.on-dark:hover{background:var(--terracotta);border-color:var(--terracotta)}
+
+  /* ---------- reveal ---------- */
+  .reveal{opacity:0;transform:translateY(26px);transition:opacity .9s cubic-bezier(.22,.61,.36,1),transform .9s cubic-bezier(.22,.61,.36,1)}
+  .reveal.in{opacity:1;transform:none}
+  .d1{transition-delay:.1s}.d2{transition-delay:.2s}.d3{transition-delay:.3s}
+
+  /* ---------- header ---------- */
+  header{
+    position:sticky;top:0;z-index:50;background:var(--stone);
+    border-bottom:1px solid var(--line);
+  }
+  .header-inner{display:flex;align-items:center;gap:1rem;padding:.85rem 0}
+  .logo-link{display:flex;flex:1 1 auto;min-width:0}
+  .logo-link img{width:auto;height:auto;max-width:100%;max-height:48px}
+  .header-cta{flex:none}
+  .burger{flex:none;display:flex;width:48px;height:48px;border:1px solid var(--line);background:transparent;cursor:pointer;align-items:center;justify-content:center;color:var(--charcoal)}
+  .mobile-nav{
+    position:fixed;inset:0;z-index:60;background:var(--charcoal-deep);color:var(--stone);
+    display:flex;flex-direction:column;justify-content:center;padding:2.5rem;
+    transform:translateY(-100%);transition:transform .45s cubic-bezier(.65,0,.35,1);
+  }
+  .mobile-nav.open{transform:translateY(0)}
+  .mobile-nav a{font-family:'Fraunces',serif;font-size:2rem;padding:.7rem 0;border-bottom:1px solid rgba(246,242,234,.12)}
+  .mobile-nav .close{position:absolute;top:1.1rem;right:1.4rem;background:none;border:none;color:var(--stone);cursor:pointer;padding:.5rem}
+  .mobile-nav .m-call{margin-top:2rem}
+
+  /* ---------- hero ---------- */
+  .hero{padding:clamp(3.5rem,8vw,7rem) 0 clamp(3rem,6vw,5rem)}
+  .hero-grid{display:grid;grid-template-columns:1fr;gap:3rem;align-items:center}
+  .hero h1{font-size:clamp(2.6rem,8.5vw,4.8rem);margin:1.4rem 0 1.6rem;max-width:14ch}
+  .hero h1 em{font-style:italic;color:var(--terracotta)}
+  .hero p.lede{font-size:1.06rem;max-width:44ch;color:var(--ink-muted)}
+  .hero-actions{display:flex;flex-wrap:wrap;gap:1rem;margin-top:2.2rem}
+  .stars{display:flex;align-items:center;gap:.55rem;margin-top:2.2rem;font-size:.85rem;letter-spacing:.06em}
+  .stars svg{width:16px;height:16px;color:var(--terracotta);fill:var(--terracotta)}
+  .hero-media{position:relative}
+  .hero-media img{width:100%;height:100%;object-fit:cover;aspect-ratio:4/3}
+  .hero-caption{
+    position:absolute;left:0;bottom:0;background:var(--stone);padding:1rem 1.5rem 0 0;
+    font-family:'Fraunces',serif;font-style:italic;font-size:1rem;color:var(--ink-muted);
+  }
+
+  /* ---------- stat strip ---------- */
+  .strip{border-block:1px solid var(--line);background:var(--stone-deep)}
+  .strip-inner{display:grid;grid-template-columns:repeat(2,1fr)}
+  .strip-item{padding:2rem 1rem;text-align:center;border-right:1px solid var(--line);border-bottom:1px solid var(--line)}
+  .strip-item:nth-child(2n){border-right:none}
+  .strip-item:nth-child(3),.strip-item:nth-child(4){border-bottom:none}
+  .strip-item strong{display:block;font-family:'Fraunces',serif;font-size:1.7rem;font-weight:500}
+  .strip-item span{font-size:.72rem;letter-spacing:.2em;text-transform:uppercase;color:var(--ink-muted)}
+
+  /* ---------- section shell ---------- */
+  section{padding:clamp(4rem,9vw,7.5rem) 0}
+  .sec-head{display:flex;flex-direction:column;gap:1.2rem;margin-bottom:clamp(2.5rem,5vw,4rem)}
+  .sec-head h2{font-size:clamp(2rem,5.5vw,3.2rem);max-width:20ch}
+
+  /* ---------- services ---------- */
+  .services{background:var(--white)}
+  .svc-row{
+    display:grid;grid-template-columns:1fr;gap:2rem;align-items:center;
+    padding:clamp(2.2rem,4vw,3.5rem) 0;border-top:1px solid var(--line);
+  }
+  .svc-row:last-of-type{border-bottom:1px solid var(--line)}
+  .svc-num{font-family:'Fraunces',serif;font-style:italic;color:var(--terracotta);font-size:1rem;letter-spacing:.08em}
+  .svc-text h3{font-size:clamp(1.5rem,4vw,2rem);margin:.5rem 0 1rem}
+  .svc-text p{color:var(--ink-muted);max-width:46ch}
+  .svc-media{overflow:hidden}
+  .svc-media img{width:100%;aspect-ratio:16/10;object-fit:cover;transition:transform 1.2s cubic-bezier(.22,.61,.36,1)}
+  .svc-media:hover img{transform:scale(1.04)}
+
+  /* ---------- about ---------- */
+  .about-grid{display:grid;grid-template-columns:1fr;gap:3rem;align-items:center}
+  .about-media img{width:100%;aspect-ratio:4/5;object-fit:cover}
+  .about-text p{margin-top:1.2rem;color:var(--ink-muted)}
+  .about-text p strong{color:var(--charcoal);font-weight:500}
+  .about-quote{
+    margin-top:2rem;padding-left:1.4rem;border-left:2px solid var(--terracotta);
+    font-family:'Fraunces',serif;font-style:italic;font-size:1.2rem;color:var(--charcoal);
+  }
+
+  /* ---------- reviews ---------- */
+  .reviews{background:var(--charcoal);color:var(--stone)}
+  .reviews .label{color:var(--terracotta-soft)}
+  .reviews .label::after{background:var(--terracotta-soft)}
+  .reviews-grid{display:grid;grid-template-columns:1fr;gap:0}
+  .review{padding:2.5rem 0;border-bottom:1px solid rgba(246,242,234,.14)}
+  .review:last-child{border-bottom:none}
+  .review .stars svg{width:14px;height:14px}
+  .review blockquote{
+    font-family:'Fraunces',serif;font-weight:300;font-size:clamp(1.15rem,3vw,1.5rem);
+    line-height:1.45;margin:1.1rem 0 1.3rem;
+  }
+  .review cite{font-style:normal;font-size:.75rem;letter-spacing:.22em;text-transform:uppercase;color:rgba(246,242,234,.6)}
+
+  /* ---------- contact ---------- */
+  .contact-grid{display:grid;grid-template-columns:1fr;gap:3rem}
+  .c-item{display:flex;gap:1.1rem;padding:1.3rem 0;border-bottom:1px solid var(--line)}
+  .c-item svg{width:20px;height:20px;color:var(--terracotta);flex:none;margin-top:.2rem}
+  .c-item h3{font-family:'Jost',sans-serif;font-size:.72rem;letter-spacing:.24em;text-transform:uppercase;color:var(--ink-muted);font-weight:500;margin-bottom:.3rem}
+  .c-item p, .c-item a{font-size:1.05rem}
+  .c-item a:hover{color:var(--terracotta)}
+  .map-frame{border:1px solid var(--line);height:100%;min-height:340px;filter:grayscale(0);background:var(--stone-deep)}
+  .map-frame iframe{width:100%;height:100%;min-height:340px;border:0;display:block}
+
+  /* ---------- footer ---------- */
+  footer{background:var(--charcoal-deep);color:var(--stone);padding:4rem 0 2.5rem}
+  .foot-top{display:flex;flex-direction:column;gap:2.5rem;padding-bottom:3rem;border-bottom:1px solid rgba(246,242,234,.12)}
+  .foot-brand img{width:auto;height:auto;max-width:280px;max-height:52px}
+  .foot-col h4{font-family:'Jost',sans-serif;font-size:.7rem;letter-spacing:.24em;text-transform:uppercase;color:rgba(246,242,234,.55);font-weight:500;margin-bottom:1rem}
+  .foot-col a,.foot-col p{display:block;padding:.2rem 0;color:rgba(246,242,234,.85);font-size:.95rem}
+  .foot-col a:hover{color:var(--terracotta-soft)}
+  .foot-bottom{display:flex;flex-wrap:wrap;justify-content:space-between;gap:1rem;padding-top:2rem;font-size:.78rem;letter-spacing:.08em;color:rgba(246,242,234,.5)}
+
+  /* ---------- WhatsApp FAB ---------- */
+  .wa-fab{
+    position:fixed;right:1.2rem;bottom:1.2rem;z-index:70;
+    width:58px;height:58px;border-radius:50%;background:#25d366;color:#fff;
+    display:flex;align-items:center;justify-content:center;
+    box-shadow:0 8px 24px rgba(0,0,0,.25);transition:transform .3s,box-shadow .3s;
+  }
+  .wa-fab:hover{transform:translateY(-4px);box-shadow:0 14px 30px rgba(0,0,0,.3)}
+  .wa-fab svg{width:28px;height:28px}
+
+  /* ---------- desktop ---------- */
+  @media(min-width:900px){
+    .burger{display:none}
+    .hero-grid{grid-template-columns:1.1fr .9fr;gap:5rem}
+    .hero-media img{aspect-ratio:3/3.4}
+    .hero-media{margin-top:2.5rem}
+    .hero-caption{left:auto;right:100%;padding:0 1.5rem 0 0;bottom:auto;top:0}
+    .strip-inner{grid-template-columns:repeat(4,1fr)}
+    .strip-item{border-bottom:none;border-right:1px solid var(--line)}
+    .strip-item:last-child{border-right:none}
+    .svc-row{grid-template-columns:1fr 1fr;gap:5rem}
+    .svc-row:nth-child(even){direction:rtl}
+    .svc-row:nth-child(even) .svc-text{direction:ltr}
+    .about-grid{grid-template-columns:.85fr 1.15fr;gap:5rem}
+    .reviews-grid{grid-template-columns:repeat(3,1fr);gap:3rem}
+    .review{border-bottom:none;border-left:1px solid rgba(246,242,234,.14);padding:0 2.5rem}
+    .review:first-child{border-left:none;padding-left:0}
+    .review:last-child{padding-right:0}
+    .contact-grid{grid-template-columns:1fr 1fr;gap:5rem}
+    .foot-top{flex-direction:row;justify-content:space-between}
+    .foot-brand{max-width:320px}
+  }
+</style>
+<style data-starter-logo-fit>img[src*="starter-logo/logo-"]{object-fit:contain!important;object-position:left center}</style></head>
+<body>
+
+<!-- ===== Header ===== -->
+<header>
+  <div class="wrap header-inner">
+    <a class="logo-link" href="#top" aria-label="Archie Repairs Building and Roofing Services — home">
+      <img src="starter-logo/logo-wide.png" alt="Archie Repairs Building and Roofing Services">
+    </a>
+    <a class="btn header-cta" href="tel:07424421627">Call</a>
+    <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false">
+      <i data-lucide="menu"></i>
+    </button>
+  </div>
+</header>
+
+<!-- ===== Mobile nav ===== -->
+<nav class="mobile-nav" id="mobileNav" aria-hidden="true">
+  <button class="close" id="navClose" aria-label="Close menu"><i data-lucide="x"></i></button>
+  <a href="#services">Services</a>
+  <a href="#about">About Archie</a>
+  <a href="#reviews">Reviews</a>
+  <a href="#contact">Contact</a>
+  <a class="btn on-dark m-call" href="tel:07424421627">Call</a>
+</nav>
+
+<main id="top">
+
+  <!-- ===== Hero ===== -->
+  <section class="hero" style="padding-top:clamp(3.5rem,8vw,7rem)">
+    <div class="wrap hero-grid">
+      <div>
+        <p class="label reveal">Roofing Specialists · Cheshire</p>
+        <h1 class="reveal d1">Roof Repairs, Chimney Flashing and New Roofs in Chester</h1>
+        <p class="lede reveal d2">Family-run roofers based in Chester. We fix the chimney flashing leaks other roofers miss, plus broken tiles, new roofs, roof windows and guttering across Chester and Tarporley.</p>
+        <div class="hero-actions reveal d2">
+          <a class="btn" href="tel:07424421627"><i data-lucide="phone" style="width:16px;height:16px"></i> 07424 421627</a>
+          <a class="btn ghost" href="#contact">Free Quote</a>
+        </div>
+        <div class="stars reveal d3">
+          <i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i>
+          <span>4.9 stars · 71 verified Google reviews</span>
+        </div>
+      </div>
+      <div class="hero-media reveal d2">
+        <img src="./images/image-customer-f474a2ac8e.webp" alt="Finished slate roof on a Cheshire home" loading="eager" fetchpriority="high" srcset="images/optimized/image-customer-f474a2ac8e.webp-480w.webp 480w, images/optimized/image-customer-f474a2ac8e.webp-960w.webp 960w" style="object-position: 50% 84% !important;">
+        <p class="hero-caption">Roof repairs and new roofs, finished by Archie's team.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Stat strip ===== -->
+  <div class="strip">
+    <div class="wrap strip-inner">
+      <div class="strip-item reveal"><strong>4.9</strong><span>Google Rating</span></div>
+      <div class="strip-item reveal d1"><strong>71</strong><span>Verified Reviews</span></div>
+      <div class="strip-item reveal d2"><strong>Family-Run</strong><span>Cheshire Roofers</span></div>
+      <div class="strip-item reveal d3"><strong>Mon–Sat</strong><span>8am – 8pm</span></div>
+    </div>
+  </div>
+
+  <!-- ===== Services ===== -->
+  <section class="services" id="services">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="label reveal">What We Do</p>
+        <h2 class="reveal d1">Roof repairs, new roofs and guttering across Chester, Tarporley and Cheshire.</h2>
+      </div>
+
+      <div class="svc-row reveal">
+        <div class="svc-text">
+          <span class="svc-num">01</span>
+          <h3>Roof Leak &amp; Broken Tile Repairs</h3>
+          <p>We find the cause of the leak and fix it properly. We repair storm and solar-panel damage, including broken tiles that have slipped, so water stops coming in.</p>
+        </div>
+        <div class="svc-media"><img src="./images/image-customer-83da01fd16.webp" alt="Roofer replacing a broken roof tile" loading="lazy" decoding="async" srcset="images/optimized/image-customer-83da01fd16.webp-480w.webp 480w, images/optimized/image-customer-83da01fd16.webp-960w.webp 960w" style="object-position: 50% 91% !important;"></div>
+      </div>
+
+      <div class="svc-row reveal">
+        <div class="svc-text">
+          <span class="svc-num">02</span>
+          <h3>Chimney &amp; Lead Flashing Repairs</h3>
+          <p>Permanent fixes for chimney leaks and failed flashing. We fit properly stepped lead, repair the flaunching on top of the chimney and secure loose ridge tiles, where other roofers simply patched over the problem.</p>
+        </div>
+        <div class="svc-media"><img src="./images/image-customer-e01bdf8d75.webp" alt="Stepped lead flashing fitted around a chimney stack" loading="lazy" decoding="async" srcset="images/optimized/image-customer-e01bdf8d75.webp-480w.webp 480w, images/optimized/image-customer-e01bdf8d75.webp-960w.webp 960w"></div>
+      </div>
+
+      <div class="svc-row reveal">
+        <div class="svc-text">
+          <span class="svc-num">03</span>
+          <h3>New Roofs &amp; Roof Windows</h3>
+          <p>Partial and full roof replacements, plus roof window and skylight installations. We give honest advice on cost-saving options, and a new roof light can bring natural light into a dark room.</p>
+        </div>
+        <div class="svc-media"><img src="./images/image-customer-204708cd52.webp" alt="Newly laid roof with fresh battens and tiles" loading="lazy" decoding="async" srcset="images/optimized/image-customer-204708cd52.webp-480w.webp 480w, images/optimized/image-customer-204708cd52.webp-960w.webp 960w" style="object-position: 50% 47% !important;"></div>
+      </div>
+
+      <div class="svc-row reveal">
+        <div class="svc-text">
+          <span class="svc-num">04</span>
+          <h3>Guttering &amp; Insulation Services</h3>
+          <p>Guttering repairs and roofline maintenance across Chester, Tarporley and Cheshire. We keep rainwater moving away from your home to help stop damp problems.</p>
+        </div>
+        <div class="svc-media"><img src="./images/image-customer-5e6557a598.webp" alt="Roofline guttering and fascia detail" loading="lazy" decoding="async" srcset="images/optimized/image-customer-5e6557a598.webp-480w.webp 480w" style="object-position: 50% 6% !important;"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== About ===== -->
+  <section id="about">
+    <div class="wrap about-grid">
+      <div class="about-media reveal">
+        <img src="./images/image-customer-9ebdda7ca5.webp" alt="Archie's team at work on a Cheshire roof" loading="lazy" decoding="async" srcset="images/optimized/image-customer-9ebdda7ca5.webp-480w.webp 480w, images/optimized/image-customer-9ebdda7ca5.webp-960w.webp 960w" style="object-position: 22% 50% !important;">
+      </div>
+      <div class="about-text">
+        <p class="label reveal">About Archie</p>
+        <h2 class="reveal d1" style="font-size:clamp(2rem,5.5vw,3.2rem);margin-top:1.2rem">A family-run roofing specialist, based in Chester.</h2>
+        <p class="reveal d2">Archie Repairs Building and Roofing Services is a family-run roofing specialist based in Chester. Homeowners across Chester and Tarporley call Archie for the tricky chimney flashing leaks other roofers missed, broken tile repairs, partial and full new roofs, roof windows, and guttering.</p>
+        <p class="reveal d2"><strong>4.9 stars across 71 verified Google reviews</strong> from homeowners across Chester and Tarporley.</p>
+        <p class="about-quote reveal d3">"Archie has a keen eye for detail and was not happy to complete the work if he felt it was not up to high very high standard." (Louise Greenwood, Google review)</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Reviews ===== -->
+  <section class="reviews" id="reviews">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="label reveal">In Their Words</p>
+        <h2 class="reveal d1" style="color:var(--stone)">What homeowners say about Archie's work.</h2>
+      </div>
+      <div class="reviews-grid">
+        <article class="review reveal">
+          <div class="stars"><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i></div>
+          <blockquote>"Several other roofers didn't sort it out and even made it worse. Archie found the problem, it was that the lead flashing was not stepped (just one piece), the mortar on the top of the chimney was cracked and the ridge tiles were loose."</blockquote>
+          <cite>Laurence Wilkinson</cite>
+        </article>
+        <article class="review reveal d1">
+          <div class="stars"><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i></div>
+          <blockquote>"He also advised on cost-saving options and suggested the installation of a roof light, which has completely transformed a previously dark staircase with natural light."</blockquote>
+          <cite>Ossian Moss</cite>
+        </article>
+        <article class="review reveal d2">
+          <div class="stars"><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i></div>
+          <blockquote>"Archie came out during storm Amy to repair my roof which was leaking into my living room ceiling. He managed to identify the problem and assure me he could repair it. He then gave me a very reasonable quote and came out today to repair the roof. Great job!"</blockquote>
+          <cite>Gill Smith</cite>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Contact ===== -->
+  <section id="contact">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="label reveal">Get In Touch</p>
+        <h2 class="reveal d1">Call Archie on 07424 421627 or Chester 01244 980185 for a free roofing quote.</h2>
+      </div>
+      <div class="contact-grid">
+        <div class="reveal">
+          <div class="c-item">
+            <i data-lucide="map-pin"></i>
+            <div>
+              <h3>Based In</h3>
+              <p>35 Parkland Dr, Elton, Chester CH2 4PG</p>
+              <p style="color:var(--ink-muted);font-size:.95rem">Serving Chester, Tarporley &amp; Cheshire</p>
+            </div>
+          </div>
+          <div class="c-item">
+            <i data-lucide="phone"></i>
+            <div>
+              <h3>Telephone</h3>
+              <p><a href="tel:07424421627">07424 421627</a> · <a href="tel:01244980185">Chester 01244 980185</a></p>
+            </div>
+          </div>
+          <div class="c-item">
+            <i data-lucide="mail"></i>
+            <div>
+              <h3>Email</h3>
+              <p><a href="mailto:info@archierepairs.co.uk">info@archierepairs.co.uk</a></p>
+            </div>
+          </div>
+          <div class="c-item">
+            <i data-lucide="clock"></i>
+            <div>
+              <h3>Hours</h3>
+              <p>Monday to Saturday, 8:00am – 8:00pm</p>
+              <p style="color:var(--ink-muted);font-size:.95rem">Sunday: Closed</p>
+            </div>
+          </div>
+          <div style="margin-top:2rem;display:flex;gap:1rem;flex-wrap:wrap">
+            <a class="btn" href="tel:07424421627">Call</a>
+            <a class="btn ghost" href="https://wa.me/447424421627" target="_blank" rel="noopener">WhatsApp</a>
+          </div>
+        </div>
+        <div class="map-frame reveal d1">
+          <iframe
+            src="https://www.google.com/maps/embed?origin=mfe&pb=!1m2!2m1!1s35+Parkland+Dr%2C+Elton%2C+Chester+CH2+4PG"
+            title="Archie Repairs Building and Roofing Services — 35 Parkland Dr, Elton, Chester CH2 4PG"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            allowfullscreen></iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- ===== Footer ===== -->
+<footer>
+  <div class="wrap">
+    <div class="foot-top">
+      <div class="foot-brand">
+        <img src="starter-logo/logo-wide-dark.png" alt="Archie Repairs Building and Roofing Services">
+        <p style="margin-top:1.2rem;color:rgba(246,242,234,.65);font-size:.95rem">Family-run roofing specialists based in Chester. Roof repairs, chimney lead flashing, new roofs, roof windows and guttering.</p>
+      </div>
+      <div class="foot-col">
+        <h4>Explore</h4>
+        <a href="#services">Services</a>
+        <a href="#about">About Archie</a>
+        <a href="#reviews">Reviews</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <div class="foot-col">
+        <h4>Contact</h4>
+        <a href="tel:07424421627">07424 421627</a>
+        <a href="tel:01244980185">Chester 01244 980185</a>
+        <a href="mailto:info@archierepairs.co.uk">info@archierepairs.co.uk</a>
+        <p>35 Parkland Dr, Elton,<br>Chester CH2 4PG</p>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>&copy; <span id="year"></span> Archie Repairs Building and Roofing Services</span>
+      <span>Serving Chester, Tarporley &amp; Cheshire</span>
+    </div>
+  </div>
+</footer>
+
+<!-- ===== WhatsApp FAB ===== -->
+<a class="wa-fab" href="https://wa.me/447424421627" target="_blank" rel="noopener" aria-label="Message Archie on WhatsApp">
+  <svg width="20" height="20" fill="currentColor" aria-hidden="true" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.52s.198-.298.298-.497c.099-.198.05-.371-.025-.52s-.669-1.612-.916-2.207c-.242-.579-.487-.5-.669-.51a13 13 0 0 0-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074s2.096 3.2 5.077 4.487c.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413s.248-1.289.173-1.413c-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.82 9.82 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.82 11.82 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.9 11.9 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.82 11.82 0 0 0-3.48-8.413"/></svg>
+</a>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "RoofingContractor",
+  "name": "Archie Repairs Building and Roofing Services",
+  "telephone": "07424 421627",
+  "email": "info@archierepairs.co.uk",
+  "url": "https://www.archierepairs.co.uk",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "35 Parkland Dr, Elton",
+    "addressLocality": "Chester",
+    "postalCode": "CH2 4PG",
+    "addressCountry": "GB"
+  },
+  "geo": { "@type": "GeoCoordinates", "latitude": 53.2714384, "longitude": -2.818654 },
+  "areaServed": ["Chester", "Tarporley", "Cheshire"],
+  "openingHours": ["Mo-Sa 08:00-20:00"],
+  "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.9", "reviewCount": "71" },
+  "founder": "Archie",
+  "sameAs": "https://www.google.com/maps/place/Archie+Repairs+Building+and+Roofing+Services/data=!4m7!3m6!1s0x487af0abefb5d157:0xe81b3cad9fb793f7!8m2!3d53.2714384!4d-2.818654!16s%2Fg%2F11hbr43bhz"
+}
+</script>
+
+<script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
+<script>
+  lucide.createIcons();
+
+  // Mobile menu
+  const nav = document.getElementById('mobileNav');
+  const burger = document.getElementById('burger');
+  const navClose = document.getElementById('navClose');
+  function setMenu(open){
+    nav.classList.toggle('open', open);
+    nav.setAttribute('aria-hidden', String(!open));
+    burger.setAttribute('aria-expanded', String(open));
+    document.body.style.overflow = open ? 'hidden' : '';
+  }
+  burger.addEventListener('click', () => setMenu(true));
+  navClose.addEventListener('click', () => setMenu(false));
+  nav.querySelectorAll('a').forEach(a => a.addEventListener('click', () => setMenu(false)));
+  document.addEventListener('keydown', e => { if(e.key === 'Escape') setMenu(false); });
+
+  // Scroll reveal
+  const io = new IntersectionObserver(entries => {
+    entries.forEach(en => { if(en.isIntersecting){ en.target.classList.add('in'); io.unobserve(en.target); } });
+  }, { threshold: 0.12 });
+  document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+
+  // Year
+  document.getElementById('year').textContent = new Date().getFullYear();
+</script>
+<script>document.addEventListener('DOMContentLoaded', function () { if (window.lucide) lucide.createIcons(); });</script></body>
+</html>

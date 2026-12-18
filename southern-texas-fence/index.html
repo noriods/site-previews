@@ -1,0 +1,578 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Southern Texas Fence | Custom Wood Fences &amp; Gates in Houston, TX</title>
+<meta name="description" content="Southern Texas Fence builds custom wood privacy fences, gates, and full fence replacements across Greater Houston. 5.0 stars across 31 Google reviews. Call (346) 288-9422 for a free quote.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
+<style>
+  :root{
+    --charcoal:#211d18;
+    --charcoal-soft:#3a342c;
+    --cedar:#8a5a2b;
+    --cedar-deep:#6e4420;
+    --cedar-tint:#e9ddcc;
+    --cream:#f7f2e9;
+    --cream-deep:#efe7d8;
+    --paper:#fdfbf7;
+    --ink-muted:#6f665a;
+    --line:rgba(33,29,24,.14);
+    --serif:"Fraunces",Georgia,serif;
+    --sans:"Inter",system-ui,sans-serif;
+    --pad:clamp(1.25rem,5vw,6rem);
+    --maxw:1180px;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{font-family:var(--sans);color:var(--charcoal);background:var(--paper);line-height:1.65;font-size:1rem;-webkit-font-smoothing:antialiased}
+  img{display:block;max-width:100%}
+  a{color:inherit}
+  .wrap{max-width:var(--maxw);margin:0 auto;padding-left:var(--pad);padding-right:var(--pad)}
+  .serif{font-family:var(--serif)}
+  h1,h2,h3{font-family:var(--serif);font-weight:400;line-height:1.12;letter-spacing:-.01em}
+  .eyebrow{display:inline-flex;align-items:center;gap:.6rem;font-size:.72rem;letter-spacing:.22em;text-transform:uppercase;font-weight:600;color:var(--cedar);margin-bottom:1.1rem}
+  .eyebrow::before{content:"";width:2rem;height:1px;background:var(--cedar)}
+  .section{padding:clamp(4rem,9vw,7.5rem) 0}
+  .section-head h2{font-size:clamp(1.9rem,4.6vw,3rem);max-width:16em}
+  .lede{color:var(--ink-muted);max-width:38em;margin-top:1rem;font-size:clamp(.98rem,1.6vw,1.08rem)}
+
+  /* ---------- buttons ---------- */
+  .btn{display:inline-flex;align-items:center;gap:.55rem;font-family:var(--sans);font-weight:600;font-size:.9rem;letter-spacing:.03em;text-decoration:none;padding:.85rem 1.5rem;border-radius:999px;transition:background .25s,color .25s,border-color .25s,transform .25s;cursor:pointer;border:1px solid transparent}
+  .btn svg{width:17px;height:17px}
+  .btn-solid{background:var(--charcoal);color:var(--cream)}
+  .btn-solid:hover{background:var(--cedar-deep)}
+  .btn-cedar{background:var(--cedar);color:#fff}
+  .btn-cedar:hover{background:var(--cedar-deep)}
+  .btn-ghost{border-color:var(--line);color:var(--charcoal);background:transparent}
+  .btn-ghost:hover{border-color:var(--cedar);color:var(--cedar-deep)}
+  .btn-light{border-color:rgba(253,251,247,.4);color:var(--cream)}
+  .btn-light:hover{border-color:var(--cream);background:rgba(253,251,247,.08)}
+
+  /* ---------- header ---------- */
+  header{position:sticky;top:0;z-index:60;background:var(--paper);border-bottom:1px solid var(--line);transition:box-shadow .3s}
+  header.scrolled{box-shadow:0 6px 24px rgba(33,29,24,.08)}
+  .header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;height:72px}
+  .logo-link{flex-shrink:0;display:flex;align-items:center}
+  .logo-link img{height:54px;width:auto;object-fit:contain;mix-blend-mode:multiply}
+  nav.desktop{display:none;align-items:center;gap:2rem}
+  nav.desktop a.navlink{text-decoration:none;font-size:.86rem;font-weight:500;color:var(--charcoal-soft);letter-spacing:.02em;position:relative}
+  nav.desktop a.navlink::after{content:"";position:absolute;left:0;bottom:-6px;width:0;height:1px;background:var(--cedar);transition:width .25s}
+  nav.desktop a.navlink:hover::after{width:100%}
+  .header-actions{display:flex;align-items:center;gap:.6rem}
+  .header-actions .btn{padding:.6rem 1.15rem;font-size:.82rem}
+  .call-top{display:none}
+  .burger{background:none;border:1px solid var(--line);border-radius:999px;width:44px;height:44px;display:flex;align-items:center;justify-content:center;color:var(--charcoal);cursor:pointer}
+  .burger svg{width:22px;height:22px}
+  @media(min-width:960px){
+    nav.desktop{display:flex}
+    .burger{display:none}
+    .call-top{display:inline-flex}
+    .header-inner{height:84px}
+    .logo-link img{height:64px}
+  }
+
+  /* mobile menu */
+  .mobile-menu{position:fixed;inset:0;z-index:70;background:var(--charcoal);color:var(--cream);display:flex;flex-direction:column;padding:1.4rem var(--pad) 2.5rem;transform:translateX(100%);transition:transform .35s cubic-bezier(.4,0,.2,1);visibility:hidden}
+  .mobile-menu.open{transform:translateX(0);visibility:visible}
+  .mobile-menu .mm-top{display:flex;justify-content:space-between;align-items:center}
+  .mm-close{background:none;border:1px solid rgba(247,242,233,.3);border-radius:999px;width:44px;height:44px;display:flex;align-items:center;justify-content:center;color:var(--cream);cursor:pointer}
+  .mm-close img{height:40px;width:auto;filter:brightness(0) invert(1);opacity:.9}
+  .mm-links{margin-top:3rem;display:flex;flex-direction:column;gap:.4rem}
+  .mm-links a{font-family:var(--serif);font-size:2rem;text-decoration:none;color:var(--cream);padding:.7rem 0;border-bottom:1px solid rgba(247,242,233,.12);display:flex;justify-content:space-between;align-items:center}
+  .mm-links a svg{width:20px;height:20px;color:var(--cedar-tint)}
+  .mm-cta{margin-top:auto;display:flex;flex-direction:column;gap:.8rem}
+  .mm-cta .btn{justify-content:center}
+  .mm-tel{color:var(--cream);text-decoration:none;font-size:.95rem;display:flex;gap:.6rem;align-items:center;justify-content:center;margin-top:.4rem}
+  .mm-tel svg{width:16px;height:16px;color:var(--cedar-tint)}
+
+  /* ---------- hero ---------- */
+  .hero{background:var(--paper);overflow:hidden}
+  .hero-grid{display:grid;gap:2.5rem;padding-top:clamp(3rem,7vw,5.5rem);padding-bottom:clamp(3rem,7vw,5.5rem)}
+  .hero h1{font-size:clamp(2.4rem,7vw,4.4rem);letter-spacing:-.02em}
+  .hero h1 em{font-style:italic;color:var(--cedar)}
+  .hero-copy{position:relative}
+  .hero-copy::before{content:"";position:absolute;inset:-3rem -3rem auto -6rem;height:130%;background:radial-gradient(60% 55% at 20% 30%,rgba(138,90,43,.10),transparent 70%);pointer-events:none}
+  .rating-row{display:flex;align-items:center;gap:.8rem;margin:1.4rem 0 1.6rem;flex-wrap:wrap}
+  .stars{display:flex;gap:2px;color:var(--cedar)}
+  .stars svg{width:16px;height:16px;fill:currentColor}
+  .rating-row strong{font-size:.95rem}
+  .rating-row span{color:var(--ink-muted);font-size:.88rem}
+  .hero-ctas{display:flex;flex-wrap:wrap;gap:.8rem}
+  .hero-media{position:relative}
+  .hero-media img{width:100%;height:min(64vw,420px);object-fit:cover;border-radius:4px}
+  @media(min-width:900px){
+    .hero-grid{grid-template-columns:1.05fr .95fr;align-items:center;gap:4rem}
+    .hero-media img{height:520px}
+    .hero-media{margin-top:-2.5rem}
+  }
+  .hero-badge{position:absolute;left:1rem;bottom:1rem;background:var(--paper);border:1px solid var(--line);border-radius:4px;padding:.7rem 1rem;display:flex;align-items:center;gap:.7rem;box-shadow:0 10px 30px rgba(33,29,24,.15)}
+  .hero-badge .num{font-family:var(--serif);font-size:1.5rem;line-height:1}
+  .hero-badge small{font-size:.7rem;letter-spacing:.12em;text-transform:uppercase;color:var(--ink-muted)}
+
+  /* ---------- trust strip ---------- */
+  .strip{background:var(--charcoal);color:var(--cream);padding:2.2rem 0}
+  .strip-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1.6rem 1rem}
+  .strip-item{display:flex;flex-direction:column;gap:.25rem}
+  .strip-item b{font-family:var(--serif);font-weight:500;font-size:1.5rem;color:var(--cedar-tint)}
+  .strip-item span{font-size:.78rem;letter-spacing:.1em;text-transform:uppercase;color:rgba(247,242,233,.65)}
+  @media(min-width:900px){.strip-grid{grid-template-columns:repeat(4,1fr)}}
+
+  /* ---------- services ---------- */
+  .services{background:var(--cream)}
+  .svc-row{display:grid;gap:1.6rem;padding:2.4rem 0;border-top:1px solid var(--line);align-items:center}
+  .svc-row:last-of-type{border-bottom:1px solid var(--line)}
+  .svc-media{position:relative}
+  .svc-media img{width:100%;height:min(58vw,260px);object-fit:cover;border-radius:4px}
+  .svc-num{font-family:var(--serif);font-style:italic;color:var(--cedar);font-size:.95rem;margin-bottom:.5rem;display:block}
+  .svc-row h3{font-size:clamp(1.35rem,3vw,1.7rem);margin-bottom:.6rem}
+  .svc-row p{color:var(--ink-muted);max-width:34em;font-size:.97rem}
+  @media(min-width:900px){
+    .svc-row{grid-template-columns:5fr 7fr;gap:3.5rem;padding:3rem 0}
+    .svc-row:nth-child(even){grid-template-columns:7fr 5fr}
+    .svc-row:nth-child(even) .svc-media{order:2}
+    .svc-media img{height:300px}
+  }
+
+  /* ---------- about ---------- */
+  .about-grid{display:grid;gap:2.5rem;align-items:center}
+  .about-media{position:relative}
+  .about-media img{width:100%;height:min(70vw,380px);object-fit:cover;border-radius:4px}
+  .about-media::after{content:"";position:absolute;inset:auto -0.8rem -0.8rem auto;width:55%;height:55%;border:1px solid var(--cedar);border-radius:4px;z-index:-1}
+  .about-copy h2{font-size:clamp(1.9rem,4.6vw,2.8rem)}
+  .about-copy p{color:var(--ink-muted);margin-top:1rem}
+  .about-points{margin-top:1.6rem;display:grid;gap:.9rem}
+  .about-points li{list-style:none;display:flex;gap:.75rem;align-items:flex-start;font-size:.95rem}
+  .about-points svg{width:18px;height:18px;color:var(--cedar);flex-shrink:0;margin-top:2px}
+  @media(min-width:900px){
+    .about-grid{grid-template-columns:5fr 6fr;gap:4.5rem}
+    .about-media img{height:440px}
+    .about-media{margin-left:2rem}
+  }
+
+  /* ---------- reviews ---------- */
+  .reviews{background:var(--charcoal);color:var(--cream)}
+  .reviews .eyebrow{color:var(--cedar-tint)}
+  .reviews .eyebrow::before{background:var(--cedar-tint)}
+  .reviews .lede{color:rgba(247,242,233,.7)}
+  .rev-grid{display:grid;gap:1.2rem;margin-top:3rem}
+  .rev-card{background:rgba(247,242,233,.05);border:1px solid rgba(247,242,233,.12);border-radius:6px;padding:1.8rem;display:flex;flex-direction:column;gap:1rem}
+  .rev-card .stars svg{width:14px;height:14px}
+  .rev-card blockquote{font-family:var(--serif);font-style:italic;font-weight:300;font-size:1.05rem;line-height:1.55;color:rgba(247,242,233,.92)}
+  .rev-card figcaption{font-size:.82rem;letter-spacing:.06em;text-transform:uppercase;color:var(--cedar-tint)}
+  .rev-card .more{color:rgba(247,242,233,.55);font-size:.9rem}
+  @media(min-width:900px){.rev-grid{grid-template-columns:repeat(3,1fr)}}
+  .reviews-band{margin-top:3.5rem;padding-top:2.5rem;border-top:1px solid rgba(247,242,233,.15);display:flex;flex-wrap:wrap;gap:1.5rem 3rem;align-items:center;justify-content:space-between}
+  .reviews-band .big{font-family:var(--serif);font-size:clamp(2.2rem,5vw,3rem);color:var(--cedar-tint);line-height:1}
+  .reviews-band small{display:block;font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;color:rgba(247,242,233,.6);margin-top:.4rem}
+
+  /* ---------- contact ---------- */
+  .contact-grid{display:grid;gap:2.5rem;margin-top:3rem}
+  .contact-info{display:grid;gap:1.6rem;align-content:start}
+  .c-item{display:flex;gap:1rem;align-items:flex-start}
+  .c-item svg{width:20px;height:20px;color:var(--cedar);flex-shrink:0;margin-top:3px}
+  .c-item h3{font-size:1.05rem;font-weight:500;font-family:var(--sans);letter-spacing:.02em}
+  .c-item p,.c-item a{color:var(--ink-muted);font-size:.95rem;text-decoration:none}
+  .c-item a:hover{color:var(--cedar-deep)}
+  .map-box{border-radius:6px;overflow:hidden;border:1px solid var(--line);min-height:300px}
+  .map-box iframe{width:100%;height:100%;min-height:300px;border:0;display:block}
+  @media(min-width:900px){
+    .contact-grid{grid-template-columns:5fr 7fr;gap:4rem}
+    .map-box iframe{min-height:440px}
+  }
+  .contact-cta{margin-top:2.5rem;background:var(--cream);border:1px solid var(--line);border-radius:6px;padding:2rem;display:flex;flex-direction:column;gap:1.2rem}
+  .contact-cta p{font-family:var(--serif);font-size:1.25rem;max-width:22em}
+  @media(min-width:900px){.contact-cta{flex-direction:row;align-items:center;justify-content:space-between}}
+
+  /* ---------- footer ---------- */
+  footer{background:var(--charcoal);color:rgba(247,242,233,.72);padding:3.5rem 0 7.5rem}
+  .foot-grid{display:grid;gap:2.2rem}
+  .foot-brand img{height:70px;width:auto;filter:brightness(0) invert(1);opacity:.92}
+  .foot-brand p{font-size:.9rem;max-width:26em;margin-top:1rem}
+  .foot-col h4{font-size:.75rem;letter-spacing:.18em;text-transform:uppercase;color:var(--cedar-tint);margin-bottom:1rem;font-weight:600}
+  .foot-col a,.foot-col span{display:block;font-size:.92rem;color:rgba(247,242,233,.72);text-decoration:none;padding:.25rem 0}
+  .foot-col a:hover{color:var(--cream)}
+  .foot-bottom{margin-top:3rem;padding-top:1.5rem;border-top:1px solid rgba(247,242,233,.12);font-size:.8rem;display:flex;flex-wrap:wrap;gap:.5rem 2rem;justify-content:space-between}
+  @media(min-width:900px){.foot-grid{grid-template-columns:1.4fr 1fr 1fr 1fr}}
+
+  /* ---------- floating controls ---------- */
+  .floaters{position:fixed;right:1.1rem;bottom:1.1rem;z-index:55;display:flex;flex-direction:column;gap:.7rem;align-items:center}
+  .float-btn{width:54px;height:54px;border-radius:50%;display:flex;align-items:center;justify-content:center;text-decoration:none;border:none;cursor:pointer;transition:transform .25s,opacity .3s;box-shadow:0 10px 26px rgba(33,29,24,.28)}
+  .float-btn svg{width:23px;height:23px}
+  .float-call{background:var(--cedar);color:#fff}
+  .float-call:hover{background:var(--cedar-deep)}
+  .float-top{background:var(--paper);color:var(--charcoal);border:1px solid var(--line);opacity:0;pointer-events:none;transform:translateY(8px)}
+  .float-top.show{opacity:1;pointer-events:auto;transform:translateY(0)}
+  .float-btn:hover{transform:scale(1.06)}
+
+  /* ---------- reveal animations ---------- */
+  .reveal{opacity:0;transform:translateY(26px);transition:opacity .8s ease,transform .8s ease}
+  .reveal.in{opacity:1;transform:none}
+  .d1{transition-delay:.08s}.d2{transition-delay:.16s}.d3{transition-delay:.24s}
+  @media(prefers-reduced-motion:reduce){
+    .reveal{opacity:1;transform:none;transition:none}
+    html{scroll-behavior:auto}
+  }
+</style>
+</head>
+<body>
+
+<!-- ======= HEADER ======= -->
+<header id="siteHeader">
+  <div class="wrap header-inner">
+    <a class="logo-link" href="#top" aria-label="Southern Texas Fence — home">
+      <img src="images/logo-customer-c762cdb393.png" alt="Southern Texas Fence" width="531" height="343">
+    </a>
+    <nav class="desktop" aria-label="Primary">
+      <a class="navlink" href="#services">Services</a>
+      <a class="navlink" href="#about">About</a>
+      <a class="navlink" href="#reviews">Reviews</a>
+      <a class="navlink" href="#contact">Contact</a>
+    </nav>
+    <div class="header-actions">
+      <a class="btn btn-ghost call-top" href="tel:+13462889422"><i data-lucide="phone"></i>Call</a>
+      <a class="btn btn-solid" href="#contact"><i data-lucide="pencil-line"></i>Estimate</a>
+      <button class="burger" id="menuOpen" aria-label="Open menu" aria-expanded="false"><i data-lucide="menu"></i></button>
+    </div>
+  </div>
+</header>
+
+<!-- ======= MOBILE MENU ======= -->
+<div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+  <div class="mm-top">
+    <img src="images/logo-customer-c762cdb393.png" alt="Southern Texas Fence">
+    <button class="mm-close" id="menuClose" aria-label="Close menu"><i data-lucide="x"></i></button>
+  </div>
+  <nav class="mm-links" aria-label="Mobile">
+    <a href="#services">Services <i data-lucide="arrow-up-right"></i></a>
+    <a href="#about">About <i data-lucide="arrow-up-right"></i></a>
+    <a href="#reviews">Reviews <i data-lucide="arrow-up-right"></i></a>
+    <a href="#contact">Contact <i data-lucide="arrow-up-right"></i></a>
+  </nav>
+  <div class="mm-cta">
+    <a class="btn btn-cedar" href="tel:+13462889422"><i data-lucide="phone"></i>Call (346) 288-9422</a>
+    <a class="btn btn-light" href="#contact"><i data-lucide="pencil-line"></i>Get a Free Estimate</a>
+    <a class="mm-tel" href="mailto:quotes@southerntexasfence.com"><i data-lucide="mail"></i>quotes@southerntexasfence.com</a>
+  </div>
+</div>
+
+<main id="top">
+
+  <!-- ======= HERO ======= -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <span class="eyebrow">Houston Fence Company</span>
+        <h1>Custom Wood Fences, Gates, and Fence Replacement in Houston, TX</h1>
+        <div class="rating-row">
+          <span class="stars" aria-hidden="true">
+            <i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i>
+          </span>
+          <strong>5.0</strong>
+          <span>across 31 verified Google reviews</span>
+        </div>
+        <p class="lede" style="margin-top:0">Bryan and his Houston crew build sturdy cedar privacy fences, custom gates with upgraded locks, and full fence replacements. Jobs run on time and the site gets cleaned up when we leave.</p>
+        <div class="hero-ctas" style="margin-top:1.8rem">
+          <a class="btn btn-cedar" href="tel:+13462889422"><i data-lucide="phone"></i>Call (346) 288-9422</a>
+          <a class="btn btn-ghost" href="#contact">Get a Free Estimate</a>
+        </div>
+      </div>
+      <div class="hero-media reveal d1">
+        <img src="./images/image-customer-3bf5bff188.webp" alt="Custom wood privacy fence built by Southern Texas Fence in Houston" loading="eager" fetchpriority="high" srcset="images/optimized/image-customer-3bf5bff188.webp-480w.webp 480w, images/optimized/image-customer-3bf5bff188.webp-960w.webp 960w" style="object-position: 44% 50% !important;">
+        <div class="hero-badge">
+          <span class="num">5.0</span>
+          <div><span class="stars" aria-hidden="true"><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i></span><small>31 Google reviews</small></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======= TRUST STRIP ======= -->
+  <section class="strip">
+    <div class="wrap strip-grid">
+      <div class="strip-item reveal"><b>5.0 Stars</b><span>31 verified reviews</span></div>
+      <div class="strip-item reveal d1"><b>Bryan &amp; Team</b><span>Owner-led crews</span></div>
+      <div class="strip-item reveal d2"><b>Cedar &amp; Pine</b><span>Handles Texas weather</span></div>
+      <div class="strip-item reveal d3"><b>On-Time Builds</b><span>Neat, clean job sites</span></div>
+    </div>
+  </section>
+
+  <!-- ======= SERVICES ======= -->
+  <section class="section services" id="services">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="eyebrow">What We Build</span>
+        <h2>Fence work done right the first time.</h2>
+        <p class="lede">From a single gate to a full fence line, every project gets the same straightforward pricing and dependable craftsmanship.</p>
+      </div>
+
+      <div class="svc-row reveal" style="margin-top:3rem">
+        <div class="svc-media">
+          <img src="./images/image-customer-40a32caf94.webp" alt="Custom cedar wood privacy fence installation in a Houston backyard" loading="lazy" decoding="async" srcset="images/optimized/image-customer-40a32caf94.webp-480w.webp 480w, images/optimized/image-customer-40a32caf94.webp-960w.webp 960w" style="object-position: 50% 99% !important;">
+        </div>
+        <div>
+          <span class="svc-num">01</span>
+          <h3>Custom Wood Privacy Fences</h3>
+          <p>Cedar and pine privacy fencing built to fit your yard. Straight lines, solid posts, and details that hold up year after year.</p>
+        </div>
+      </div>
+
+      <div class="svc-row reveal">
+        <div class="svc-media">
+          <img src="./images/image-customer-acb83a3950.webp" alt="Custom wood gate with upgraded security hardware" loading="lazy" decoding="async" srcset="images/optimized/image-customer-acb83a3950.webp-480w.webp 480w, images/optimized/image-customer-acb83a3950.webp-960w.webp 960w" style="object-position: 0% 50% !important;">
+        </div>
+        <div>
+          <span class="svc-num">02</span>
+          <h3>Custom Gates &amp; Security Hardware</h3>
+          <p>Multi-gate setups, heavy-duty latches, and upgraded lock systems built around how you use your property. Your gates will swing smoothly for years.</p>
+        </div>
+      </div>
+
+      <div class="svc-row reveal">
+        <div class="svc-media">
+          <img src="./images/image-customer-4b37177590.webp" alt="Fence replacement project removing storm-damaged fencing in Greater Houston" loading="lazy" decoding="async" srcset="images/optimized/image-customer-4b37177590.webp-480w.webp 480w, images/optimized/image-customer-4b37177590.webp-960w.webp 960w" style="object-position: 29% 50% !important;">
+        </div>
+        <div>
+          <span class="svc-num">03</span>
+          <h3>Full &amp; Partial Fence Replacement</h3>
+          <p>We tear out and rebuild aging or storm-damaged fence lines, and we protect your plants, trees, and your neighbor's yard while we work.</p>
+        </div>
+      </div>
+
+      <div class="svc-row reveal">
+        <div class="svc-media" style="display:flex;align-items:center;justify-content:center;background:var(--cedar-tint);border-radius:4px;height:min(58vw,260px)">
+          <i data-lucide="clipboard-check" style="width:64px;height:64px;color:var(--cedar-deep)"></i>
+        </div>
+        <div>
+          <span class="svc-num">04</span>
+          <h3>Clear Quotes &amp; On-Time Builds</h3>
+          <p>Straightforward pricing, neat job sites, and dependable craftsmanship — with a walk-through at completion so nothing gets missed.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======= ABOUT ======= -->
+  <section class="section" id="about">
+    <div class="wrap about-grid">
+      <div class="about-media reveal">
+        <img src="./images/image-customer-c8b0140254.webp" alt="Bryan and the Southern Texas Fence crew on a Houston job site" loading="lazy" decoding="async" srcset="images/optimized/image-customer-c8b0140254.webp-480w.webp 480w, images/optimized/image-customer-c8b0140254.webp-960w.webp 960w" style="object-position: 0% 50% !important;">
+      </div>
+      <div class="about-copy reveal d1">
+        <span class="eyebrow">Meet the Crew</span>
+        <h2>Meet Bryan and his Houston crew.</h2>
+        <p>Bryan and his Houston crew have earned a 5.0-star rating across 31 Google reviews. Homeowners call Southern Texas Fence for sturdy custom wood privacy fences, multi-gate installations with upgraded security hardware, and fence replacements that get done on time and hold up in Texas weather.</p>
+        <ul class="about-points">
+          <li><i data-lucide="shield-check"></i>Bryan and his Houston crew handle projects from quote to walk-through</li>
+          <li><i data-lucide="message-circle"></i>Clear communication from start to finish, exactly as our reviews describe</li>
+          <li><i data-lucide="ruler"></i>Custom designs shaped around your yard, your gates, and your budget</li>
+          <li><i data-lucide="leaf"></i>Crews that respect your landscaping and your neighbor's</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======= REVIEWS ======= -->
+  <section class="section reviews" id="reviews">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="eyebrow">What Neighbors Say</span>
+        <h2 style="color:var(--cream)">Rated 5.0 stars by 31 Houston homeowners.</h2>
+        <p class="lede">A few words from Houston homeowners who trusted Bryan and his team with their fences and gates.</p>
+      </div>
+      <div class="rev-grid">
+        <figure class="rev-card reveal">
+          <span class="stars" aria-hidden="true"><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i></span>
+          <blockquote>"Bryan created beautiful three custom pieces based on my design preferences and helped me find the exact lock system I was looking for. He was awesome to communicate and work with from start to finish."</blockquote>
+          <figcaption>Kate Springer, Custom Gates &amp; Lock Systems</figcaption>
+        </figure>
+        <figure class="rev-card reveal d1">
+          <span class="stars" aria-hidden="true"><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i></span>
+          <blockquote>"On time, on budget, and with great attention to detail. The workmanship is excellent, and they left the area clean once the job was completed."</blockquote>
+          <figcaption>David Martinez, Custom Wood Fence &amp; Gate</figcaption>
+        </figure>
+        <figure class="rev-card reveal d2">
+          <span class="stars" aria-hidden="true"><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i></span>
+          <blockquote>"We started off with a smaller section and ended up calling him to do the rest of it because it was just high quality work! We encouraged our neighbors to use them too."</blockquote>
+          <figcaption>Christine Zachman, Fence Replacement</figcaption>
+        </figure>
+        <figure class="rev-card reveal">
+          <span class="stars" aria-hidden="true"><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i></span>
+          <blockquote>"I've used this company for fencing at multiple properties over the years, and they consistently do a fantastic job. They've earned my business every time."</blockquote>
+          <figcaption>Lindsey Hodge, Repeat Customer</figcaption>
+        </figure>
+        <figure class="rev-card reveal d1">
+          <span class="stars" aria-hidden="true"><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i></span>
+          <blockquote>"The gate looks so great and is easy to use; the corners are precise, and the beveled edge on the bottom board is a nice touch. Customer service is stellar!"</blockquote>
+          <figcaption>Terrie Smith, Fence Replacement</figcaption>
+        </figure>
+        <div class="rev-card reveal d2" style="justify-content:center;background:rgba(138,90,43,.18)">
+          <span class="big serif" style="font-size:2.6rem;color:var(--cedar-tint);line-height:1">5.0</span>
+          <p style="color:rgba(247,242,233,.8);font-size:.92rem">Average rating across 31 verified Google reviews from Greater Houston homeowners.</p>
+          <a class="btn btn-light" style="align-self:flex-start;margin-top:.4rem" href="https://www.google.com/maps/place/Southern+Texas+Fence/data=!4m7!3m6!1s0x8640dddd42c82737:0x29f8776dc176dca3!8m2!3d29.7025306!4d-95.5802304!16s%2Fg%2F11smy154tp!19sChIJNyfIQt3dQIYRo9x2wW13-Ck?authuser=0&hl=en" target="_blank" rel="noopener"><i data-lucide="external-link"></i>Read on Google</a>
+        </div>
+      </div>
+      <div class="reviews-band reveal">
+        <div><span class="big">31</span><small>Verified reviews</small></div>
+        <div><span class="big">5.0</span><small>Average rating</small></div>
+        <div><span class="big">5.0</span><small>Google rating</small></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======= CONTACT ======= -->
+  <section class="section" id="contact">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="eyebrow">Free Houston Fence Quote</span>
+        <h2>Tell us about your fence. We'll take it from there.</h2>
+        <p class="lede">Call Bryan directly or send an email. You'll get a clear, straightforward quote with no pressure.</p>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info reveal">
+          <a class="c-item" href="tel:+13462889422" style="text-decoration:none;color:inherit">
+            <i data-lucide="phone"></i>
+            <div><h3>Call Bryan</h3><p>(346) 288-9422</p></div>
+          </a>
+          <a class="c-item" href="mailto:quotes@southerntexasfence.com" style="text-decoration:none;color:inherit">
+            <i data-lucide="mail"></i>
+            <div><h3>Email</h3><p>quotes@southerntexasfence.com</p></div>
+          </a>
+          <div class="c-item">
+            <i data-lucide="map-pin"></i>
+            <div><h3>Visit</h3><p>6801 Baneway Dr, Houston, TX 77072<br>Serving Greater Houston</p></div>
+          </div>
+          <div class="c-item">
+            <i data-lucide="clock"></i>
+            <div><h3>Hours</h3>
+              <p>Monday – Friday: 7:00 AM – 7:00 PM<br>Saturday: 7:00 AM – 6:00 PM<br>Sunday: Closed</p>
+            </div>
+          </div>
+          <div class="contact-cta">
+            <p>Ready for a fence that's built to last? Call Bryan for a free quote today.</p>
+            <a class="btn btn-cedar" href="tel:+13462889422"><i data-lucide="phone"></i>Call (346) 288-9422</a>
+          </div>
+        </div>
+        <div class="map-box reveal d1">
+          <iframe title="Southern Texas Fence location on Google Maps — 6801 Baneway Dr, Houston, TX 77072" src="https://www.google.com/maps/embed?origin=mfe&pb=!1m3!2m1!1s29.7025306%2C-95.5802304!6i15" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- ======= FOOTER ======= -->
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <img src="images/logo-customer-c762cdb393.png" alt="Southern Texas Fence">
+        <p>Custom wood privacy fences, gates, and fence replacements, built by Bryan and his Houston crew to handle Texas weather.</p>
+      </div>
+      <div class="foot-col">
+        <h4>Services</h4>
+        <a href="#services">Wood Privacy Fences</a>
+        <a href="#services">Custom Gates &amp; Hardware</a>
+        <a href="#services">Fence Replacement</a>
+        <a href="#services">Clear Quotes &amp; On-Time Builds</a>
+      </div>
+      <div class="foot-col">
+        <h4>Contact</h4>
+        <a href="tel:+13462889422">(346) 288-9422</a>
+        <a href="mailto:quotes@southerntexasfence.com">quotes@southerntexasfence.com</a>
+        <span>6801 Baneway Dr,<br>Houston, TX 77072</span>
+      </div>
+      <div class="foot-col">
+        <h4>Hours</h4>
+        <span>Mon – Fri: 7 AM – 7 PM</span>
+        <span>Saturday: 7 AM – 6 PM</span>
+        <span>Sunday: Closed</span>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>&copy; <span id="yr"></span> Southern Texas Fence. All rights reserved.</span>
+      <span>Serving Greater Houston</span>
+    </div>
+  </div>
+</footer>
+
+<!-- ======= FLOATING CONTROLS ======= -->
+<div class="floaters">
+  <button class="float-btn float-top" id="toTop" aria-label="Back to top"><i data-lucide="arrow-up"></i></button>
+  <a class="float-btn float-call" href="tel:+13462889422" aria-label="Call Southern Texas Fence at (346) 288-9422"><i data-lucide="phone"></i></a>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "HomeAndConstructionBusiness",
+  "name": "Southern Texas Fence",
+  "telephone": "+1-346-288-9422",
+  "email": "quotes@southerntexasfence.com",
+  "url": "https://southerntexasfence.com",
+  "image": "images/logo-customer-c762cdb393.png",
+  "priceRange": "$$",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "6801 Baneway Dr",
+    "addressLocality": "Houston",
+    "addressRegion": "TX",
+    "postalCode": "77072",
+    "addressCountry": "US"
+  },
+  "areaServed": "Greater Houston",
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": "5.0",
+    "reviewCount": "31"
+  },
+  "openingHoursSpecification": [
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"], "opens": "07:00", "closes": "19:00" },
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": "Saturday", "opens": "07:00", "closes": "18:00" }
+  ]
+}
+</script>
+
+<script>
+  lucide.createIcons();
+
+  // Footer year
+  document.getElementById('yr').textContent = new Date().getFullYear();
+
+  // Header shadow on scroll + back-to-top visibility
+  const header = document.getElementById('siteHeader');
+  const toTop = document.getElementById('toTop');
+  const onScroll = () => {
+    header.classList.toggle('scrolled', window.scrollY > 8);
+    toTop.classList.toggle('show', window.scrollY > 600);
+  };
+  window.addEventListener('scroll', onScroll, { passive: true });
+  onScroll();
+  toTop.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
+
+  // Mobile menu
+  const menu = document.getElementById('mobileMenu');
+  const openBtn = document.getElementById('menuOpen');
+  const closeBtn = document.getElementById('menuClose');
+  const setMenu = (open) => {
+    menu.classList.toggle('open', open);
+    menu.setAttribute('aria-hidden', String(!open));
+    openBtn.setAttribute('aria-expanded', String(open));
+    document.body.style.overflow = open ? 'hidden' : '';
+  };
+  openBtn.addEventListener('click', () => setMenu(true));
+  closeBtn.addEventListener('click', () => setMenu(false));
+  menu.querySelectorAll('.mm-links a, .mm-cta a').forEach(a => a.addEventListener('click', () => setMenu(false)));
+  document.addEventListener('keydown', e => { if (e.key === 'Escape') setMenu(false); });
+
+  // Reveal on scroll
+  const io = new IntersectionObserver(entries => {
+    entries.forEach(en => { if (en.isIntersecting) { en.target.classList.add('in'); io.unobserve(en.target); } });
+  }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+  document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+</script>
+<script>document.addEventListener('DOMContentLoaded', function () { if (window.lucide) lucide.createIcons(); });</script></body>
+</html>

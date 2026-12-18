@@ -1,0 +1,637 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dandy Tree | Tree Removal, Pruning &amp; Storm Care in Denver, CO</title>
+<meta name="description" content="Tree removal, pruning, stump grinding and emergency storm response for Denver homes. 5.0 stars on Google. Call (720) 808-4792 for a free quote.">
+<link rel="icon" href="starter-logo/logo-square.png" type="image/png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,400;9..144,500;9..144,600&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --evergreen:#2e4437;
+    --evergreen-deep:#20302a;
+    --evergreen-ink:#1c2a23;
+    --amber:#a87818;
+    --amber-soft:#c09a52;
+    --cream:#f7f4ee;
+    --cream-2:#efeae0;
+    --paper:#fbf9f5;
+    --ink:#2a2a25;
+    --muted:#6d6a60;
+    --line:rgba(46,68,55,.16);
+    --serif:'Fraunces',Georgia,serif;
+    --sans:'Jost',Helvetica,Arial,sans-serif;
+    --pad:clamp(1.25rem,5vw,6rem);
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    font-family:var(--sans);
+    background:var(--paper);
+    color:var(--ink);
+    font-weight:300;
+    line-height:1.65;
+    -webkit-font-smoothing:antialiased;
+    overflow-x:hidden;
+  }
+  img{display:block;max-width:100%}
+  a{color:inherit;text-decoration:none}
+  .wrap{max-width:1240px;margin:0 auto;padding:0 var(--pad)}
+
+  /* ---------- header ---------- */
+  header{
+    position:sticky;top:0;z-index:60;
+    background:var(--paper);
+    border-bottom:1px solid var(--line);
+  }
+  .hbar{display:flex;align-items:center;gap:1rem;min-height:72px;padding:.6rem var(--pad);max-width:1240px;margin:0 auto}
+  .logo-link{display:flex;flex:1 1 auto;min-width:0;align-items:center}
+  .logo-link img{display:block;width:auto;height:auto;max-width:100%;max-height:48px}
+  .hbtns{flex:none;display:flex;align-items:center;gap:.5rem}
+  .btn{
+    display:inline-flex;align-items:center;justify-content:center;gap:.5rem;
+    font-family:var(--sans);font-weight:500;letter-spacing:.14em;text-transform:uppercase;
+    font-size:.72rem;padding:.85rem 1.5rem;border:1px solid transparent;
+    border-radius:2px;cursor:pointer;transition:all .3s ease;white-space:nowrap;
+  }
+  .btn-solid{background:var(--evergreen);color:var(--cream)}
+  .btn-solid:hover{background:var(--evergreen-ink)}
+  .btn-amber{background:var(--amber);color:#fff}
+  .btn-amber:hover{background:#8f650f}
+  .btn-ghost{border-color:var(--evergreen);color:var(--evergreen)}
+  .btn-ghost:hover{background:var(--evergreen);color:var(--cream)}
+  .btn-lg{padding:1.1rem 2.2rem;font-size:.78rem}
+  .hcall{display:none}
+  @media(min-width:900px){.hcall{display:inline-flex}}
+
+  /* mobile menu */
+  .burger{
+    flex:none;background:none;border:1px solid var(--line);border-radius:2px;
+    width:46px;height:46px;display:flex;align-items:center;justify-content:center;
+    cursor:pointer;color:var(--evergreen);
+  }
+  .burger svg{width:22px;height:22px}
+  .burger .ic-close{display:none}
+  .burger.open .ic-open{display:none}
+  .burger.open .ic-close{display:block}
+  nav.mnav{
+    position:fixed;inset:0;top:0;z-index:55;background:var(--evergreen-ink);
+    display:flex;flex-direction:column;justify-content:center;align-items:center;gap:.4rem;
+    opacity:0;pointer-events:none;transition:opacity .35s ease;
+  }
+  nav.mnav.open{opacity:1;pointer-events:auto}
+  nav.mnav a.mlink{
+    font-family:var(--serif);font-size:clamp(1.8rem,7vw,2.4rem);font-weight:400;
+    color:var(--cream);padding:.45rem 1rem;letter-spacing:.02em;
+    opacity:0;transform:translateY(14px);transition:opacity .4s ease,transform .4s ease,color .25s;
+  }
+  nav.mnav.open a.mlink{opacity:1;transform:none}
+  nav.mnav a.mlink:hover{color:var(--amber-soft)}
+  nav.mnav a.mcall{
+    margin-top:1.6rem;opacity:0;transform:translateY(14px);transition:opacity .4s ease .25s,transform .4s ease .25s;
+  }
+  nav.mnav.open a.mcall{opacity:1;transform:none}
+  .mclose-zone{position:absolute;top:0;right:0;width:100vw;height:0}
+
+  @media(min-width:900px){
+    .burger{display:none}
+  }
+
+  /* ---------- reveal ---------- */
+  .rv{opacity:0;transform:translateY(26px);transition:opacity .9s cubic-bezier(.2,.6,.2,1),transform .9s cubic-bezier(.2,.6,.2,1)}
+  .rv.in{opacity:1;transform:none}
+  .rv-d1{transition-delay:.12s}.rv-d2{transition-delay:.24s}.rv-d3{transition-delay:.36s}
+
+  /* ---------- hero ---------- */
+  .hero{position:relative;background:var(--paper);overflow:hidden}
+  .hero .wrap{
+    display:grid;grid-template-columns:1fr;gap:2.5rem;
+    padding-top:clamp(3rem,9vw,6.5rem);padding-bottom:clamp(3rem,9vw,6rem);
+    align-items:center;
+  }
+  .kicker{
+    display:inline-flex;align-items:center;gap:.7rem;
+    font-size:.7rem;letter-spacing:.28em;text-transform:uppercase;font-weight:500;color:var(--amber);
+    margin-bottom:1.4rem;
+  }
+  .kicker::before{content:"";width:34px;height:1px;background:var(--amber)}
+  h1{
+    font-family:var(--serif);font-weight:400;color:var(--evergreen-ink);
+    font-size:clamp(2.4rem,8vw,4.4rem);line-height:1.08;letter-spacing:-.01em;
+    margin-bottom:1.5rem;
+  }
+  h1 em{font-style:italic;color:var(--amber)}
+  .hero p.lede{font-size:clamp(1rem,2.5vw,1.15rem);color:var(--muted);max-width:44ch;margin-bottom:2.2rem}
+  .hero-cta{display:flex;flex-wrap:wrap;gap:.8rem}
+  .stars{
+    display:flex;align-items:center;gap:.6rem;margin-top:2.2rem;
+    font-size:.8rem;letter-spacing:.1em;color:var(--evergreen);
+  }
+  .stars svg{width:15px;height:15px;color:var(--amber)}
+  .hero-img{
+    position:relative;overflow:hidden;border-radius:2px;
+    aspect-ratio:4/5;max-height:620px;width:100%;
+  }
+  .hero-img img{width:100%;height:100%;object-fit:cover}
+  .hero-img::after{
+    content:"";position:absolute;inset:0;
+    box-shadow:inset 0 0 0 1px rgba(255,255,255,.14);
+  }
+  .hero-caption{
+    position:absolute;left:0;bottom:0;background:var(--evergreen);color:var(--cream);
+    font-size:.68rem;letter-spacing:.22em;text-transform:uppercase;font-weight:500;
+    padding:.7rem 1.2rem;
+  }
+  @media(min-width:900px){
+    .hero .wrap{grid-template-columns:1.05fr .95fr;gap:4.5rem}
+    .hero-img{margin-top:-3.5rem;margin-bottom:-3.5rem}
+  }
+
+  /* ---------- marquee strip ---------- */
+  .strip{background:var(--evergreen);color:var(--cream);overflow:hidden;padding:.9rem 0}
+  .strip-track{
+    display:flex;gap:3.5rem;width:max-content;animation:slide 26s linear infinite;
+    font-size:.7rem;letter-spacing:.3em;text-transform:uppercase;font-weight:400;
+    align-items:center;white-space:nowrap;
+  }
+  .strip-track svg{width:13px;height:13px;color:var(--amber-soft)}
+  @keyframes slide{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+
+  /* ---------- section basics ---------- */
+  section{padding:clamp(4rem,10vw,7.5rem) 0}
+  .sec-head{max-width:640px;margin-bottom:clamp(2.5rem,6vw,4.5rem)}
+  .sec-head.center{margin-left:auto;margin-right:auto;text-align:center}
+  h2{
+    font-family:var(--serif);font-weight:400;color:var(--evergreen-ink);
+    font-size:clamp(1.9rem,5.5vw,3rem);line-height:1.14;margin-bottom:1rem;
+  }
+  .sec-head p{color:var(--muted);font-size:1rem}
+
+  /* ---------- services ---------- */
+  #services{background:var(--paper)}
+  .svc-list{border-top:1px solid var(--line)}
+  .svc{
+    display:grid;grid-template-columns:auto 1fr;gap:1.2rem 1.6rem;
+    padding:2rem 0;border-bottom:1px solid var(--line);align-items:start;
+    transition:background .3s;
+  }
+  .svc-num{
+    font-family:var(--serif);font-style:italic;color:var(--amber);
+    font-size:1rem;min-width:2.2rem;padding-top:.35rem;
+  }
+  .svc h3{
+    font-family:var(--serif);font-weight:500;color:var(--evergreen-ink);
+    font-size:clamp(1.3rem,3.5vw,1.7rem);margin-bottom:.5rem;
+  }
+  .svc p{color:var(--muted);max-width:58ch;font-size:.98rem}
+  .svc-ic{grid-column:1/-1;display:flex}
+  .svc-ic span{
+    width:46px;height:46px;border:1px solid var(--line);border-radius:50%;
+    display:flex;align-items:center;justify-content:center;color:var(--evergreen);
+  }
+  .svc-ic svg{width:20px;height:20px}
+  .svc:hover .svc-ic span{background:var(--evergreen);color:var(--cream);border-color:var(--evergreen);transition:.35s}
+  @media(min-width:820px){
+    .svc{grid-template-columns:auto 46px 1fr;gap:2rem;padding:2.4rem 0}
+    .svc-ic{grid-column:auto}
+    .svc .svc-body{grid-column:3}
+  }
+
+  /* ---------- about (asymmetric) ---------- */
+  #about{background:var(--cream)}
+  .about-grid{display:grid;grid-template-columns:1fr;gap:2.5rem;align-items:center}
+  .about-imgs{position:relative;padding-bottom:3.5rem}
+  .about-imgs .a1{width:78%;aspect-ratio:3/4;object-fit:cover;border-radius:2px}
+  .about-imgs .a2{
+    width:52%;aspect-ratio:4/5;object-fit:cover;border-radius:2px;
+    position:absolute;right:0;bottom:0;box-shadow:0 24px 48px rgba(32,48,42,.22);
+    border:6px solid var(--cream);
+  }
+  .about-badge{
+    position:absolute;left:-8px;top:-8px;width:96px;height:96px;border-radius:50%;
+    background:var(--evergreen);color:var(--cream);display:flex;flex-direction:column;
+    align-items:center;justify-content:center;text-align:center;
+    font-family:var(--serif);line-height:1.15;box-shadow:0 14px 30px rgba(32,48,42,.28);
+  }
+  .about-badge b{font-size:1.7rem;font-weight:500;color:var(--amber-soft)}
+  .about-badge small{font-size:.6rem;letter-spacing:.18em;text-transform:uppercase;font-family:var(--sans)}
+  .about-txt .owner{
+    margin-top:1.8rem;padding-top:1.5rem;border-top:1px solid var(--line);
+    font-size:.9rem;color:var(--muted);
+  }
+  .about-txt .owner strong{color:var(--evergreen-ink);font-weight:500;font-family:var(--serif);font-size:1.05rem;display:block;margin-bottom:.2rem}
+  @media(min-width:900px){
+    .about-grid{grid-template-columns:1fr 1fr;gap:5rem}
+    .about-imgs{padding-bottom:4.5rem}
+  }
+
+  /* ---------- gallery band ---------- */
+  .band{padding:0}
+  .band-grid{display:grid;grid-template-columns:repeat(2,1fr)}
+  .band-grid img{width:100%;height:100%;aspect-ratio:1/1;object-fit:cover}
+  @media(min-width:900px){
+    .band-grid{grid-template-columns:repeat(4,1fr)}
+    .band-grid img{aspect-ratio:4/5}
+    .band-grid img:nth-child(2){transform:translateY(2.5rem)}
+  }
+  @media(max-width:899px){.band-grid img:nth-child(2),.band-grid img:nth-child(4){transform:translateY(0)}}
+
+  /* ---------- reviews ---------- */
+  #reviews{background:var(--evergreen-deep);color:var(--cream)}
+  #reviews h2{color:var(--cream)}
+  #reviews .sec-head p{color:rgba(247,244,238,.65)}
+  #reviews .kicker{color:var(--amber-soft)}
+  #reviews .kicker::before{background:var(--amber-soft)}
+  .rev-grid{display:grid;grid-template-columns:1fr;gap:1px;background:rgba(247,244,238,.12);border:1px solid rgba(247,244,238,.12)}
+  .rev{background:var(--evergreen-deep);padding:2rem 1.6rem;display:flex;flex-direction:column;gap:1rem}
+  .rev .q{flex:1;font-family:var(--serif);font-size:.98rem;line-height:1.6;color:rgba(247,244,238,.88)}
+  .rev .who{display:flex;align-items:center;gap:.8rem}
+  .rev .who .av{
+    width:40px;height:40px;border-radius:50%;background:rgba(247,244,238,.1);
+    display:flex;align-items:center;justify-content:center;
+    font-family:var(--serif);font-style:italic;color:var(--amber-soft);flex:none;
+  }
+  .rev .who b{font-weight:500;font-size:.9rem;letter-spacing:.04em}
+  .rev .rstars{display:flex;gap:2px;margin-top:.2rem}
+  .rev .rstars svg{width:12px;height:12px;color:var(--amber-soft)}
+  @media(min-width:820px){
+    .rev-grid{grid-template-columns:repeat(3,1fr)}
+    .rev{padding:2.4rem 2rem}
+    .rev.featured{grid-row:span 2}
+  }
+
+  /* ---------- contact ---------- */
+  #contact{background:var(--cream)}
+  .contact-grid{display:grid;grid-template-columns:1fr;gap:2.5rem}
+  .c-block{margin-bottom:1.8rem}
+  .c-block h4{
+    font-size:.68rem;letter-spacing:.26em;text-transform:uppercase;font-weight:500;
+    color:var(--amber);margin-bottom:.7rem;display:flex;align-items:center;gap:.6rem;
+  }
+  .c-block h4 svg{width:15px;height:15px}
+  .c-block p,.c-block a{color:var(--evergreen-ink);font-size:1.02rem}
+  .c-block a:hover{color:var(--amber)}
+  .hours{display:grid;grid-template-columns:auto 1fr;gap:.3rem 1.5rem;font-size:.95rem}
+  .hours span:nth-child(odd){color:var(--muted)}
+  .hours span:nth-child(even){text-align:right;color:var(--evergreen-ink);font-weight:400}
+  .map{width:100%;height:320px;border:0;filter:saturate(.85);display:block}
+  @media(min-width:900px){
+    .contact-grid{grid-template-columns:1fr 1.1fr;gap:4.5rem;align-items:start}
+    .map{height:440px}
+  }
+  .final-cta{
+    margin-top:3rem;background:var(--evergreen);color:var(--cream);
+    padding:clamp(2rem,6vw,3.2rem);border-radius:2px;
+    display:flex;flex-direction:column;gap:1.4rem;align-items:flex-start;
+  }
+  .final-cta h3{font-family:var(--serif);font-weight:400;font-size:clamp(1.4rem,4vw,2rem);line-height:1.2}
+  .final-cta h3 em{font-style:italic;color:var(--amber-soft)}
+
+  /* ---------- footer ---------- */
+  footer{background:var(--evergreen-ink);color:rgba(247,244,238,.6);padding:3.5rem 0 6.5rem}
+  .fgrid{display:grid;grid-template-columns:1fr;gap:2rem;align-items:start}
+  footer .flogo img{max-width:200px;height:auto}
+  footer nav{display:flex;flex-wrap:wrap;gap:1.4rem;font-size:.78rem;letter-spacing:.16em;text-transform:uppercase}
+  footer nav a:hover{color:var(--cream)}
+  .fnote{font-size:.78rem;letter-spacing:.05em}
+  @media(min-width:900px){
+    footer{padding-bottom:3.5rem}
+    .fgrid{grid-template-columns:1fr auto auto;align-items:center;gap:3rem}
+  }
+
+  /* ---------- floating buttons ---------- */
+  .fab-stack{
+    position:fixed;right:1.1rem;bottom:1.1rem;z-index:70;
+    display:flex;flex-direction:column;gap:.6rem;align-items:center;
+  }
+  .fab{
+    width:54px;height:54px;border-radius:50%;display:flex;align-items:center;justify-content:center;
+    box-shadow:0 10px 26px rgba(0,0,0,.28);cursor:pointer;border:none;
+    transition:transform .25s ease,background .25s;
+  }
+  .fab:hover{transform:translateY(-3px)}
+  .fab svg{width:22px;height:22px}
+  .fab-call{background:var(--amber);color:#fff}
+  .fab-call:hover{background:#8f650f}
+  .fab-top{background:var(--evergreen);color:var(--cream);opacity:0;pointer-events:none;transition:opacity .3s,transform .3s}
+  .fab-top.show{opacity:1;pointer-events:auto}
+</style>
+<style data-starter-logo-fit>img[src*="starter-logo/logo-"]{object-fit:contain!important;object-position:left center}</style></head>
+<body>
+
+<!-- ================= HEADER ================= -->
+<header>
+  <div class="hbar">
+    <a class="logo-link" href="#top" aria-label="Dandy Tree home">
+      <img src="starter-logo/logo-wide.png" alt="Dandy Tree logo">
+    </a>
+    <div class="hbtns">
+      <a class="btn btn-ghost hcall" href="#contact">Estimate</a>
+      <a class="btn btn-solid" href="tel:+17208084792">Call</a>
+      <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false">
+        <svg width="20" height="20" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="1.6" class="ic-open" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        <svg width="20" height="20" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="1.6" class="ic-close" viewBox="0 0 24 24"><path d="m6 6 12 12m0-12L6 18"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<!-- mobile nav -->
+<nav class="mnav" id="mnav" aria-hidden="true">
+  <a class="mlink" href="#services" style="transition-delay:.05s">Services</a>
+  <a class="mlink" href="#about" style="transition-delay:.11s">About</a>
+  <a class="mlink" href="#reviews" style="transition-delay:.17s">Reviews</a>
+  <a class="mlink" href="#contact" style="transition-delay:.23s">Contact</a>
+  <a class="mlink mcall btn btn-amber" href="tel:+17208084792" style="transition-delay:.3s">Call (720) 808-4792</a>
+</nav>
+
+<!-- ================= HERO ================= -->
+<section class="hero" id="top" style="padding-top:0;padding-bottom:0">
+  <div class="wrap">
+    <div>
+      <span class="kicker rv in-view">Denver &middot; Colorado</span>
+      <h1 class="rv rv-d1">Tree Removal, Pruning &amp; Stump Grinding in Denver, CO</h1>
+      <p class="lede rv rv-d2">Tree removal, pruning, stump grinding and storm response for Denver homes. Two owner-operators with over a decade of hands-on experience provide tree care at fair, upfront prices.</p>
+      <div class="hero-cta rv rv-d3">
+        <a class="btn btn-amber btn-lg" href="tel:+17208084792">Call (720) 808-4792</a>
+        <a class="btn btn-ghost btn-lg" href="#contact">Free Estimate</a>
+      </div>
+      <div class="stars rv rv-d3">
+        <svg width="20" height="20" fill="currentColor" viewBox="0 0 24 24"><path d="m12 2 3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg>
+        <span>5.0 stars &middot; 17 verified Google reviews</span>
+      </div>
+    </div>
+    <div class="hero-img rv rv-d2">
+      <img src="./images/image-customer-98c8b2d49e.webp" alt="Arborist climbing a mature Denver tree" loading="eager" decoding="async" srcset="images/optimized/image-customer-98c8b2d49e.webp-480w.webp 480w, images/optimized/image-customer-98c8b2d49e.webp-960w.webp 960w">
+      <span class="hero-caption">Denver tree care</span>
+    </div>
+  </div>
+</section>
+
+<!-- ================= STRIP ================= -->
+<div class="strip" aria-hidden="true">
+  <div class="strip-track">
+    <span>Tree Removal</span><svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M19 12H5m7-7-7 7 7 7"/></svg>
+    <span>Precision Pruning</span><svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M19 12H5m7-7-7 7 7 7"/></svg>
+    <span>Stump Grinding</span><svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M19 12H5m7-7-7 7 7 7"/></svg>
+    <span>Emergency Storm Care</span><svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M19 12H5m7-7-7 7 7 7"/></svg>
+    <span>Tree Removal</span><svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M19 12H5m7-7-7 7 7 7"/></svg>
+    <span>Precision Pruning</span><svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M19 12H5m7-7-7 7 7 7"/></svg>
+    <span>Stump Grinding</span><svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M19 12H5m7-7-7 7 7 7"/></svg>
+    <span>Emergency Storm Care</span><svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M19 12H5m7-7-7 7 7 7"/></svg>
+  </div>
+</div>
+
+<!-- ================= SERVICES ================= -->
+<section id="services">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="kicker rv">What we do</span>
+      <h2 class="rv rv-d1">Tree services we handle in Denver</h2>
+      <p class="rv rv-d2">Every job, from a single ornamental prune to a full cottonwood removal, gets the same careful planning, proper safety gear and spotless cleanup.</p>
+    </div>
+    <div class="svc-list">
+      <div class="svc rv">
+        <div class="svc-num">(01)</div>
+        <div class="svc-ic"><span><i data-lucide="axe"></i></span></div>
+        <div class="svc-body">
+          <h3>Tree Removal &amp; Stump Grinding</h3>
+          <p>We safely remove cottonwoods, aspens and other risky trees, then grind out the stump so your yard is clean and ready to use.</p>
+        </div>
+      </div>
+      <div class="svc rv">
+        <div class="svc-num">(02)</div>
+        <div class="svc-ic"><span><i data-lucide="scissors"></i></span></div>
+        <div class="svc-body">
+          <h3>Tree &amp; Shrub Pruning</h3>
+          <p>Careful pruning that keeps your trees healthy and shaped right for Colorado. Balanced limbs, more light in your yard, and trees that stay strong for years.</p>
+        </div>
+      </div>
+      <div class="svc rv">
+        <div class="svc-num">(03)</div>
+        <div class="svc-ic"><span><i data-lucide="cloud-lightning"></i></span></div>
+        <div class="svc-body">
+          <h3>Emergency Storm Damage Response</h3>
+          <p>We clean up fallen limbs and damaged trees after Denver snow and wind storms. Call us when a storm leaves a tree hanging over your yard or driveway.</p>
+        </div>
+      </div>
+      <div class="svc rv">
+        <div class="svc-num">(04)</div>
+        <div class="svc-ic"><span><i data-lucide="badge-check"></i></span></div>
+        <div class="svc-body">
+          <h3>Honest Estimates &amp; Spotless Cleanup</h3>
+          <p>We show up when we say we will, wear proper safety gear, and leave your yard tidy. We provide fair, transparent estimates.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= ABOUT ================= -->
+<section id="about">
+  <div class="wrap">
+    <div class="about-grid">
+      <div class="about-imgs rv">
+        <img class="a1" src="./images/image-customer-128c73a2b8.webp" alt="Dandy Tree crew at work on a residential tree" loading="lazy" decoding="async" srcset="images/optimized/image-customer-128c73a2b8.webp-480w.webp 480w, images/optimized/image-customer-128c73a2b8.webp-960w.webp 960w">
+        <img class="a2" src="./images/image-customer-4da42aa05b.webp" alt="Precision pruning detail" loading="lazy" decoding="async" srcset="images/optimized/image-customer-4da42aa05b.webp-480w.webp 480w, images/optimized/image-customer-4da42aa05b.webp-960w.webp 960w">
+        <div class="about-badge"><b>5.0</b><small>Google rating</small></div>
+      </div>
+      <div class="about-txt">
+        <span class="kicker rv">About Dandy Tree</span>
+        <h2 class="rv rv-d1">Two owners. Over a decade of Denver tree work.</h2>
+        <p class="rv rv-d2" style="color:var(--muted);margin-top:1rem">Dane Douglas and professional climber Andrew Kiminski own Dandy Tree together. Between them they have over a decade of hands-on tree care experience. Dane and Andy handle cottonwood and aspen removals, careful pruning, stump grinding, and spring storm emergencies for Denver homeowners, at fair, honest prices.</p>
+        <div class="owner rv rv-d3">
+          <strong>Dane Douglas &amp; Andrew Kiminski</strong>
+          Co-Owners, Dandy Tree. Serving Denver and surrounding neighborhoods.
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= GALLERY BAND ================= -->
+<section class="band" aria-label="Recent work">
+  <div class="band-grid">
+    <img src="./images/image-customer-2b266f4411.webp" alt="Tree removal in progress" loading="lazy" decoding="async" srcset="images/optimized/image-customer-2b266f4411.webp-480w.webp 480w, images/optimized/image-customer-2b266f4411.webp-960w.webp 960w" style="object-position: 85% 50% !important;">
+    <img src="./images/image-customer-843c92285c.webp" alt="Canopy pruning by a professional climber" loading="lazy" decoding="async" srcset="images/optimized/image-customer-843c92285c.webp-480w.webp 480w, images/optimized/image-customer-843c92285c.webp-960w.webp 960w" style="object-position: 100% 50% !important;">
+    <img src="./images/image-customer-77ee1e758d.webp" alt="Stump grinding and cleanup" loading="lazy" decoding="async" srcset="images/optimized/image-customer-77ee1e758d.webp-480w.webp 480w, images/optimized/image-customer-77ee1e758d.webp-960w.webp 960w" style="object-position: 50% 100% !important;">
+    <img src="./images/image-customer-98c8b2d49e.webp" alt="Rigging a limb safely to the ground" loading="lazy" decoding="async" srcset="images/optimized/image-customer-98c8b2d49e.webp-480w.webp 480w, images/optimized/image-customer-98c8b2d49e.webp-960w.webp 960w" style="object-position: 50% 0% !important;">
+  </div>
+</section>
+
+<!-- ================= REVIEWS ================= -->
+<section id="reviews">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="kicker rv">Word of mouth</span>
+      <h2 class="rv rv-d1">5.0 stars from 17 Google reviews</h2>
+      <p class="rv rv-d2">Denver homeowners on what it's like to have the Dandy Tree crew in their yard.</p>
+    </div>
+    <div class="rev-grid">
+      <div class="rev featured rv">
+        <div class="q">&ldquo;The tree was in a reasonably precarious position relative to the house, but Dane was skilled and nothing but leaves and sawdust made contact to the roof &amp; house. He also didn't mind me sitting there with a cuppa watching with fascination as he did his thing.&rdquo;</div>
+        <div class="who"><span class="av">M</span><span><b>Michael Belperio</b><span class="rstars"><svg width="20" height="20" fill="currentColor" viewBox="0 0 24 24"><path d="m12 2 3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg><svg width="20" height="20" fill="currentColor" viewBox="0 0 24 24"><path d="m12 2 3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg><svg width="20" height="20" fill="currentColor" viewBox="0 0 24 24"><path d="m12 2 3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg><svg width="20" height="20" fill="currentColor" viewBox="0 0 24 24"><path d="m12 2 3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg><svg width="20" height="20" fill="currentColor" viewBox="0 0 24 24"><path d="m12 2 3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg></span></span></div>
+      </div>
+      <div class="rev rv rv-d1">
+        <div class="q">&ldquo;Dane trimmed several trees in my yard and removed a few trees/shrubs as well. He did great work, was very responsive and reliable, and charged a very reasonable price. I'd highly recommend his services!&rdquo;</div>
+        <div class="who"><span class="av">M</span><span><b>Marla Bousquet</b></span></div>
+      </div>
+      <div class="rev rv rv-d2">
+        <div class="q">&ldquo;They skillfully removed the damage and balanced out the remaining limbs. The tree is thriving to this day. Not just another pruning company, they are skilled arborists.&rdquo;</div>
+        <div class="who"><span class="av">J</span><span><b>Jim Fleming</b></span></div>
+      </div>
+      <div class="rev rv">
+        <div class="q">&ldquo;They did exactly what we wanted to our trees for a very reasonable price. They cleaned the whole job up wonderfully. And they were really nice people to have working at our home.&rdquo;</div>
+        <div class="who"><span class="av">K</span><span><b>Kirk Anderson</b></span></div>
+      </div>
+      <div class="rev rv rv-d1">
+        <div class="q">&ldquo;Dane did a great job, talked me through a couple options, and completed the work quickly. He was also very communicative throughout the process. Highly recommend!&rdquo;</div>
+        <div class="who"><span class="av">E</span><span><b>Eric H</b></span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= CONTACT ================= -->
+<section id="contact">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="kicker rv">Get in touch</span>
+      <h2 class="rv rv-d1">Tell us about your trees.</h2>
+      <p class="rv rv-d2">Call, email, or stop by. We'll walk the property, talk through your options and give you an honest, free quote.</p>
+    </div>
+    <div class="contact-grid">
+      <div class="rv">
+        <div class="c-block">
+          <h4><i data-lucide="phone"></i> Call or text</h4>
+          <p><a href="tel:+17208084792">(720) 808-4792</a></p>
+          <p style="color:var(--muted);font-size:.9rem;margin-top:.2rem"><a href="mailto:dandytreecare@gmail.com">dandytreecare@gmail.com</a></p>
+        </div>
+        <div class="c-block">
+          <h4><i data-lucide="map-pin"></i> Based in Denver</h4>
+          <p>2071 S Downing St,<br>Denver, CO 80210</p>
+          <p style="color:var(--muted);font-size:.9rem;margin-top:.3rem">Serving Denver and surrounding neighborhoods.</p>
+        </div>
+        <div class="c-block">
+          <h4><i data-lucide="clock"></i> Hours</h4>
+          <div class="hours">
+            <span>Monday – Friday</span><span>7:00 AM – 6:00 PM</span>
+            <span>Saturday</span><span>8:00 AM – 6:00 PM</span>
+            <span>Sunday</span><span>Closed</span>
+          </div>
+        </div>
+        <div class="final-cta">
+          <h3>Need a tree removed, pruned, or ground down? Call for a free Denver quote.</h3>
+          <div style="display:flex;flex-wrap:wrap;gap:.7rem">
+            <a class="btn btn-amber" href="tel:+17208084792">Call Now</a>
+            <a class="btn btn-ghost" href="mailto:dandytreecare@gmail.com" style="border-color:rgba(247,244,238,.5);color:var(--cream)">Email Us</a>
+          </div>
+        </div>
+      </div>
+      <div class="rv rv-d1">
+        <iframe
+          class="map"
+          title="Dandy Tree on Google Maps"
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+          src="https://www.google.com/maps/embed?origin=mfe&pb=!1m3!2m1!1s39.6789525%2C-104.9736894!6i15"></iframe>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= FOOTER ================= -->
+<footer>
+  <div class="wrap fgrid">
+    <a class="flogo" href="#top" aria-label="Dandy Tree home">
+      <img src="starter-logo/logo-wide-dark.png" alt="Dandy Tree logo">
+    </a>
+    <nav aria-label="Footer">
+      <a href="#services">Services</a>
+      <a href="#about">About</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <p class="fnote">&copy; <span id="yr"></span> Dandy Tree &middot; Denver, Colorado</p>
+  </div>
+</footer>
+
+<!-- ================= FLOATING BUTTONS ================= -->
+<div class="fab-stack">
+  <button class="fab fab-top" id="toTop" aria-label="Back to top">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+  </button>
+  <a class="fab fab-call" href="tel:+17208084792" aria-label="Call Dandy Tree">
+    <svg width="20" height="20" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.8 19.8 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92"/></svg>
+  </a>
+</div>
+
+<script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
+<script>
+  lucide.createIcons();
+  document.getElementById('yr').textContent = new Date().getFullYear();
+
+  // mobile menu
+  const burger = document.getElementById('burger');
+  const mnav = document.getElementById('mnav');
+  function closeMenu(){
+    mnav.classList.remove('open');
+    burger.classList.remove('open');
+    burger.setAttribute('aria-expanded','false');
+    mnav.setAttribute('aria-hidden','true');
+    document.body.style.overflow='';
+  }
+  burger.addEventListener('click', () => {
+    const open = mnav.classList.toggle('open');
+    burger.classList.toggle('open', open);
+    burger.setAttribute('aria-expanded', open);
+    mnav.setAttribute('aria-hidden', !open);
+    document.body.style.overflow = open ? 'hidden' : '';
+  });
+  mnav.querySelectorAll('a').forEach(a => a.addEventListener('click', closeMenu));
+
+  // scroll reveal
+  const io = new IntersectionObserver(entries => {
+    entries.forEach(e => { if (e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); } });
+  }, { threshold: 0.12 });
+  document.querySelectorAll('.rv:not(.in-view)').forEach(el => io.observe(el));
+
+  // back to top
+  const toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', () => {
+    toTop.classList.toggle('show', window.scrollY > 600);
+  }, { passive: true });
+  toTop.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "name": "Dandy Tree",
+  "image": "starter-logo/logo-square.png",
+  "telephone": "+1-720-808-4792",
+  "email": "dandytreecare@gmail.com",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "2071 S Downing St",
+    "addressLocality": "Denver",
+    "addressRegion": "CO",
+    "postalCode": "80210",
+    "addressCountry": "US"
+  },
+  "geo": { "@type": "GeoCoordinates", "latitude": 39.6789525, "longitude": -104.9736894 },
+  "areaServed": "Denver and surrounding neighborhoods",
+  "openingHoursSpecification": [
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"], "opens": "07:00", "closes": "18:00" },
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": "Saturday", "opens": "08:00", "closes": "18:00" }
+  ],
+  "aggregateRating": { "@type": "AggregateRating", "ratingValue": "5.0", "reviewCount": "17" },
+  "description": "Tree removal, pruning, stump grinding and emergency storm tree care in Denver, CO."
+}
+</script>
+<script>document.addEventListener('DOMContentLoaded', function () { if (window.lucide) lucide.createIcons(); });</script></body>
+</html>

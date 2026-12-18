@@ -1,0 +1,538 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Walters Landscapes, LLC | Sod, Grading &amp; Drainage in Raleigh, NC</title>
+<meta name="description" content="Walters Landscapes, LLC transforms Raleigh yards with precision grading, drainage solutions, fresh sod installation and custom outdoor spaces. 5.0 stars across 172 Google reviews. Call (919) 395-6833.">
+<link rel="icon" type="image/png" href="starter-logo/logo-square.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,400;9..144,500;9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --green:#184818;
+  --green-deep:#0f2f0f;
+  --green-soft:#2e5c2e;
+  --stone:#3a3d38;
+  --stone-light:#6b6f68;
+  --white:#faf9f4;
+  --white-warm:#f3f1e8;
+  --line:#e2dfd2;
+  --serif:'Fraunces',Georgia,serif;
+  --sans:'Inter',system-ui,sans-serif;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:var(--sans);background:var(--white);color:var(--stone);line-height:1.65;font-size:16px;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+ul{list-style:none}
+
+/* ---------- header ---------- */
+.site-header{position:sticky;top:0;z-index:60;background:var(--white);border-bottom:1px solid transparent;transition:border-color .3s,box-shadow .3s}
+.site-header.scrolled{border-bottom-color:var(--line);box-shadow:0 6px 24px rgba(24,72,24,.06)}
+.header-inner{max-width:1200px;margin:0 auto;padding:14px 20px;display:flex;align-items:center;gap:14px}
+.logo-link{display:flex;flex:1 1 auto;min-width:0;align-items:center}
+.logo-link img{display:block;width:auto;height:auto;max-width:100%;max-height:48px}
+.header-buttons{flex:none;display:flex;align-items:center;gap:10px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;font-family:var(--sans);font-weight:600;font-size:.95rem;border:none;cursor:pointer;transition:background .25s,color .25s,transform .25s}
+.btn-call{background:var(--green);color:var(--white);padding:11px 24px;border-radius:999px}
+.btn-call:hover{background:var(--green-deep)}
+.btn-call .icon{width:16px;height:16px;stroke:currentColor}
+.btn-ghost{color:var(--green);padding:11px 12px}
+.btn-ghost:hover{opacity:.7}
+.menu-toggle{background:none;border:1px solid var(--line);border-radius:999px;width:44px;height:44px;display:none;align-items:center;justify-content:center;cursor:pointer;color:var(--green)}
+.menu-toggle .icon{width:20px;height:20px;stroke:currentColor}
+
+/* ---------- mobile menu ---------- */
+.mobile-menu{position:fixed;inset:0;z-index:100;background:var(--green-deep);display:flex;flex-direction:column;padding:14px 20px 40px;transform:translateX(100%);transition:transform .38s cubic-bezier(.4,0,.2,1);visibility:hidden}
+.mobile-menu.open{transform:translateX(0);visibility:visible}
+.mobile-menu-top{display:flex;align-items:center;justify-content:space-between}
+.mobile-menu-top img{max-height:40px;width:auto}
+.mobile-menu-close{background:none;border:1px solid rgba(250,249,244,.25);border-radius:999px;width:44px;height:44px;display:flex;align-items:center;justify-content:center;cursor:pointer;color:var(--white)}
+.mobile-menu-close .icon{width:20px;height:20px;stroke:currentColor}
+.mobile-nav{margin-top:48px;display:flex;flex-direction:column;gap:4px}
+.mobile-nav a{font-family:var(--serif);font-size:2rem;font-weight:400;color:var(--white);padding:14px 0;border-bottom:1px solid rgba(250,249,244,.12)}
+.mobile-menu .btn-call{margin-top:36px;justify-self:flex-start;background:var(--white);color:var(--green-deep);padding:14px 28px;border-radius:999px;align-self:flex-start}
+.mobile-menu-tel{margin-top:16px;color:#d8d8c0;font-size:.95rem}
+
+/* ---------- shared ---------- */
+.wrap{max-width:1200px;margin:0 auto;padding:0 20px}
+section{padding:72px 0}
+.eyebrow{font-size:.75rem;font-weight:600;letter-spacing:.22em;text-transform:uppercase;color:var(--green-soft);display:flex;align-items:center;gap:12px;margin-bottom:20px}
+.eyebrow::before{content:"";width:34px;height:1px;background:var(--green-soft)}
+h1,h2,h3{font-family:var(--serif);font-weight:400;color:var(--green-deep);line-height:1.15}
+h2{font-size:clamp(2rem,5.2vw,3.1rem)}
+h3{font-size:1.35rem}
+.lede{font-size:1.05rem;color:var(--stone-light);max-width:54ch;margin-top:18px}
+.icon{stroke:currentColor;fill:none;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+
+/* reveal animations */
+.reveal{opacity:0;transform:translateY(26px);transition:opacity .8s ease,transform .8s ease}
+.reveal.in-view{opacity:1;transform:none}
+.reveal.d1{transition-delay:.12s}.reveal.d2{transition-delay:.24s}.reveal.d3{transition-delay:.36s}
+@media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}}
+
+/* ---------- hero ---------- */
+.hero{padding:56px 0 72px}
+.hero-grid{display:grid;grid-template-columns:1fr;gap:44px;align-items:center}
+.hero-copy h1{font-size:clamp(2.5rem,8vw,4.4rem);letter-spacing:-.01em}
+.hero-copy h1 em{font-style:italic;color:var(--green-soft)}
+.hero-cta-row{display:flex;flex-wrap:wrap;gap:14px;margin-top:32px}
+.hero-cta-row .btn-call{padding:15px 30px;font-size:1rem}
+.btn-outline{background:transparent;color:var(--green-deep);padding:15px 30px;font-size:1rem;border-radius:999px;border:1px solid var(--green)}
+.btn-outline:hover{background:var(--green);color:var(--white)}
+.hero-rating{display:flex;align-items:center;gap:10px;margin-top:26px;color:var(--stone-light);font-size:.9rem}
+.hero-rating .stars{display:flex;gap:2px;color:var(--green-soft)}
+.hero-rating .stars .icon{width:15px;height:15px;fill:currentColor;stroke:none}
+.hero-media{position:relative;padding-bottom:34px;padding-right:22px}
+.hero-media .main-img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:4px}
+.hero-media .inset-img{position:absolute;right:0;bottom:0;width:46%;aspect-ratio:1;object-fit:cover;border-radius:4px;border:6px solid var(--white);box-shadow:0 18px 40px rgba(24,72,24,.16)}
+.hero-media::after{content:"";position:absolute;left:-14px;top:-14px;width:120px;height:120px;border-left:1px solid var(--line);border-top:1px solid var(--line);z-index:-1}
+
+/* ---------- trust strip ---------- */
+.trust{background:var(--green-deep);color:var(--white);padding:44px 0}
+.trust-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:32px 20px;text-align:center}
+.trust-item .num{font-family:var(--serif);font-size:2.2rem;color:#d8d8c0}
+.trust-item .lbl{font-size:.8rem;letter-spacing:.12em;text-transform:uppercase;color:rgba(250,249,244,.6);margin-top:6px}
+
+/* ---------- about ---------- */
+.about-grid{display:grid;grid-template-columns:1fr;gap:44px;align-items:center}
+.about-media{position:relative}
+.about-media img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:4px}
+.about-media::after{content:"";position:absolute;right:-14px;bottom:-14px;width:120px;height:120px;border-right:1px solid var(--line);border-bottom:1px solid var(--line)}
+.about-badge{position:absolute;left:20px;bottom:20px;background:var(--white);border-radius:4px;padding:16px 20px;box-shadow:0 14px 34px rgba(24,72,24,.18)}
+.about-badge .num{font-family:var(--serif);font-size:1.9rem;color:var(--green)}
+.about-badge .lbl{font-size:.75rem;letter-spacing:.1em;text-transform:uppercase;color:var(--stone-light)}
+
+/* ---------- services ---------- */
+.services{background:var(--white-warm)}
+.svc-list{margin-top:52px;display:grid;grid-template-columns:1fr;gap:0;border-top:1px solid var(--line)}
+.svc{display:grid;grid-template-columns:48px 1fr;gap:20px;padding:32px 4px;border-bottom:1px solid var(--line);align-items:start}
+.svc .icon{width:26px;height:26px;color:var(--green-soft);margin-top:4px}
+.svc h3{margin-bottom:8px}
+.svc p{color:var(--stone-light);font-size:.97rem;max-width:56ch}
+
+/* ---------- gallery ---------- */
+.gallery h2{max-width:16ch}
+.gal-grid{margin-top:52px;display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+.gal-grid img{width:100%;height:100%;object-fit:cover;border-radius:4px;transition:transform .6s ease}
+.gal-grid figure{overflow:hidden;border-radius:4px}
+.gal-grid figure:hover img{transform:scale(1.04)}
+.gal-a{grid-column:1/2;aspect-ratio:3/4}
+.gal-b{grid-column:2/3;aspect-ratio:3/4;margin-top:36px}
+.gal-c{grid-column:1/3;aspect-ratio:16/10}
+
+/* ---------- reviews ---------- */
+.reviews{background:var(--green-deep);color:var(--white)}
+.reviews .eyebrow{color:#d8d8c0}.reviews .eyebrow::before{background:#d8d8c0}
+.reviews h2{color:var(--white)}
+.reviews .lede{color:rgba(250,249,244,.65)}
+.rev-summary{display:flex;align-items:center;gap:14px;margin-top:22px;color:#d8d8c0;font-size:.95rem}
+.rev-summary .stars{display:flex;gap:3px}
+.rev-summary .stars .icon{width:16px;height:16px;fill:currentColor;stroke:none}
+.rev-grid{margin-top:48px;display:grid;grid-template-columns:1fr;gap:18px}
+.rev-card{background:rgba(250,249,244,.05);border:1px solid rgba(250,249,244,.12);border-radius:6px;padding:28px 24px;display:flex;flex-direction:column;gap:16px}
+.rev-card .stars{display:flex;gap:2px;color:#d8d8c0}
+.rev-card .stars .icon{width:14px;height:14px;fill:currentColor;stroke:none}
+.rev-card p{font-size:.94rem;color:rgba(250,249,244,.85);flex:1}
+.rev-card .who{font-size:.85rem;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:#d8d8c0}
+
+/* ---------- contact ---------- */
+.contact-grid{display:grid;grid-template-columns:1fr;gap:44px;margin-top:8px}
+.contact-info h2{margin-bottom:8px}
+.contact-rows{margin-top:28px;display:grid;gap:22px}
+.c-row{display:flex;gap:16px;align-items:flex-start}
+.c-row .icon{width:20px;height:20px;color:var(--green-soft);flex:none;margin-top:3px}
+.c-row .t{font-size:.75rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--stone-light);margin-bottom:3px}
+.c-row a:hover{color:var(--green)}
+.map-embed{width:100%;height:340px;border:0;border-radius:4px;filter:saturate(.9)}
+.map-note{margin-top:10px;font-size:.85rem;color:var(--stone-light)}
+.map-note a{color:var(--green);font-weight:600}
+
+/* ---------- footer ---------- */
+.site-footer{background:var(--green-deep);color:rgba(250,249,244,.7);padding:56px 0 36px}
+.footer-top{display:flex;flex-direction:column;gap:32px;padding-bottom:36px;border-bottom:1px solid rgba(250,249,244,.12)}
+.footer-top img{max-height:44px;width:auto}
+.footer-nav{display:flex;flex-wrap:wrap;gap:22px;font-size:.9rem}
+.footer-nav a:hover{color:var(--white)}
+.footer-contact{font-size:.9rem;display:grid;gap:8px}
+.footer-contact a:hover{color:var(--white)}
+.footer-bottom{padding-top:26px;font-size:.8rem;display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between}
+
+/* ---------- floating buttons ---------- */
+.floaters{position:fixed;right:18px;bottom:18px;z-index:80;display:flex;flex-direction:column;gap:12px;align-items:center}
+.float-btn{width:54px;height:54px;border-radius:999px;display:flex;align-items:center;justify-content:center;border:none;cursor:pointer;box-shadow:0 10px 26px rgba(24,72,24,.3);transition:transform .25s,opacity .25s}
+.float-btn:hover{transform:translateY(-2px)}
+.float-call{background:var(--green);color:var(--white)}
+.float-call .icon{width:22px;height:22px;stroke:currentColor}
+.to-top{background:var(--white);color:var(--green);border:1px solid var(--line);opacity:0;pointer-events:none}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top .icon{width:20px;height:20px;stroke:currentColor}
+
+/* ---------- responsive ---------- */
+@media (min-width:700px){
+  section{padding:96px 0}
+  .trust-grid{grid-template-columns:repeat(4,1fr)}
+  .svc-list{grid-template-columns:1fr 1fr;gap:0 48px}
+  .rev-grid{grid-template-columns:1fr 1fr}
+  .gal-c{grid-column:1/3;aspect-ratio:16/8}
+}
+@media (min-width:960px){
+  .menu-toggle{display:none}
+  .hero{padding:80px 0 110px}
+  .hero-grid{grid-template-columns:1.05fr .95fr;gap:64px}
+  .about-grid{grid-template-columns:.95fr 1.05fr;gap:72px}
+  .rev-grid{grid-template-columns:repeat(3,1fr)}
+  .gal-grid{grid-template-columns:repeat(3,1fr);gap:20px}
+  .gal-a{grid-column:1/2;aspect-ratio:3/4}
+  .gal-b{grid-column:2/3;margin-top:56px}
+  .gal-c{grid-column:3/4;aspect-ratio:3/4;margin-top:112px}
+  .contact-grid{grid-template-columns:1fr 1fr;gap:72px}
+  .footer-top{flex-direction:row;justify-content:space-between;align-items:flex-start}
+}
+@media (max-width:959px){
+  .header-cta{display:none}
+  .menu-toggle{display:flex}
+}
+</style>
+<style data-starter-logo-fit>img[src*="starter-logo/logo-"]{object-fit:contain!important;object-position:left center}</style></head>
+<body>
+
+<!-- ===== HEADER ===== -->
+<header class="site-header" id="top">
+  <div class="header-inner">
+    <a class="logo-link" href="#top" aria-label="Walters Landscapes, LLC — home">
+      <img src="starter-logo/logo-wide.png" alt="Walters Landscapes, LLC">
+    </a>
+    <div class="header-buttons">
+      <a class="btn btn-call header-cta" href="tel:+19193956833"><svg width="20" height="20" class="icon" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.8 19.8 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92"/></svg>Call</a>
+      <button class="menu-toggle" id="menuOpen" aria-label="Open menu" aria-expanded="false">
+        <svg width="20" height="20" class="icon" viewBox="0 0 24 24"><path d="M3 7h18M3 12h18M3 17h18"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<!-- ===== MOBILE MENU ===== -->
+<div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+  <div class="mobile-menu-top">
+    <img src="starter-logo/logo-wide-dark.png" alt="Walters Landscapes, LLC">
+    <button class="mobile-menu-close" id="menuClose" aria-label="Close menu">
+      <svg width="20" height="20" class="icon" viewBox="0 0 24 24"><path d="M18 6 6 18M6 6l12 12"/></svg>
+    </button>
+  </div>
+  <nav class="mobile-nav">
+    <a href="#about">About</a>
+    <a href="#services">Services</a>
+    <a href="#work">Our Work</a>
+    <a href="#reviews">Reviews</a>
+    <a href="#contact">Contact</a>
+  </nav>
+  <a class="btn-call btn" href="tel:+19193956833"><svg width="20" height="20" class="icon" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.8 19.8 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92"/></svg>Call (919) 395-6833</a>
+  <a class="mobile-menu-tel" href="mailto:james@walterslandscapes.com">james@walterslandscapes.com</a>
+</div>
+
+<main>
+
+<!-- ===== HERO ===== -->
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div class="hero-copy reveal">
+      <p class="eyebrow">Raleigh &amp; the Triangle</p>
+      <h1>Sod Installation, Grading &amp; Drainage in Raleigh, NC</h1>
+      <p class="lede">We fix soggy, uneven yards and lay fresh sod for homeowners across Raleigh and the Triangle. James runs every job himself. You get straight answers, clear pricing, and a clean yard when we leave.</p>
+      <div class="hero-cta-row">
+        <a class="btn btn-call" href="tel:+19193956833"><svg width="20" height="20" class="icon" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.8 19.8 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92"/></svg>Call</a>
+        <a class="btn btn-outline" href="#contact">Get a Free Estimate</a>
+      </div>
+      <div class="hero-rating">
+        <span class="stars">
+          <svg width="20" height="20" class="icon" viewBox="0 0 24 24"><path d="m12 2 3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg>
+          <svg width="20" height="20" class="icon" viewBox="0 0 24 24"><path d="m12 2 3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg>
+          <svg width="20" height="20" class="icon" viewBox="0 0 24 24"><path d="m12 2 3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg>
+          <svg width="20" height="20" class="icon" viewBox="0 0 24 24"><path d="m12 2 3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg>
+          <svg width="20" height="20" class="icon" viewBox="0 0 24 24"><path d="m12 2 3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg>
+        </span>
+        5.0 stars · 172 verified Google reviews
+      </div>
+    </div>
+    <div class="hero-media reveal d1">
+      <img class="main-img" src="./images/image-customer-f0a7a61788.webp" alt="Freshly installed lawn and landscaped beds at a Raleigh home" loading="eager" fetchpriority="high" srcset="images/optimized/image-customer-f0a7a61788.webp-480w.webp 480w, images/optimized/image-customer-f0a7a61788.webp-960w.webp 960w">
+      <img class="inset-img" src="./images/image-customer-e33f9b1996.webp" alt="Custom hardscape and planting detail by Walters Landscapes" loading="lazy" decoding="async" srcset="images/optimized/image-customer-e33f9b1996.webp-480w.webp 480w, images/optimized/image-customer-e33f9b1996.webp-960w.webp 960w" style="object-position: 100% 50% !important;">
+    </div>
+  </div>
+</section>
+
+<!-- ===== TRUST STRIP ===== -->
+<div class="trust">
+  <div class="wrap trust-grid">
+    <div class="trust-item reveal"><div class="num">5.0</div><div class="lbl">Google Rating</div></div>
+    <div class="trust-item reveal d1"><div class="num">172</div><div class="lbl">Verified Reviews</div></div>
+    <div class="trust-item reveal d2"><div class="num">7&ndash;5</div><div class="lbl">Mon&ndash;Thu Hours</div></div>
+    <div class="trust-item reveal d3"><div class="num">100%</div><div class="lbl">Walkthrough Before Sign-off</div></div>
+  </div>
+</div>
+
+<!-- ===== ABOUT ===== -->
+<section id="about">
+  <div class="wrap about-grid">
+    <div class="about-media reveal">
+      <img src="./images/image-customer-5aebb9ed7e.webp" alt="James Walters and team transforming a residential yard" loading="lazy" decoding="async" srcset="images/optimized/image-customer-5aebb9ed7e.webp-480w.webp 480w, images/optimized/image-customer-5aebb9ed7e.webp-960w.webp 960w">
+      <div class="about-badge"><div class="num">5.0 ★</div><div class="lbl">172 Reviews</div></div>
+    </div>
+    <div class="reveal d1">
+      <p class="eyebrow">About Walters Landscapes</p>
+      <h2>Meet James Walters and his crew</h2>
+      <p class="lede">With a perfect 5.0-star rating across 172 Google reviews, James and the team at Walters Landscapes, LLC transform Raleigh yards with precision grading, drainage solutions, fresh sod installation, and custom outdoor spaces.</p>
+      <p class="lede">Homeowners praise James for clear communication, honest pricing, and fast, clean work. He checks on every project daily and walks the job with you before sign-off.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ===== SERVICES ===== -->
+<section class="services" id="services">
+  <div class="wrap">
+    <div class="reveal">
+      <p class="eyebrow">What We Do</p>
+      <h2>Sod, grading, drainage, and full yard makeovers</h2>
+    </div>
+    <div class="svc-list">
+      <div class="svc reveal">
+        <svg width="20" height="20" class="icon" viewBox="0 0 24 24"><path d="M12 22V12m0 0c-5 0-8-3-8-8 5 0 8 3 8 8m0 0c5 0 8-3 8-8-5 0-8 3-8 8"/></svg>
+        <div>
+          <h3>Sod Installation &amp; Lawn Renovations</h3>
+          <p>Full site prep, fresh turf, and a thick green lawn for your home.</p>
+        </div>
+      </div>
+      <div class="svc reveal d1">
+        <svg width="20" height="20" class="icon" viewBox="0 0 24 24"><path d="M3 19h18M5 19C5 13 9 9 15 9m0 0c2 0 4-2 4-5-3 0-5 2-5 4m-5 7-4 4m8-8-6 6"/></svg>
+        <div>
+          <h3>Yard Grading &amp; Drainage Solutions</h3>
+          <p>We regrade your yard and fix drainage so water moves away from your home instead of pooling or washing out your soil.</p>
+        </div>
+      </div>
+      <div class="svc reveal d2">
+        <svg width="20" height="20" class="icon" viewBox="0 0 24 24"><path d="M12 22c4-2 8-5.5 8-11a8 8 0 1 0-16 0c0 5.5 4 9 8 11m0-14v6m-3-3h6"/></svg>
+        <div>
+          <h3>Custom Landscape Design &amp; Planting</h3>
+          <p>New beds, plants, and full backyard makeovers, built around what you want.</p>
+        </div>
+      </div>
+      <div class="svc reveal d3">
+        <svg width="20" height="20" class="icon" viewBox="0 0 24 24"><path d="M21 11.5a8.4 8.4 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.4 8.4 0 0 1-3.8-.9L3 21l1.9-5.7a8.4 8.4 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.4 8.4 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8z"/></svg>
+        <div>
+          <h3>Clear Communication &amp; Clean Finishes</h3>
+          <p>Walkthroughs before sign-off and punctual, tidy crews that leave every site spotless each day.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== GALLERY ===== -->
+<section class="gallery" id="work">
+  <div class="wrap">
+    <div class="reveal">
+      <p class="eyebrow">Our Work</p>
+      <h2>See our recent Raleigh work</h2>
+    </div>
+    <div class="gal-grid">
+      <figure class="gal-a reveal"><img src="./images/image-customer-34227d5919.webp" alt="Newly graded yard with fresh sod installation" loading="lazy" decoding="async" srcset="images/optimized/image-customer-34227d5919.webp-480w.webp 480w, images/optimized/image-customer-34227d5919.webp-960w.webp 960w"></figure>
+      <figure class="gal-b reveal d1"><img src="./images/image-customer-87bfecbdea.webp" alt="Custom landscape beds and hardscape by Walters Landscapes" loading="lazy" decoding="async" srcset="images/optimized/image-customer-87bfecbdea.webp-480w.webp 480w, images/optimized/image-customer-87bfecbdea.webp-960w.webp 960w"></figure>
+      <figure class="gal-c reveal d2"><img src="./images/image-customer-02a89b0c5f.webp" alt="Finished outdoor space with plantings and clean finishes" loading="lazy" decoding="async" srcset="images/optimized/image-customer-02a89b0c5f.webp-480w.webp 480w, images/optimized/image-customer-02a89b0c5f.webp-960w.webp 960w" style="object-position: 5% 100% !important;"></figure>
+    </div>
+  </div>
+</section>
+
+<!-- ===== REVIEWS ===== -->
+<section class="reviews" id="reviews">
+  <div class="wrap">
+    <div class="reveal">
+      <p class="eyebrow">What Homeowners Say</p>
+      <h2>Why Raleigh homeowners keep calling us</h2>
+      <div class="rev-summary">
+        <span class="stars">
+          <svg width="20" height="20" class="icon" viewBox="0 0 24 24"><path d="m12 2 3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg>
+          <svg width="20" height="20" class="icon" viewBox="0 0 24 24"><path d="m12 2 3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg>
+          <svg width="20" height="20" class="icon" viewBox="0 0 24 24"><path d="m12 2 3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg>
+          <svg width="20" height="20" class="icon" viewBox="0 0 24 24"><path d="m12 2 3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg>
+          <svg width="20" height="20" class="icon" viewBox="0 0 24 24"><path d="m12 2 3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg>
+        </span>
+        5.0 stars across 172 verified Google reviews
+      </div>
+    </div>
+    <div class="rev-grid">
+      <article class="rev-card reveal">
+        <span class="stars"><svg width="20" height="20" class="icon" viewBox="0 0 24 24"><path d="m12 2 3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg><svg width="20" height="20" class="icon" viewBox="0 0 24 24"><path d="m12 2 3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg><svg width="20" height="20" class="icon" viewBox="0 0 24 24"><path d="m12 2 3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg><svg width="20" height="20" class="icon" viewBox="0 0 24 24"><path d="m12 2 3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg><svg width="20" height="20" class="icon" viewBox="0 0 24 24"><path d="m12 2 3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg></span>
+        <p>&ldquo;Our backyard was a blank canvas, but Walters Landscaping transformed it into a stunning oasis. They added a herringbone-patterned hardscape, a cozy fire pit surrounded by pea gravel, and landscaped beds brimming with vibrant new shrubs and trees. James Walters himself visited almost daily to oversee the progress, ensuring that every detail met our high standards.&rdquo;</p>
+        <span class="who">Lisa Bryant</span>
+      </article>
+      <article class="rev-card reveal d1">
+        <span class="stars"><svg width="20" height="20" class="icon" viewBox="0 0 24 24"><path d="m12 2 3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg><svg width="20" height="20" class="icon" viewBox="0 0 24 24"><path d="m12 2 3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg><svg width="20" height="20" class="icon" viewBox="0 0 24 24"><path d="m12 2 3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg><svg width="20" height="20" class="icon" viewBox="0 0 24 24"><path d="m12 2 3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg><svg width="20" height="20" class="icon" viewBox="0 0 24 24"><path d="m12 2 3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg></span>
+        <p>&ldquo;James was on time, communicated clearly from the quote through the finish, and the crew did excellent work on our new sod, grading, and drainage. What really stood out was that he came back afterward to make sure everything was done to standard and met our expectations. That kind of follow-through is rare. Highly recommend!&rdquo;</p>
+        <span class="who">Chase Burnham</span>
+      </article>
+      <article class="rev-card reveal d2">
+        <span class="stars"><svg width="20" height="20" class="icon" viewBox="0 0 24 24"><path d="m12 2 3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg><svg width="20" height="20" class="icon" viewBox="0 0 24 24"><path d="m12 2 3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg><svg width="20" height="20" class="icon" viewBox="0 0 24 24"><path d="m12 2 3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg><svg width="20" height="20" class="icon" viewBox="0 0 24 24"><path d="m12 2 3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg><svg width="20" height="20" class="icon" viewBox="0 0 24 24"><path d="m12 2 3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg></span>
+        <p>&ldquo;James and his team were so wonderful to work with! So communicative, very timely, clean, friendly and fast!!! They made our crazy overgrown yard into a dream! The team every came up with ideas we hadn&rsquo;t thought through when it came to tricky spots in our yard.&rdquo;</p>
+        <span class="who">Tessa Goodrich</span>
+      </article>
+      <article class="rev-card reveal d1">
+        <span class="stars"><svg width="20" height="20" class="icon" viewBox="0 0 24 24"><path d="m12 2 3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg><svg width="20" height="20" class="icon" viewBox="0 0 24 24"><path d="m12 2 3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg><svg width="20" height="20" class="icon" viewBox="0 0 24 24"><path d="m12 2 3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg><svg width="20" height="20" class="icon" viewBox="0 0 24 24"><path d="m12 2 3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg><svg width="20" height="20" class="icon" viewBox="0 0 24 24"><path d="m12 2 3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg></span>
+        <p>&ldquo;From the beginning, James was very responsive and accommodating. His team did wonderful work and kept the site clean every day. They've also been helpful post-installation with how to care for the sod. Would HIGHLY recommend for your next landscaping project!&rdquo;</p>
+        <span class="who">Katie White</span>
+      </article>
+      <article class="rev-card reveal d2">
+        <span class="stars"><svg width="20" height="20" class="icon" viewBox="0 0 24 24"><path d="m12 2 3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg><svg width="20" height="20" class="icon" viewBox="0 0 24 24"><path d="m12 2 3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg><svg width="20" height="20" class="icon" viewBox="0 0 24 24"><path d="m12 2 3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg><svg width="20" height="20" class="icon" viewBox="0 0 24 24"><path d="m12 2 3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg><svg width="20" height="20" class="icon" viewBox="0 0 24 24"><path d="m12 2 3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg></span>
+        <p>&ldquo;James and his crew transformed our backyard. He has a great eye for plants and his crew is outstanding in their speed diligence and accuracy of carrying out our architectural landscaping plans.&rdquo;</p>
+        <span class="who">Glenn Astolfi</span>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ===== CONTACT ===== -->
+<section id="contact">
+  <div class="wrap">
+    <div class="contact-grid">
+      <div class="contact-info reveal">
+        <p class="eyebrow">Get In Touch</p>
+        <h2>Let's talk about your yard.</h2>
+        <p class="lede">Call (919) 395-6833 for a Raleigh landscape quote, or email james@walterslandscapes.com and we'll get back to you promptly.</p>
+        <div class="contact-rows">
+          <div class="c-row">
+            <svg width="20" height="20" class="icon" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.8 19.8 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92"/></svg>
+            <div><div class="t">Phone</div><a href="tel:+19193956833">(919) 395-6833</a></div>
+          </div>
+          <div class="c-row">
+            <svg width="20" height="20" class="icon" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg>
+            <div><div class="t">Email</div><a href="mailto:james@walterslandscapes.com">james@walterslandscapes.com</a></div>
+          </div>
+          <div class="c-row">
+            <svg width="20" height="20" class="icon" viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></svg>
+            <div><div class="t">Office</div><span>3948 Browning Pl Ste 330, Raleigh, NC 27609</span></div>
+          </div>
+          <div class="c-row">
+            <svg width="20" height="20" class="icon" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+            <div>
+              <div class="t">Hours</div>
+              <span>Monday&ndash;Thursday: 7:00 AM &ndash; 5:00 PM<br>Friday: 7:00 AM &ndash; 12:00 PM<br>Saturday &amp; Sunday: Closed</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="reveal d1">
+        <iframe class="map-embed" title="Walters Landscapes, LLC on Google Maps" src="https://www.google.com/maps/embed?origin=mfe&pb=!1m3!2m1!1s35.8308165%2C-78.6310697!6i15" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+        <p class="map-note"><a href="https://www.google.com/maps/place/Walters+Landscapes,+LLC/data=!4m7!3m6!1s0x89ac58f4fa20aa21:0xe23caac402a293ec!8m2!3d35.8308165!4d-78.6310697!16s%2Fg%2F11gfhhf3vx!19sChIJIaog-vRYrIkR7JOiAsSqPOI?authuser=0&hl=en" target="_blank" rel="noopener">View on Google Maps</a></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ===== FOOTER ===== -->
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-top">
+      <img src="starter-logo/logo-wide-dark.png" alt="Walters Landscapes, LLC">
+      <nav class="footer-nav" aria-label="Footer">
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#work">Our Work</a>
+        <a href="#reviews">Reviews</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <div class="footer-contact">
+        <a href="tel:+19193956833">(919) 395-6833</a>
+        <a href="mailto:james@walterslandscapes.com">james@walterslandscapes.com</a>
+        <span>3948 Browning Pl Ste 330, Raleigh, NC 27609</span>
+        <span>Serving Raleigh &amp; the Triangle</span>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>&copy; <span id="year"></span> Walters Landscapes, LLC. All rights reserved.</span>
+      <span>Monday&ndash;Thursday 7:00 AM &ndash; 5:00 PM · Friday 7:00 AM &ndash; 12:00 PM</span>
+    </div>
+  </div>
+</footer>
+
+<!-- ===== FLOATING BUTTONS ===== -->
+<div class="floaters">
+  <button class="float-btn to-top" id="toTop" aria-label="Back to top">
+    <svg width="20" height="20" class="icon" viewBox="0 0 24 24"><path d="M12 19V5m-7 7 7-7 7 7"/></svg>
+  </button>
+  <a class="float-btn float-call" href="tel:+19193956833" aria-label="Call Walters Landscapes">
+    <svg width="20" height="20" class="icon" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.8 19.8 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92"/></svg>
+  </a>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "name": "Walters Landscapes, LLC",
+  "description": "Walters Landscapes, LLC transforms Raleigh yards with precision grading, drainage solutions, fresh sod installation, and custom outdoor spaces.",
+  "telephone": "+1-919-395-6833",
+  "email": "james@walterslandscapes.com",
+  "url": "https://www.walterslandscapes.com",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "3948 Browning Pl Ste 330",
+    "addressLocality": "Raleigh",
+    "addressRegion": "NC",
+    "postalCode": "27609",
+    "addressCountry": "US"
+  },
+  "geo": { "@type": "GeoCoordinates", "latitude": 35.8308165, "longitude": -78.6310697 },
+  "areaServed": "Raleigh & the Triangle, NC",
+  "openingHoursSpecification": [
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday"], "opens": "07:00", "closes": "17:00" },
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": "Friday", "opens": "07:00", "closes": "12:00" }
+  ],
+  "aggregateRating": { "@type": "AggregateRating", "ratingValue": "5.0", "reviewCount": "172" }
+}
+</script>
+
+<script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
+<script>
+if (window.lucide) window.lucide.createIcons();
+
+// mobile menu
+var menu = document.getElementById('mobileMenu');
+var openBtn = document.getElementById('menuOpen');
+var closeBtn = document.getElementById('menuClose');
+function setMenu(open){
+  menu.classList.toggle('open', open);
+  menu.setAttribute('aria-hidden', String(!open));
+  openBtn.setAttribute('aria-expanded', String(open));
+  document.body.style.overflow = open ? 'hidden' : '';
+}
+openBtn.addEventListener('click', function(){ setMenu(true); });
+closeBtn.addEventListener('click', function(){ setMenu(false); });
+menu.querySelectorAll('a').forEach(function(a){ a.addEventListener('click', function(){ setMenu(false); }); });
+document.addEventListener('keydown', function(e){ if(e.key === 'Escape') setMenu(false); });
+
+// scroll: header shadow + back-to-top visibility
+var header = document.querySelector('.site-header');
+var toTop = document.getElementById('toTop');
+window.addEventListener('scroll', function(){
+  header.classList.toggle('scrolled', window.scrollY > 10);
+  toTop.classList.toggle('show', window.scrollY > 480);
+}, { passive: true });
+toTop.addEventListener('click', function(){ window.scrollTo({ top: 0, behavior: 'smooth' }); });
+
+// reveal on scroll
+var io = new IntersectionObserver(function(entries){
+  entries.forEach(function(en){
+    if(en.isIntersecting){ en.target.classList.add('in-view'); io.unobserve(en.target); }
+  });
+}, { threshold: 0.12 });
+document.querySelectorAll('.reveal').forEach(function(el){ io.observe(el); });
+
+document.getElementById('year').textContent = new Date().getFullYear();
+</script>
+</body>
+</html>

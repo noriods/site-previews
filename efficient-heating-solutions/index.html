@@ -3,616 +3,563 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Boiler Installation &amp; Servicing in Meanwood, Leeds | Efficient Heating Solutions</title>
-<meta name="description" content="Phil at Efficient Heating Solutions fits and services Worcester Bosch boilers in Meanwood and Greater Leeds. Which? Trusted Trader. Call or WhatsApp 07868 703384 for a quote.">
-<link rel="icon" href="starter-logo/logo-square.png" type="image/png">
+<title>Efficient Heating Solutions — Boiler Installations, Servicing & Plumbing in Leeds</title>
+<meta name="description" content="Phil at Efficient Heating Solutions: Which? Trusted Trader and Worcester Bosch Accredited boiler installations, servicing and plumbing based in Meanwood, Leeds. Call 07868 703384.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,400;9..144,500;9..144,600&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,300;1,9..144,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
   :root{
-    --ink:#0b2230;
-    --navy:#003048;
-    --navy-soft:#123c52;
-    --blue-grey:#7890a8;
-    --accent:#d87830;
-    --accent-deep:#b95f1d;
-    --paper:#faf8f4;
-    --paper-warm:#f3efe7;
-    --white:#ffffff;
-    --line:rgba(0,48,72,.14);
-    --shadow:0 24px 60px -30px rgba(0,48,72,.35);
-    --serif:'Fraunces', Georgia, serif;
-    --sans:'Inter', -apple-system, sans-serif;
-    --pad:clamp(1.25rem, 5vw, 5rem);
+    --ink:#0E2436;
+    --ink-2:#132F47;
+    --paper:#FAF8F4;
+    --white:#FFFFFF;
+    --body:#3C4C5C;
+    --muted:#8A93A0;
+    --accent:#DD5A2B;
+    --amber:#F0B429;
+    --hairline:rgba(14,36,54,.14);
+    --hairline-light:rgba(250,248,244,.18);
+    --serif:"Fraunces",Georgia,serif;
+    --sans:"Inter",system-ui,sans-serif;
+    --pad:clamp(20px,5vw,72px);
   }
   *{margin:0;padding:0;box-sizing:border-box}
   html{scroll-behavior:smooth}
-  body{
-    font-family:var(--sans);
-    background:var(--paper);
-    color:var(--ink);
-    line-height:1.65;
-    font-size:1rem;
-    -webkit-font-smoothing:antialiased;
-    overflow-x:hidden;
-  }
+  body{font-family:var(--sans);color:var(--body);background:var(--paper);font-size:16px;line-height:1.7;-webkit-font-smoothing:antialiased}
+  body.locked{overflow:hidden}
   img{display:block;max-width:100%}
   a{color:inherit;text-decoration:none}
-  .wrap{width:min(1180px,100%);margin-inline:auto;padding-inline:var(--pad)}
-  .eyebrow{
-    font-size:.72rem;letter-spacing:.28em;text-transform:uppercase;
-    font-weight:600;color:var(--accent-deep);display:flex;align-items:center;gap:.75rem;
-  }
-  .eyebrow::before{content:"";width:2rem;height:1px;background:var(--accent);flex:none}
-  h1,h2,h3{font-family:var(--serif);font-weight:400;line-height:1.12;color:var(--navy);letter-spacing:-.01em}
-  h1{font-size:clamp(2.4rem,7.5vw,4.6rem)}
-  h2{font-size:clamp(1.9rem,5vw,3.2rem)}
-  h3{font-size:1.25rem;font-weight:500}
-  p{color:#3c5563}
-  .lede{font-size:clamp(1.02rem,2.2vw,1.2rem);color:#43606f;font-weight:300;max-width:52ch}
+  ul{list-style:none}
+  .container{width:min(1180px,100%);margin-inline:auto;padding-inline:var(--pad)}
+  section{scroll-margin-top:90px}
 
-  /* ---------- reveal animation ---------- */
-  .rv{opacity:0;transform:translateY(28px);transition:opacity .9s cubic-bezier(.22,1,.36,1),transform .9s cubic-bezier(.22,1,.36,1)}
-  .rv.in{opacity:1;transform:none}
-  .rv.d1{transition-delay:.12s}.rv.d2{transition-delay:.24s}.rv.d3{transition-delay:.36s}.rv.d4{transition-delay:.48s}
+  h1,h2,h3{font-family:var(--serif);color:var(--ink);font-weight:400;letter-spacing:-.02em}
+  .eyebrow{display:flex;align-items:center;gap:14px;font-size:.72rem;font-weight:600;letter-spacing:.22em;text-transform:uppercase;color:var(--muted);margin-bottom:26px}
+  .eyebrow::after{content:"";flex:0 0 42px;height:1px;background:var(--accent)}
+
+  /* ---------- buttons ---------- */
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;font-family:var(--sans);font-weight:600;font-size:.95rem;border-radius:999px;padding:14px 28px;transition:transform .25s ease,box-shadow .25s ease,background .25s ease;cursor:pointer;border:none}
+  .btn svg{width:17px;height:17px}
+  .btn:hover{transform:translateY(-2px)}
+  .btn-accent{background:var(--accent);color:#fff;box-shadow:0 8px 24px rgba(221,90,43,.28)}
+  .btn-accent:hover{box-shadow:0 12px 30px rgba(221,90,43,.38)}
+  .btn-ghost{background:transparent;color:var(--ink);border:1px solid var(--hairline)}
+  .btn-ghost:hover{border-color:var(--ink);background:rgba(14,36,54,.04)}
+  .btn-ghost-light{background:transparent;color:#F4F1EC;border:1px solid var(--hairline-light)}
+  .btn-ghost-light:hover{border-color:#F4F1EC}
 
   /* ---------- header ---------- */
-  header{
-    position:sticky;top:0;z-index:60;
-    background:var(--paper);
-    border-bottom:1px solid var(--line);
-  }
-  .header-in{display:flex;align-items:center;gap:1rem;min-height:72px}
-  .brand{display:flex;flex:1 1 auto;min-width:0;align-items:center}
-  .brand img{width:auto;height:auto;max-width:100%;max-height:48px}
-  .nav-desktop{display:none;align-items:center;gap:2rem;flex:none}
-  .nav-desktop a{font-size:.86rem;font-weight:500;color:var(--navy);letter-spacing:.02em;position:relative;padding:.25rem 0}
-  .nav-desktop a::after{content:"";position:absolute;left:0;bottom:0;width:0;height:1px;background:var(--accent);transition:width .3s ease}
-  .nav-desktop a:hover::after{width:100%}
-  .btn{
-    display:inline-flex;align-items:center;justify-content:center;gap:.55rem;
-    font-family:var(--sans);font-weight:600;font-size:.88rem;letter-spacing:.03em;
-    padding:.8rem 1.5rem;border-radius:999px;cursor:pointer;border:1px solid transparent;
-    transition:transform .25s ease, box-shadow .25s ease, background .25s ease, color .25s ease;
-  }
-  .btn:hover{transform:translateY(-2px)}
-  .btn-accent{background:var(--accent);color:#fff;box-shadow:0 10px 24px -10px rgba(216,120,48,.6)}
-  .btn-accent:hover{background:var(--accent-deep)}
-  .btn-ghost{border-color:var(--line);color:var(--navy);background:transparent}
-  .btn-ghost:hover{border-color:var(--navy)}
-  .btn-navy{background:var(--navy);color:#fff;box-shadow:0 10px 24px -12px rgba(0,48,72,.55)}
-  .btn-navy:hover{background:var(--navy-soft)}
-  .header-cta{flex:none}
-  .burger{
-    flex:none;display:inline-flex;flex-direction:column;justify-content:center;gap:5px;
-    width:44px;height:44px;background:none;border:1px solid var(--line);border-radius:999px;
-    cursor:pointer;align-items:center;padding:0;
-  }
-  .burger span{display:block;width:18px;height:1.5px;background:var(--navy);transition:transform .3s ease,opacity .3s ease}
-  .burger.open span:nth-child(1){transform:translateY(6.5px) rotate(45deg)}
-  .burger.open span:nth-child(2){opacity:0}
-  .burger.open span:nth-child(3){transform:translateY(-6.5px) rotate(-45deg)}
+  .site-header{position:sticky;top:0;z-index:40;background:var(--paper);border-bottom:1px solid var(--hairline)}
+  .header-inner{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px 0}
+  .brand{display:flex;flex-direction:column;line-height:1.15;min-width:0}
+  .brand-name{font-family:var(--serif);font-size:1.08rem;color:var(--ink);letter-spacing:-.01em;white-space:nowrap}
+  .brand-name em{font-style:italic;color:var(--accent)}
+  .brand-sub{font-size:.62rem;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--muted);margin-top:4px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .header-actions{display:flex;align-items:center;gap:12px}
+  .header-call{padding:11px 24px}
+  .desktop-nav{display:none}
+  .desktop-nav a{font-size:.85rem;font-weight:500;color:var(--ink);margin-right:28px;position:relative}
+  .desktop-nav a::after{content:"";position:absolute;left:0;bottom:-6px;width:0;height:1px;background:var(--accent);transition:width .3s ease}
+  .desktop-nav a:hover::after{width:100%}
+  .menu-toggle{display:flex;align-items:center;justify-content:center;width:44px;height:44px;border:1px solid var(--hairline);border-radius:999px;background:transparent;color:var(--ink);cursor:pointer}
+  .menu-toggle svg{width:20px;height:20px}
+  .menu-toggle .ic-close{display:none}
+  .menu-toggle[aria-expanded="true"] .ic-open{display:none}
+  .menu-toggle[aria-expanded="true"] .ic-close{display:block}
 
-  .mobile-nav{
-    position:fixed;inset:72px 0 auto 0;z-index:55;background:var(--paper);
-    border-bottom:1px solid var(--line);padding:1.25rem var(--pad) 2rem;
-    transform:translateY(-110%);transition:transform .4s cubic-bezier(.22,1,.36,1);
-    display:flex;flex-direction:column;gap:.25rem;box-shadow:0 30px 50px -30px rgba(0,48,72,.25);
-  }
-  .mobile-nav.open{transform:none}
-  .mobile-nav a{padding:.85rem 0;font-family:var(--serif);font-size:1.35rem;color:var(--navy);border-bottom:1px solid var(--line)}
-  .mobile-nav .btn{margin-top:1.25rem;width:100%}
-  .scrim{position:fixed;inset:0;z-index:50;background:rgba(11,34,48,.35);opacity:0;pointer-events:none;transition:opacity .35s ease}
-  .scrim.on{opacity:1;pointer-events:auto}
+  /* ---------- mobile menu ---------- */
+  .mobile-menu{position:fixed;inset:0;z-index:60;background:var(--ink);color:#F4F1EC;transform:translateY(-102%);transition:transform .5s cubic-bezier(.22,1,.36,1);overflow-y:auto;padding:var(--pad)}
+  .mobile-menu.open{transform:none}
+  .mm-top{display:flex;align-items:center;justify-content:space-between;margin-bottom:48px}
+  .mm-brand{font-family:var(--serif);font-size:1.1rem;color:#F4F1EC}
+  .mm-brand em{font-style:italic;color:var(--accent)}
+  .mm-close{display:flex;align-items:center;justify-content:center;width:44px;height:44px;border:1px solid var(--hairline-light);border-radius:999px;background:transparent;color:#F4F1EC;cursor:pointer}
+  .mm-close svg{width:20px;height:20px}
+  .mobile-menu nav{display:flex;flex-direction:column;gap:6px}
+  .mobile-menu nav a{font-family:var(--serif);font-size:2rem;padding:12px 0;border-bottom:1px solid var(--hairline-light);color:#F4F1EC}
+  .mobile-menu nav a span{font-family:var(--sans);font-size:.7rem;letter-spacing:.2em;color:var(--accent);vertical-align:super;margin-right:10px}
+  .mm-actions{display:flex;flex-direction:column;gap:12px;margin-top:40px}
+  .mm-foot{margin-top:36px;font-size:.8rem;color:rgba(244,241,236,.6);letter-spacing:.05em}
 
   /* ---------- hero ---------- */
-  .hero{position:relative;overflow:hidden}
-  .hero-grid{display:grid;gap:2.5rem;padding-block:3rem 3.5rem;align-items:center}
-  .hero-media{position:relative;border-radius:14px;overflow:hidden;box-shadow:var(--shadow);aspect-ratio:4/3}
-  .hero-media img{width:100%;height:100%;object-fit:cover}
-  .hero-copy .lede{margin-top:1.25rem}
-  .rating{
-    display:inline-flex;align-items:center;gap:.65rem;margin-top:1.75rem;
-    background:var(--white);border:1px solid var(--line);border-radius:999px;
-    padding:.55rem 1.1rem .55rem .7rem;box-shadow:0 8px 24px -16px rgba(0,48,72,.3);
-  }
-  .rating .stars{display:flex;gap:1px;color:var(--accent)}
-  .rating .stars svg{width:15px;height:15px;fill:currentColor;stroke:none}
-  .rating b{font-size:.9rem;color:var(--navy)}
-  .rating span{font-size:.78rem;color:var(--blue-grey)}
-  .hero-actions{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:1.75rem}
-  .hero-note{margin-top:1rem;font-size:.82rem;color:var(--blue-grey);display:flex;align-items:center;gap:.5rem}
-  .hero-note svg{width:15px;height:15px;color:var(--accent-deep)}
-  .hero-float{
-    position:absolute;left:1rem;bottom:1rem;background:rgba(255,255,255,.92);backdrop-filter:blur(6px);
-    border-radius:10px;padding:.8rem 1rem;display:flex;gap:.7rem;align-items:center;
-    box-shadow:0 14px 30px -18px rgba(0,48,72,.4);max-width:calc(100% - 2rem);
-  }
-  .hero-float svg{width:20px;height:20px;color:var(--accent-deep);flex:none}
-  .hero-float b{display:block;font-size:.82rem;color:var(--navy);line-height:1.3}
-  .hero-float span{font-size:.72rem;color:var(--blue-grey)}
+  .hero{position:relative;background:var(--ink);color:#F4F1EC;overflow:hidden}
+  .glow{position:absolute;border-radius:50%;filter:blur(90px);pointer-events:none}
+  .glow-1{background:rgba(221,90,43,.55);width:340px;height:340px;top:-120px;left:-120px;animation:drift 14s ease-in-out infinite alternate}
+  .glow-2{background:rgba(46,110,158,.5);width:420px;height:420px;bottom:-160px;right:-140px;animation:drift 18s ease-in-out infinite alternate-reverse}
+  @keyframes drift{from{transform:translate(0,0)}to{transform:translate(40px,26px)}}
+  .hero-grid{position:relative;display:grid;gap:44px;padding:64px 0 72px}
+  .hero-badge{display:inline-flex;align-items:center;gap:9px;border:1px solid var(--hairline-light);border-radius:999px;padding:8px 18px;font-size:.72rem;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:rgba(244,241,236,.85)}
+  .hero-badge svg{width:15px;height:15px;color:var(--accent)}
+  .hero h1{font-size:clamp(2.6rem,10.5vw,4.8rem);line-height:1.04;margin:26px 0 22px;color:#F4F1EC}
+  .hero h1 em{font-style:italic;color:var(--accent)}
+  .hero-copy{max-width:46ch;color:rgba(244,241,236,.78);font-size:1.02rem}
+  .hero-ctas{display:flex;flex-wrap:wrap;gap:14px;margin:32px 0 30px}
+  .hero-rating{display:flex;align-items:center;gap:12px;font-size:.85rem;color:rgba(244,241,236,.75)}
+  .hero-media{position:relative}
+  .hero-media img{width:100%;height:min(62vw,420px);object-fit:cover;border-radius:4px}
+  .hero-media::after{content:"";position:absolute;inset:14px -14px -14px 14px;border:1px solid var(--hairline-light);border-radius:4px;z-index:-1}
+  .fade-up{opacity:0;transform:translateY(26px);animation:fadeUp .9s cubic-bezier(.22,1,.36,1) forwards}
+  @keyframes fadeUp{to{opacity:1;transform:none}}
+
+  /* ---------- stars ---------- */
+  .stars{display:inline-flex;gap:2px;color:var(--amber)}
+  .stars svg{width:15px;height:15px;fill:currentColor;stroke-width:0}
 
   /* ---------- trust strip ---------- */
-  .trust{background:var(--navy);color:#d8d8d8}
-  .trust-in{display:grid;gap:0;padding-block:0}
-  .trust-item{
-    display:flex;gap:1rem;align-items:flex-start;padding:1.5rem 0;
-    border-bottom:1px solid rgba(216,216,216,.14);
-  }
-  .trust-item:last-child{border-bottom:none}
-  .trust-item svg{width:22px;height:22px;color:var(--accent);flex:none;margin-top:.15rem}
-  .trust-item b{display:block;color:#fff;font-weight:500;font-size:.95rem}
-  .trust-item span{font-size:.84rem;color:#9fb3bf;font-weight:300}
+  .trust{background:var(--white);border-bottom:1px solid var(--hairline)}
+  .trust-grid{display:grid;grid-template-columns:1fr 1fr;padding:0}
+  .trust-item{padding:26px 8px;border-right:1px solid var(--hairline);border-bottom:1px solid var(--hairline);display:flex;flex-direction:column;gap:6px;align-items:flex-start}
+  .trust-item:nth-child(2n){border-right:none}
+  .trust-item:nth-child(n+3){border-bottom:none}
+  .trust-item svg{width:20px;height:20px;color:var(--accent)}
+  .trust-item strong{font-family:var(--serif);font-weight:500;font-size:1.05rem;color:var(--ink);letter-spacing:-.01em}
+  .trust-item span{font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
 
-  /* ---------- sections ---------- */
-  section{padding-block:clamp(3.5rem,9vw,6.5rem)}
-  .sec-head{max-width:640px}
-  .sec-head h2{margin-top:1rem}
-  .sec-head .lede{margin-top:1rem}
+  /* ---------- about ---------- */
+  .about{padding:88px 0 0}
+  .about-grid{display:grid;gap:48px;align-items:center}
+  .about-media{position:relative;max-width:520px}
+  .about-media .main{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:4px}
+  .about-media .inset{position:absolute;right:-10px;bottom:-40px;width:46%;aspect-ratio:1/1;object-fit:cover;border-radius:4px;border:6px solid var(--paper)}
+  .about h2{font-size:clamp(1.9rem,6vw,3rem);line-height:1.15;margin-bottom:22px}
+  .about h2 em{font-style:italic;color:var(--accent)}
+  .about p{margin-bottom:18px;max-width:52ch}
+  .about-sig{margin-top:28px;display:flex;align-items:center;gap:16px}
+  .about-sig .sig-line{width:42px;height:1px;background:var(--accent)}
+  .about-sig strong{font-family:var(--serif);font-weight:500;color:var(--ink);font-size:1.05rem;display:block}
+  .about-sig span{font-size:.75rem;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
 
-  /* about — asymmetric editorial */
-  .about-grid{display:grid;gap:2.5rem;margin-top:3rem}
-  .about-media{display:grid;grid-template-columns:1.6fr 1fr;gap:1rem;align-items:start}
-  .about-media figure{overflow:hidden;border-radius:12px;box-shadow:var(--shadow)}
-  .about-media .tall{aspect-ratio:3/4}
-  .about-media .short{aspect-ratio:3/3.4;margin-top:2.5rem}
-  .about-media img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s cubic-bezier(.22,1,.36,1)}
-  .about-media figure:hover img{transform:scale(1.04)}
-  .about-badge{
-    display:inline-flex;align-items:center;gap:.6rem;margin-top:1.5rem;
-    background:var(--white);border:1px solid var(--line);border-radius:999px;
-    padding:.5rem 1.1rem;font-size:.82rem;color:var(--navy);font-weight:500;
-  }
-  .about-badge svg{width:16px;height:16px;color:var(--accent-deep)}
-  .about-copy p+p{margin-top:1rem}
-  .sig{margin-top:2rem;display:flex;align-items:center;gap:1rem}
-  .sig .rule{flex:none;width:2.5rem;height:1px;background:var(--accent)}
-  .sig b{font-family:var(--serif);font-size:1.15rem;font-weight:500;color:var(--navy)}
-  .sig span{display:block;font-size:.78rem;color:var(--blue-grey)}
+  /* ---------- services ---------- */
+  .services{padding:96px 0 0}
+  .services-head{max-width:60ch;margin-bottom:52px}
+  .services-head h2{font-size:clamp(1.9rem,6vw,3rem);line-height:1.15}
+  .service-row{display:grid;grid-template-columns:auto 1fr;gap:20px;padding:30px 0;border-top:1px solid var(--hairline);align-items:start;transition:background .3s ease}
+  .service-row:last-child{border-bottom:1px solid var(--hairline)}
+  .service-row .num{font-family:var(--serif);font-style:italic;font-size:.95rem;color:var(--muted);padding-top:6px;min-width:34px}
+  .service-row .ic{width:46px;height:46px;border:1px solid var(--hairline);border-radius:999px;display:flex;align-items:center;justify-content:center;color:var(--accent);flex-shrink:0}
+  .service-row .ic svg{width:19px;height:19px}
+  .service-row h3{font-size:1.25rem;margin-bottom:8px}
+  .service-row p{font-size:.95rem;max-width:56ch}
 
-  /* services */
-  .services{background:var(--paper-warm)}
-  .svc-list{margin-top:3rem;border-top:1px solid var(--line)}
-  .svc{
-    display:grid;grid-template-columns:auto 1fr;gap:1.25rem;align-items:start;
-    padding:1.75rem 0;border-bottom:1px solid var(--line);
-    transition:padding-left .35s ease;
-  }
-  .svc:hover{padding-left:.75rem}
-  .svc-num{
-    font-family:var(--serif);font-size:.95rem;color:var(--accent-deep);
-    padding-top:.35rem;width:2.2rem;flex:none;
-  }
-  .svc h3{display:flex;align-items:center;gap:.6rem}
-  .svc h3 svg{width:18px;height:18px;color:var(--navy);flex:none}
-  .svc p{margin-top:.4rem;font-size:.94rem;max-width:56ch}
+  /* ---------- gallery ---------- */
+  .gallery{padding:96px 0 0}
+  .gallery-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  .gallery-grid img{width:100%;height:100%;object-fit:cover;border-radius:4px}
+  .g1{aspect-ratio:3/4}
+  .g2{aspect-ratio:3/4;margin-top:26px}
+  .g3{aspect-ratio:1/1}
+  .g4{aspect-ratio:1/1;margin-top:26px}
+  .g5{aspect-ratio:3/4}
+  .g6{aspect-ratio:3/4;margin-top:26px}
 
-  /* gallery band */
-  .gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:3rem}
-  .gallery figure{overflow:hidden;border-radius:10px;aspect-ratio:1/1.05;box-shadow:0 16px 40px -26px rgba(0,48,72,.4)}
-  .gallery img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s cubic-bezier(.22,1,.36,1)}
-  .gallery figure:hover img{transform:scale(1.05)}
-  .gallery figcaption{
-    font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:var(--blue-grey);
-    margin-top:.7rem;text-align:left;
-  }
+  /* ---------- reviews ---------- */
+  .reviews{padding:96px 0 0}
+  .reviews-head{max-width:62ch;margin-bottom:52px}
+  .reviews-head h2{font-size:clamp(1.9rem,6vw,3rem);line-height:1.15;margin-bottom:16px}
+  .reviews-head p{font-size:.95rem}
+  .reviews-grid{display:grid;gap:16px}
+  .review{background:var(--white);border:1px solid var(--hairline);border-radius:6px;padding:30px 28px;display:flex;flex-direction:column;gap:16px}
+  .review blockquote{font-family:var(--serif);font-size:1.02rem;line-height:1.6;color:var(--ink);font-weight:300;flex:1}
+  .review cite{font-style:normal;font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
 
-  /* reviews */
-  .reviews-grid{display:grid;gap:1.25rem;margin-top:3rem}
-  .review{
-    background:var(--white);border:1px solid var(--line);border-radius:14px;
-    padding:1.75rem;box-shadow:0 18px 40px -32px rgba(0,48,72,.4);
-    display:flex;flex-direction:column;
-  }
-  .review .stars{display:flex;gap:2px;color:var(--accent);margin-bottom:1rem}
-  .review .stars svg{width:14px;height:14px;fill:currentColor;stroke:none}
-  .review blockquote{font-family:var(--serif);font-size:1.02rem;font-weight:300;color:#2f4a58;line-height:1.6;flex:1}
-  .review cite{margin-top:1.25rem;font-style:normal;font-size:.82rem;color:var(--navy);font-weight:600;display:flex;align-items:center;gap:.5rem}
-  .review cite::before{content:"";width:1.25rem;height:1px;background:var(--accent)}
-  .review cite span{font-weight:400;color:var(--blue-grey)}
+  /* ---------- CTA band ---------- */
+  .cta-band{margin-top:96px;background:var(--ink);color:#F4F1EC;position:relative;overflow:hidden}
+  .cta-inner{position:relative;padding:80px 0;text-align:center}
+  .cta-inner h2{color:#F4F1EC;font-size:clamp(2rem,7.5vw,3.4rem);line-height:1.12;max-width:18ch;margin:0 auto 14px}
+  .cta-inner h2 em{font-style:italic;color:var(--accent)}
+  .cta-inner p{color:rgba(244,241,236,.72);max-width:52ch;margin:0 auto 34px}
+  .cta-phone{display:block;font-family:var(--serif);font-size:clamp(1.7rem,7vw,2.6rem);color:#F4F1EC;margin-bottom:30px;letter-spacing:.01em}
+  .cta-phone:hover{color:var(--accent)}
+  .cta-actions{display:flex;flex-wrap:wrap;gap:14px;justify-content:center}
 
-  /* contact */
-  .contact{background:var(--navy);color:#d8d8d8}
-  .contact h2{color:#fff}
-  .contact .eyebrow{color:var(--accent)}
-  .contact .lede{color:#aebfca}
-  .contact-grid{display:grid;gap:2.5rem;margin-top:3rem}
-  .contact-card{display:grid;gap:1.5rem;align-content:start}
-  .c-line{display:flex;gap:1rem;align-items:flex-start;padding-bottom:1.5rem;border-bottom:1px solid rgba(216,216,216,.14)}
-  .c-line svg{width:20px;height:20px;color:var(--accent);flex:none;margin-top:.2rem}
-  .c-line b{display:block;color:#fff;font-weight:500;font-size:.95rem}
-  .c-line p,.c-line a{font-size:.9rem;color:#aebfca}
-  .c-line a:hover{color:#fff}
-  .hours{display:grid;gap:.45rem;font-size:.9rem}
-  .hours div{display:flex;justify-content:space-between;gap:1rem;color:#aebfca}
-  .hours div span:last-child{color:#fff;font-weight:400}
-  .hours .closed span:last-child{color:var(--accent)}
-  .map-embed{border-radius:14px;overflow:hidden;box-shadow:var(--shadow);min-height:320px;border:0;filter:saturate(.92)}
-  .map-embed iframe{width:100%;height:100%;min-height:320px;border:0;display:block}
-  .contact-actions{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:.5rem}
+  /* ---------- contact ---------- */
+  .contact{padding:96px 0 88px}
+  .contact-grid{display:grid;gap:44px}
+  .contact h2{font-size:clamp(1.9rem,6vw,3rem);line-height:1.15;margin-bottom:20px}
+  .contact-list{display:flex;flex-direction:column;gap:22px;margin:34px 0}
+  .contact-item{display:flex;gap:16px;align-items:flex-start}
+  .contact-item .ic{width:44px;height:44px;border:1px solid var(--hairline);border-radius:999px;display:flex;align-items:center;justify-content:center;color:var(--accent);flex-shrink:0}
+  .contact-item .ic svg{width:18px;height:18px}
+  .contact-item strong{display:block;font-weight:600;color:var(--ink);font-size:.95rem}
+  .contact-item p{font-size:.92rem;margin-top:2px}
+  .contact-item a.tel{font-family:var(--serif);font-size:1.25rem;color:var(--ink)}
+  .contact-item a.tel:hover{color:var(--accent)}
+  .hours{width:100%;border-collapse:collapse;font-size:.9rem}
+  .hours td{padding:7px 0;border-bottom:1px solid var(--hairline)}
+  .hours td:first-child{color:var(--body)}
+  .hours td:last-child{text-align:right;color:var(--ink);font-weight:500}
+  .hours .closed td:last-child{color:var(--muted)}
+  .map-wrap{border-radius:6px;overflow:hidden;border:1px solid var(--hairline);min-height:340px}
+  .map-wrap iframe{width:100%;height:100%;min-height:340px;border:0;display:block;filter:none}
 
-  /* footer */
-  footer{background:var(--paper);border-top:1px solid var(--line);padding-block:2.5rem 2rem}
-  .footer-in{display:flex;flex-direction:column;gap:1.5rem;align-items:flex-start}
-  .footer-brand img{max-height:42px;width:auto;height:auto;max-width:100%}
-  .footer-meta{font-size:.8rem;color:var(--blue-grey);display:grid;gap:.25rem}
-  .footer-nav{display:flex;flex-wrap:wrap;gap:1.5rem;font-size:.82rem;color:var(--navy);font-weight:500}
-  .footer-nav a:hover{color:var(--accent-deep)}
-  .fine{border-top:1px solid var(--line);margin-top:1.75rem;padding-top:1.25rem;font-size:.74rem;color:#8aa0ad;display:flex;flex-wrap:wrap;gap:1rem;justify-content:space-between}
+  /* ---------- footer ---------- */
+  .site-footer{background:var(--ink);color:rgba(244,241,236,.7);padding:64px 0 40px}
+  .footer-grid{display:grid;gap:40px;padding-bottom:44px;border-bottom:1px solid var(--hairline-light)}
+  .footer-brand .brand-name{color:#F4F1EC;font-size:1.2rem}
+  .footer-brand p{font-size:.88rem;max-width:34ch;margin-top:14px}
+  .footer-col h4{font-family:var(--sans);font-size:.72rem;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:rgba(244,241,236,.55);margin-bottom:18px}
+  .footer-col li{margin-bottom:10px}
+  .footer-col a{font-size:.9rem;transition:color .25s ease}
+  .footer-col a:hover{color:var(--accent)}
+  .footer-col p,.footer-col address{font-style:normal;font-size:.9rem;line-height:1.8}
+  .footer-bottom{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;padding-top:26px;font-size:.78rem;color:rgba(244,241,236,.45)}
 
-  /* WhatsApp FAB */
-  .wa-fab{
-    position:fixed;right:1.1rem;bottom:1.1rem;z-index:70;
-    width:56px;height:56px;border-radius:999px;background:#25d366;color:#fff;
-    display:flex;align-items:center;justify-content:center;
-    box-shadow:0 14px 30px -10px rgba(37,211,102,.55);
-    transition:transform .25s ease,box-shadow .25s ease;
-  }
-  .wa-fab:hover{transform:translateY(-3px) scale(1.04)}
-  .wa-fab svg{width:28px;height:28px}
+  /* ---------- WhatsApp FAB ---------- */
+  .wa-fab{position:fixed;right:18px;bottom:18px;z-index:50;width:58px;height:58px;border-radius:50%;background:#25D366;color:#fff;display:flex;align-items:center;justify-content:center;box-shadow:0 10px 28px rgba(0,0,0,.28);transition:transform .25s ease}
+  .wa-fab:hover{transform:scale(1.08)}
+  .wa-fab svg{width:27px;height:27px}
+  .wa-fab::before{content:"";position:absolute;inset:0;border-radius:50%;border:2px solid #25D366;animation:pulse 2.4s ease-out infinite}
+  @keyframes pulse{0%{transform:scale(1);opacity:.6}100%{transform:scale(1.55);opacity:0}}
+
+  /* ---------- reveal on scroll ---------- */
+  .reveal{opacity:0;transform:translateY(30px);transition:opacity .9s cubic-bezier(.22,1,.36,1),transform .9s cubic-bezier(.22,1,.36,1)}
+  .reveal.in{opacity:1;transform:none}
+  .reviews-grid .reveal:nth-child(2){transition-delay:.08s}
+  .reviews-grid .reveal:nth-child(3){transition-delay:.05s}
+  .reviews-grid .reveal:nth-child(4){transition-delay:.13s}
 
   /* ---------- desktop ---------- */
-  @media(min-width:760px){
-    .hero-grid{grid-template-columns:1.05fr .95fr;gap:3.5rem;padding-block:4.5rem 5rem}
-    .hero-copy{order:1}
-    .hero-media{order:2;aspect-ratio:4/4.6}
-    .trust-in{grid-template-columns:repeat(3,1fr);gap:2.5rem;padding-block:2.75rem}
-    .trust-item{border-bottom:none;flex-direction:column;gap:.75rem}
-    .about-grid{grid-template-columns:1fr 1fr;gap:4.5rem;align-items:center}
-    .about-copy{padding-right:1rem}
-    .svc-list{display:grid;grid-template-columns:1fr 1fr;column-gap:3.5rem}
-    .svc:nth-last-child(-n+2){border-bottom:none}
-    .reviews-grid{grid-template-columns:repeat(2,1fr)}
-    .reviews-grid .rv:nth-child(3){grid-column:1/-1;max-width:calc(50% - .65rem)}
-    .contact-grid{grid-template-columns:.9fr 1.1fr;gap:4rem}
-    .footer-in{flex-direction:row;align-items:center;justify-content:space-between}
+  @media(min-width:720px){
+    .trust-grid{grid-template-columns:repeat(4,1fr)}
+    .trust-item{border-bottom:none;padding:34px 24px}
+    .trust-item:nth-child(2n){border-right:1px solid var(--hairline)}
+    .trust-item:last-child{border-right:none}
+    .reviews-grid{grid-template-columns:1fr 1fr;gap:20px}
+    .reviews-grid .review:nth-child(even){transform:translateY(28px)}
+    .reviews-grid .review:nth-child(even).in{transform:translateY(28px)}
+    .gallery-grid{grid-template-columns:repeat(2,1fr);gap:22px}
+    .contact-grid{grid-template-columns:1fr 1fr;align-items:start}
   }
-  @media(min-width:1000px){
-    .nav-desktop{display:flex}
-    .burger{display:none}
-    .header-cta{display:inline-flex}
-    .reviews-grid{grid-template-columns:repeat(3,1fr)}
-    .reviews-grid .rv:nth-child(3){grid-column:auto;max-width:none}
-    .gallery{grid-template-columns:repeat(3,1fr)}
-  }
-  @media(max-width:999px){
-    .header-cta{display:none}
-    .gallery{grid-template-columns:repeat(2,1fr)}
-    .gallery figure:nth-child(5){display:none}
-  }
-  @media(max-width:520px){
-    .about-media{grid-template-columns:1fr}
-    .about-media .short{display:none}
-    .gallery{grid-template-columns:1fr 1fr}
-    .gallery figure:nth-child(3){display:none}
-  }
-  @media(prefers-reduced-motion:reduce){
-    .rv{opacity:1;transform:none;transition:none}
-    html{scroll-behavior:auto}
+  @media(min-width:900px){
+    .brand-sub{display:block}
+    .desktop-nav{display:block}
+    .menu-toggle{display:none}
+    .mobile-menu{display:none}
+    .hero-grid{grid-template-columns:1.05fr .95fr;align-items:center;gap:60px;padding:104px 0 116px}
+    .hero-media img{height:520px}
+    .hero-media{transform:translateY(-18px)}
+    .about-grid{grid-template-columns:.9fr 1.1fr;gap:80px}
+    .about{padding-top:112px}
+    .services{padding-top:120px}
+    .gallery{padding-top:120px}
+    .reviews{padding-top:120px}
+    .services .service-row{grid-template-columns:34px 46px 1fr;gap:28px;padding:38px 0}
+    .cta-band{margin-top:120px}
+    .contact{padding:120px 0 104px}
+    .footer-grid{grid-template-columns:1.4fr 1fr 1fr}
   }
 </style>
-<style data-starter-logo-fit>img[src*="starter-logo/logo-"]{object-fit:contain!important;object-position:left center}</style></head>
+</head>
 <body>
 
-<header>
-  <div class="wrap header-in">
+<!-- ================= HEADER ================= -->
+<header class="site-header">
+  <div class="container header-inner">
     <a class="brand" href="#top" aria-label="Efficient Heating Solutions — home">
-      <img src="starter-logo/logo-wide.png" alt="Efficient Heating Solutions" width="1209" height="166">
+      <span class="brand-name">Efficient <em>Heating</em> Solutions</span>
+      <span class="brand-sub">Boiler installations, servicing &amp; plumbing</span>
     </a>
-    <nav class="nav-desktop" aria-label="Primary">
-      <a href="#about">About</a>
-      <a href="#services">Services</a>
-      <a href="#reviews">Reviews</a>
-      <a href="#contact">Contact</a>
-    </nav>
-    <a class="btn btn-accent header-cta" href="tel:07868703384">
-      <i data-lucide="phone" style="width:15px;height:15px"></i>Call
-    </a>
-    <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false" aria-controls="mobileNav">
-      <span></span><span></span><span></span>
-    </button>
+    <div class="header-actions">
+      <nav class="desktop-nav" aria-label="Primary">
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#reviews">Reviews</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <a class="btn btn-accent header-call" href="tel:07868703384" aria-label="Call Phil on 07868 703384">Call</a>
+      <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-label="Open menu">
+        <i data-lucide="menu" class="ic-open"></i>
+        <i data-lucide="x" class="ic-close"></i>
+      </button>
+    </div>
   </div>
 </header>
 
-<nav class="mobile-nav" id="mobileNav" aria-label="Mobile">
-  <a href="#about">About</a>
-  <a href="#services">Services</a>
-  <a href="#reviews">Reviews</a>
-  <a href="#contact">Contact</a>
-  <a class="btn btn-accent" href="tel:07868703384"><i data-lucide="phone" style="width:15px;height:15px"></i>Call Phil</a>
-</nav>
-<div class="scrim" id="scrim"></div>
+<!-- ================= MOBILE MENU ================= -->
+<div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+  <div class="mm-top">
+    <span class="mm-brand">Efficient <em>Heating</em> Solutions</span>
+    <button class="mm-close" id="menuClose" aria-label="Close menu"><i data-lucide="x"></i></button>
+  </div>
+  <nav aria-label="Mobile">
+    <a href="#about"><span>01</span>About</a>
+    <a href="#services"><span>02</span>Services</a>
+    <a href="#reviews"><span>03</span>Reviews</a>
+    <a href="#contact"><span>04</span>Contact</a>
+  </nav>
+  <div class="mm-actions">
+    <a class="btn btn-accent" href="tel:07868703384"><i data-lucide="phone"></i>Call Phil on 07868 703384</a>
+    <a class="btn btn-ghost-light" href="https://wa.me/447868703384" target="_blank" rel="noopener"><i data-lucide="message-circle"></i>Message on WhatsApp</a>
+  </div>
+  <p class="mm-foot">Based in Meanwood, Leeds · Serving Meanwood &amp; Greater Leeds</p>
+</div>
 
 <main id="top">
 
-  <!-- HERO -->
-  <section class="hero" style="padding-block:0">
-    <div class="wrap hero-grid">
-      <div class="hero-copy">
-        <p class="eyebrow rv in">Meanwood &middot; Leeds</p>
-        <h1 class="rv in d1" style="margin-top:1.1rem">New boilers, servicing and plumbing in Meanwood, Leeds.</h1>
-        <p class="lede rv in d2">Phil is a Which? Trusted Trader and Worcester Bosch Accredited heating engineer. He fits new combi boilers, does yearly services and comes out fast when plumbing goes wrong.</p>
-        <div class="rating rv in d3">
-          <div class="stars" aria-hidden="true">
-            <i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i>
+  <!-- ================= HERO ================= -->
+  <section class="hero">
+    <div class="glow glow-1"></div>
+    <div class="glow glow-2"></div>
+    <div class="container hero-grid">
+      <div>
+        <span class="hero-badge fade-up" style="animation-delay:.05s"><i data-lucide="badge-check"></i>Worcester Bosch Accredited Installer</span>
+        <h1 class="fade-up" style="animation-delay:.15s">New boilers, servicing and plumbing in <em>Meanwood, Leeds</em></h1>
+        <p class="hero-copy fade-up" style="animation-delay:.28s">Efficient Heating Solutions is run by Phil, a Which? Trusted Trader and Worcester Bosch accredited heating engineer. Leeds families have trusted him for over ten years. He fits combi boilers at short notice, services boilers and handles emergency plumbing call-outs. Every job is left tidy and done right.</p>
+        <div class="hero-ctas fade-up" style="animation-delay:.4s">
+          <a class="btn btn-accent" href="tel:07868703384"><i data-lucide="phone"></i>Call Phil on 07868 703384</a>
+          <a class="btn btn-ghost-light" href="https://wa.me/447868703384" target="_blank" rel="noopener"><i data-lucide="message-circle"></i>WhatsApp a quote request</a>
+        </div>
+        <div class="hero-rating fade-up" style="animation-delay:.52s">
+          <span class="stars" aria-hidden="true"><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i></span>
+          <span>4.7 stars from 48 verified Google reviews</span>
+        </div>
+      </div>
+      <div class="hero-media fade-up" style="animation-delay:.35s">
+        <img src="./images/image-customer-7fefb2e934.webp" alt="Efficient Heating Solutions van parked outside a customer's home in Leeds" loading="eager" fetchpriority="high" srcset="images/optimized/image-customer-7fefb2e934.webp-480w.webp 480w, images/optimized/image-customer-7fefb2e934.webp-960w.webp 960w" style="object-position: 25% 50% !important;">
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= TRUST STRIP ================= -->
+  <section class="trust" aria-label="Credentials">
+    <div class="container">
+      <div class="trust-grid">
+        <div class="trust-item reveal"><i data-lucide="award"></i><strong>10+ years</strong><span>Serving Leeds homes</span></div>
+        <div class="trust-item reveal"><i data-lucide="shield-check"></i><strong>Which? Trusted Trader</strong><span>Vetted &amp; audited</span></div>
+        <div class="trust-item reveal"><i data-lucide="flame"></i><strong>Worcester Bosch</strong><span>Accredited installer</span></div>
+        <div class="trust-item reveal"><i data-lucide="star"></i><strong>4.7 / 5</strong><span>48 Google reviews</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= ABOUT ================= -->
+  <section class="about" id="about">
+    <div class="container about-grid">
+      <div class="about-media reveal">
+        <img class="main" src="./images/image-customer-23801fd816.webp" alt="Phil of Efficient Heating Solutions working on a boiler installation" loading="lazy" decoding="async" srcset="images/optimized/image-customer-23801fd816.webp-480w.webp 480w, images/optimized/image-customer-23801fd816.webp-960w.webp 960w">
+        <img class="inset" src="./images/image-customer-dfa935374f.webp" alt="Detail of neat pipework completed by Efficient Heating Solutions" loading="lazy" decoding="async" srcset="images/optimized/image-customer-dfa935374f.webp-480w.webp 480w, images/optimized/image-customer-dfa935374f.webp-960w.webp 960w" style="object-position: 50% 32% !important;">
+      </div>
+      <div class="reveal">
+        <p class="eyebrow">About</p>
+        <h2>Meet Phil, your local heating engineer in Meanwood</h2>
+        <p>Based in Meanwood, Leeds, Efficient Heating Solutions is run by Phil, a Which? Trusted Trader and Worcester Bosch accredited heating engineer trusted by local families for over ten years.</p>
+        <p>From rapid short-notice combi boiler replacements and neat pipework rerouting to annual boiler servicing and emergency plumbing call-outs, Phil delivers tidy workmanship at fair, competitive prices. He doesn't leave until everything is exactly as it should be.</p>
+        <div class="about-sig">
+          <span class="sig-line"></span>
+          <div>
+            <strong>Phil</strong>
+            <span>Owner &amp; heating engineer</span>
           </div>
-          <b>4.7</b><span>48 verified Google reviews</span>
-        </div>
-        <div class="hero-actions rv in d3">
-          <a class="btn btn-accent" href="tel:07868703384"><i data-lucide="phone" style="width:15px;height:15px"></i>Call now</a>
-          <a class="btn btn-ghost" href="#contact">Get a quote</a>
-        </div>
-        <p class="hero-note rv in d4"><i data-lucide="message-circle"></i>Or message Phil on WhatsApp. He replies fast.</p>
-      </div>
-      <div class="hero-media rv in d2">
-        <img src="./images/image-customer-7fefb2e934.webp" alt="A newly installed Worcester Bosch combi boiler, neatly finished" fetchpriority="high">
-        <div class="hero-float">
-          <i data-lucide="flame"></i>
-          <div><b>Worcester Bosch Accredited</b><span>Installations &middot; Servicing &middot; Plumbing</span></div>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- TRUST STRIP -->
-  <div class="trust">
-    <div class="wrap trust-in">
-      <div class="trust-item rv">
-        <i data-lucide="badge-check"></i>
-        <div><b>Which? Trusted Trader</b><span>Vetted and endorsed, with the reviews to prove it.</span></div>
-      </div>
-      <div class="trust-item rv d1">
-        <i data-lucide="award"></i>
-        <div><b>Worcester Bosch Accredited</b><span>Accredited installations and servicing on Worcester Bosch boilers.</span></div>
-      </div>
-      <div class="trust-item rv d2">
-        <i data-lucide="clock"></i>
-        <div><b>Over 10 years in Leeds</b><span>Boilers fitted and serviced for the same families, year after year.</span></div>
-      </div>
-    </div>
-  </div>
-
-  <!-- ABOUT -->
-  <section id="about">
-    <div class="wrap about-grid">
-      <div class="about-media rv">
-        <figure class="tall"><img src="./images/image-customer-23801fd816.webp" alt="Phil at work on a boiler installation" loading="lazy"></figure>
-        <figure class="short"><img src="./images/image-customer-dfa935374f.webp" alt="Neatly routed heating pipework" loading="lazy"></figure>
-      </div>
-      <div class="about-copy">
-        <p class="eyebrow rv">About Phil</p>
-        <h2 class="rv d1">Meet Phil, your local heating engineer.</h2>
-        <div class="rv d2" style="margin-top:1.25rem">
-          <p>Efficient Heating Solutions is based at 25 Woodlea Grove in Meanwood, Leeds, and it is run by Phil. He is a Which? Trusted Trader and Worcester Bosch Accredited heating engineer who has looked after local families for over ten years.</p>
-          <p>From rapid short-notice combi boiler replacements and neat pipework rerouting to annual boiler servicing and emergency plumbing call-outs, Phil delivers tidy workmanship at fair, competitive prices. The same person quotes the job, fits the job and stands behind the job.</p>
-        </div>
-        <div class="about-badge rv d3"><i data-lucide="shield-check"></i>Gas Safe registered &amp; fully insured</div>
-        <div class="sig rv d3">
-          <span class="rule"></span>
-          <div><b>Phil</b><span>Owner, Efficient Heating Solutions</span></div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- SERVICES -->
+  <!-- ================= SERVICES ================= -->
   <section class="services" id="services">
-    <div class="wrap">
-      <div class="sec-head">
-        <p class="eyebrow rv">Services</p>
-        <h2 class="rv d1">What Phil can do for you.</h2>
-        <p class="lede rv d2">Phil handles every job himself, prices it fairly and leaves the place tidy. That goes for a full boiler replacement or a single leaking pipe.</p>
+    <div class="container">
+      <div class="services-head reveal">
+        <p class="eyebrow">Services</p>
+        <h2>Boiler and plumbing services in Leeds</h2>
       </div>
-      <div class="svc-list">
-        <div class="svc rv">
-          <span class="svc-num">01</span>
-          <div>
-            <h3><i data-lucide="flame"></i>Worcester Bosch Combi Boiler Installations</h3>
-            <p>Accredited boiler replacements and upgrades with minimal disruption. Phil can fit a new combi boiler at short notice if you are left without heating.</p>
-          </div>
-        </div>
-        <div class="svc rv d1">
-          <span class="svc-num">02</span>
-          <div>
-            <h3><i data-lucide="clipboard-check"></i>Annual Boiler Servicing &amp; Safety Checks</h3>
-            <p>Reliable yearly maintenance to keep your heating running well, and to catch small faults before they turn into big ones.</p>
-          </div>
-        </div>
-        <div class="svc rv d2">
-          <span class="svc-num">03</span>
-          <div>
-            <h3><i data-lucide="git-branch"></i>Heating Pipework &amp; Radiator Work</h3>
-            <p>Neat pipe rerouting, system upgrades, and clean kitchen and utility installations. Pipework goes where you do not see it.</p>
-          </div>
-        </div>
-        <div class="svc rv d3">
-          <span class="svc-num">04</span>
-          <div>
-            <h3><i data-lucide="zap"></i>Prompt Plumbing &amp; Emergency Call-Outs</h3>
-            <p>Fast local response for leaks, appliance plumbing and no-heating breakdowns.</p>
-          </div>
+      <div class="service-row reveal">
+        <span class="num">01</span>
+        <span class="ic"><i data-lucide="flame"></i></span>
+        <div>
+          <h3>Worcester Bosch Combi Boiler Installations</h3>
+          <p>Accredited boiler replacements and upgrades with minimal disruption. Fitted neatly, checked properly and explained clearly.</p>
         </div>
       </div>
-    </div>
-  </section>
-
-  <!-- GALLERY -->
-  <section>
-    <div class="wrap">
-      <div class="sec-head">
-        <p class="eyebrow rv">On the tools</p>
-        <h2 class="rv d1">Recent jobs, left clean and tidy.</h2>
+      <div class="service-row reveal">
+        <span class="num">02</span>
+        <span class="ic"><i data-lucide="calendar-check"></i></span>
+        <div>
+          <h3>Annual Boiler Servicing &amp; Safety Checks</h3>
+          <p>Reliable yearly maintenance to keep your heating running efficiently, safely and within your manufacturer's warranty.</p>
+        </div>
       </div>
-      <div class="gallery">
-        <figure class="rv"><img src="./images/image-customer-3ec3e64e35.webp" alt="Completed boiler installation" loading="lazy"></figure>
-        <figure class="rv d1"><img src="./images/image-customer-fbc0483e6c.webp" alt="Tidy pipework detail on a recent job" loading="lazy"></figure>
-        <figure class="rv d2"><img src="./images/image-customer-6afd3c086c.webp" alt="Boiler and heating system installation in a Leeds home" loading="lazy"></figure>
+      <div class="service-row reveal">
+        <span class="num">03</span>
+        <span class="ic"><i data-lucide="wrench"></i></span>
+        <div>
+          <h3>Heating Pipework &amp; Radiator Work</h3>
+          <p>Neat pipe rerouting, system upgrades, and clean kitchen and utility installations. Pipework is hidden where it should be.</p>
+        </div>
+      </div>
+      <div class="service-row reveal">
+        <span class="num">04</span>
+        <span class="ic"><i data-lucide="siren"></i></span>
+        <div>
+          <h3>Prompt Plumbing &amp; Emergency Call-Outs</h3>
+          <p>Fast local response for leaks, appliance plumbing and no-heating breakdowns.</p>
+        </div>
       </div>
     </div>
   </section>
 
-  <!-- REVIEWS -->
-  <section id="reviews" style="padding-top:0">
-    <div class="wrap">
-      <div class="sec-head">
-        <p class="eyebrow rv">Reviews</p>
-        <h2 class="rv d1">Rated 4.7 out of 5 on Google.</h2>
-        <p class="lede rv d2">48 verified Google reviews from households across Meanwood and Greater Leeds.</p>
+  <!-- ================= GALLERY ================= -->
+  <section class="gallery" aria-label="Recent work">
+    <div class="container">
+      <div class="reveal" style="margin-bottom:44px">
+        <p class="eyebrow">On the tools</p>
+        <h2 style="font-size:clamp(1.9rem,6vw,3rem);line-height:1.15">Recent work in Leeds homes</h2>
+      </div>
+      <div class="gallery-grid">
+        <img class="g1 reveal" src="./images/image-customer-3ec3e64e35.webp" alt="New combi boiler installation by Efficient Heating Solutions" loading="lazy" decoding="async" srcset="images/optimized/image-customer-3ec3e64e35.webp-480w.webp 480w, images/optimized/image-customer-3ec3e64e35.webp-960w.webp 960w">
+        <img class="g2 reveal" src="./images/image-customer-fbc0483e6c.webp" alt="Boiler servicing and safety check in progress" loading="lazy" decoding="async" srcset="images/optimized/image-customer-fbc0483e6c.webp-480w.webp 480w, images/optimized/image-customer-fbc0483e6c.webp-960w.webp 960w">
+        <img class="g3 reveal" src="./images/image-customer-6afd3c086c.webp" alt="Neatly rerouted heating pipework in a Leeds home" loading="lazy" decoding="async" srcset="images/optimized/image-customer-6afd3c086c.webp-480w.webp 480w, images/optimized/image-customer-6afd3c086c.webp-960w.webp 960w">
+        <img class="g4 reveal" src="./images/image-customer-dfa935374f.webp" alt="Plumbing work completed by Phil at Efficient Heating Solutions" loading="lazy" decoding="async" srcset="images/optimized/image-customer-dfa935374f.webp-480w.webp 480w, images/optimized/image-customer-dfa935374f.webp-960w.webp 960w">
+        <img class="g5 reveal" src="./images/image-customer-23801fd816.webp" alt="Worcester Bosch accredited boiler installation in Meanwood" loading="lazy" decoding="async" srcset="images/optimized/image-customer-23801fd816.webp-480w.webp 480w, images/optimized/image-customer-23801fd816.webp-960w.webp 960w">
+        <img class="g6 reveal" src="./images/image-customer-7fefb2e934.webp" alt="Efficient Heating Solutions van on a call-out in Greater Leeds" loading="lazy" decoding="async" srcset="images/optimized/image-customer-7fefb2e934.webp-480w.webp 480w, images/optimized/image-customer-7fefb2e934.webp-960w.webp 960w">
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= REVIEWS ================= -->
+  <section class="reviews" id="reviews">
+    <div class="container">
+      <div class="reviews-head reveal">
+        <p class="eyebrow">Reviews</p>
+        <h2>What Leeds customers say about Phil</h2>
+        <p>Rated 4.7 stars across 48 verified Google reviews by households across Meanwood and Greater Leeds.</p>
       </div>
       <div class="reviews-grid">
-        <article class="review rv">
-          <div class="stars" aria-label="5 out of 5 stars"><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i></div>
-          <blockquote>Phil was amazing! professional , friendly and he took pride in his work. He removed two boilers and installed a high quality combi boiler, moved pipes that were in the kitchen and rerouted them outside so that they weren’t visible or in the way anymore. He installed plumbing for my washing machine which we moved upstairs and sorted out all the roofing and brick work and left the area tidy. I can’t recommend him enough.</blockquote>
-          <cite>Lynn Nyamuchiwa <span>&middot; Google review</span></cite>
+        <article class="review reveal">
+          <span class="stars" aria-label="5 out of 5 stars"><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i></span>
+          <blockquote>“Phil was amazing! professional , friendly and he took pride in his work. He removed two boilers and installed a high quality combi boiler, moved pipes that were in the kitchen and rerouted them outside so that they weren’t visible or in the way anymore. He installed plumbing for my washing machine which we moved upstairs and sorted out all the roofing and brick work and left the area tidy. I can’t recommend him enough.”</blockquote>
+          <cite>Lynn Nyamuchiwa</cite>
         </article>
-        <article class="review rv d1">
-          <div class="stars" aria-label="5 out of 5 stars"><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i></div>
-          <blockquote>Could not recommend Phil enough. He managed to fit us in for a boiler installation with short notice after we had been left without a boiler for over a week. If you need a boiler replacing or anything else then would highly recommend Phil</blockquote>
-          <cite>Chantelle Walker <span>&middot; Google review</span></cite>
+        <article class="review reveal">
+          <span class="stars" aria-label="5 out of 5 stars"><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i></span>
+          <blockquote>“Could not recommend Phil enough. He managed to fit us in for a boiler installation with short notice after we had been left without a boiler for over a week. If you need a boiler replacing or anything else then would highly recommend Phil”</blockquote>
+          <cite>Chantelle Walker</cite>
         </article>
-        <article class="review rv d2">
-          <div class="stars" aria-label="5 out of 5 stars"><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i></div>
-          <blockquote>Brilliant friendly service. Phill has fitted and serviced my boilers for the past 10+years. Very reasonably priced,workmanship is excellent a tidy and friendly professional would definitely recommend *****</blockquote>
-          <cite>James Clark <span>&middot; Google review</span></cite>
+        <article class="review reveal">
+          <span class="stars" aria-label="5 out of 5 stars"><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i></span>
+          <blockquote>“Brilliant friendly service. Phill has fitted and serviced my boilers for the past 10+years. Very reasonably priced,workmanship is excellent a tidy and friendly professional would definitely recommend *****”</blockquote>
+          <cite>James Clark</cite>
         </article>
-        <article class="review rv">
-          <div class="stars" aria-label="5 out of 5 stars"><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i></div>
-          <blockquote>Phil is a Which Trusted Trader and Worcester &amp; Bosch accredited for good reason. Rapid response to first contact and provision of a competitive quote. Replacement boiler fitted with minimum fuss and disruption. Great local business. Highly recommended</blockquote>
-          <cite>Andy Merckel <span>&middot; Google review</span></cite>
-        </article>
-        <article class="review rv d1">
-          <div class="stars" aria-label="5 out of 5 stars"><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i></div>
-          <blockquote>Look no further - this is the company you want. I have used Efficient Heating for many years, to fit a new boiler and complete regular servicing with good reason. When I needed an emergency call out to plumb in a washing machine (Argos's engineers left my new machine in the middle of the kitchen floor, declaring my installation was proving too tricky to complete) Phil was AMAZING! He arrived within the hour and had the whole thing sorted within 15 minutes. I immediately booked him in for my next annual service. This is a man who goes out of his way to leave things right, even fixing my upstairs tap when he noticed it banging on my last service visit. He is efficient, friendly and very reasonably priced.</blockquote>
-          <cite>Lesley Dixon-Dawson <span>&middot; Google review</span></cite>
-        </article>
-        <article class="review rv d2" style="background:var(--navy);border-color:transparent">
-          <div class="stars" aria-label="Average rating of 4.7 out of 5"><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i></div>
-          <blockquote style="color:#e8edf0">4.7 stars across 48 verified Google reviews, built on ten years of tidy, fairly priced heating work in Meanwood and Greater Leeds.</blockquote>
-          <cite style="color:#fff">Read them all on Google <span style="color:#9fb3bf">&middot; Efficient Heating Solutions</span></cite>
+        <article class="review reveal">
+          <span class="stars" aria-label="5 out of 5 stars"><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i></span>
+          <blockquote>“Phil is a Which Trusted Trader and Worcester & Bosch accredited for good reason. Rapid response to first contact and provision of a competitive quote. Replacement boiler fitted with minimum fuss and disruption. Great local business. Highly recommended”</blockquote>
+          <cite>Andy Merckel</cite>
         </article>
       </div>
     </div>
   </section>
 
-  <!-- CONTACT -->
-  <section class="contact" id="contact">
-    <div class="wrap">
-      <div class="sec-head">
-        <p class="eyebrow rv">Contact</p>
-        <h2 class="rv d1">Talk to Phil.</h2>
-        <p class="lede rv d2">You always speak to Phil himself. Call or WhatsApp him on 07868 703384 for a competitive boiler replacement or service quote.</p>
+  <!-- ================= CTA BAND ================= -->
+  <section class="cta-band">
+    <div class="glow glow-1"></div>
+    <div class="glow glow-2"></div>
+    <div class="container cta-inner reveal">
+      <h2>Need a quote for a new boiler or a service? <em>Just ask Phil.</em></h2>
+      <p>Call or WhatsApp for a competitive boiler replacement or service quote. Rapid response, honest advice and tidy work, every time.</p>
+      <a class="cta-phone" href="tel:07868703384">07868 703384</a>
+      <div class="cta-actions">
+        <a class="btn btn-accent" href="tel:07868703384"><i data-lucide="phone"></i>Call Phil</a>
+        <a class="btn btn-ghost-light" href="https://wa.me/447868703384" target="_blank" rel="noopener"><i data-lucide="message-circle"></i>WhatsApp Phil</a>
       </div>
-      <div class="contact-grid">
-        <div class="contact-card">
-          <div class="c-line rv">
-            <i data-lucide="phone"></i>
+    </div>
+  </section>
+
+  <!-- ================= CONTACT ================= -->
+  <section class="contact" id="contact">
+    <div class="container contact-grid">
+      <div class="reveal">
+        <p class="eyebrow">Contact</p>
+        <h2>Based in Meanwood. Working across Greater Leeds.</h2>
+        <div class="contact-list">
+          <div class="contact-item">
+            <span class="ic"><i data-lucide="map-pin"></i></span>
             <div>
-              <b>Telephone</b>
-              <a href="tel:07868703384">07868 703384</a>
+              <strong>Address</strong>
+              <p>25 Woodlea Grove, Meanwood, Leeds LS6 4SJ</p>
             </div>
           </div>
-          <div class="c-line rv d1">
-            <i data-lucide="map-pin"></i>
+          <div class="contact-item">
+            <span class="ic"><i data-lucide="phone"></i></span>
             <div>
-              <b>Workshop</b>
-              <p>25 Woodlea Grove, Meanwood,<br>Leeds LS6 4SJ</p>
+              <strong>Telephone</strong>
+              <p><a class="tel" href="tel:07868703384">07868 703384</a></p>
             </div>
           </div>
-          <div class="c-line rv d2" style="border-bottom:none">
-            <i data-lucide="clock"></i>
-            <div style="flex:1">
-              <b style="margin-bottom:.6rem">Opening hours</b>
-              <div class="hours">
-                <div><span>Monday &ndash; Tuesday</span><span>8:30 AM &ndash; 6:00 PM</span></div>
-                <div><span>Wednesday &ndash; Thursday</span><span>8:30 AM &ndash; 6:30 PM</span></div>
-                <div><span>Friday</span><span>8:30 AM &ndash; 5:00 PM</span></div>
-                <div class="closed"><span>Saturday &ndash; Sunday</span><span>Closed</span></div>
-              </div>
+          <div class="contact-item">
+            <span class="ic"><i data-lucide="message-circle"></i></span>
+            <div>
+              <strong>WhatsApp</strong>
+              <p><a class="tel" href="https://wa.me/447868703384" target="_blank" rel="noopener">Message Phil directly</a></p>
             </div>
           </div>
-          <div class="contact-actions rv d3">
-            <a class="btn btn-accent" href="tel:07868703384"><i data-lucide="phone" style="width:15px;height:15px"></i>Call Phil</a>
-            <a class="btn btn-ghost" href="https://wa.me/447868703384" target="_blank" rel="noopener"><i data-lucide="message-circle" style="width:15px;height:15px"></i>WhatsApp</a>
+          <div class="contact-item">
+            <span class="ic"><i data-lucide="clock"></i></span>
+            <div style="flex:1;width:100%">
+              <strong>Opening hours</strong>
+              <table class="hours">
+                <tr><td>Monday – Tuesday</td><td>8:30 AM – 6:00 PM</td></tr>
+                <tr><td>Wednesday – Thursday</td><td>8:30 AM – 6:30 PM</td></tr>
+                <tr><td>Friday</td><td>8:30 AM – 5:00 PM</td></tr>
+                <tr class="closed"><td>Saturday – Sunday</td><td>Closed</td></tr>
+              </table>
+            </div>
           </div>
         </div>
-        <div class="map-embed rv d1">
-          <iframe
-            src="https://www.google.com/maps/embed?origin=mfe&pb=!1m2!2m1!1sEfficient+Heating+Solutions%2C+25+Woodlea+Grove%2C+Meanwood%2C+Leeds+LS6+4SJ"
-            loading="lazy"
-            referrerpolicy="no-referrer-when-downgrade"
-            title="Map showing Efficient Heating Solutions in Meanwood, Leeds"
-            allowfullscreen></iframe>
-        </div>
+      </div>
+      <div class="map-wrap reveal">
+        <iframe title="Efficient Heating Solutions — 25 Woodlea Grove, Meanwood, Leeds LS6 4SJ" src="https://www.google.com/maps/embed?origin=mfe&pb=!1m2!2m1!1s25+Woodlea+Grove%2C+Meanwood%2C+Leeds+LS6+4SJ" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
       </div>
     </div>
   </section>
 
 </main>
 
-<footer>
-  <div class="wrap footer-in">
-    <a class="footer-brand" href="#top">
-      <img src="starter-logo/logo-wide.png" alt="Efficient Heating Solutions" width="1209" height="166">
-    </a>
-    <nav class="footer-nav" aria-label="Footer">
-      <a href="#about">About</a>
-      <a href="#services">Services</a>
-      <a href="#reviews">Reviews</a>
-      <a href="#contact">Contact</a>
-    </nav>
-    <div class="footer-meta">
-      <span>25 Woodlea Grove, Meanwood, Leeds LS6 4SJ</span>
-      <span><a href="tel:07868703384">07868 703384</a> &middot; Serving Meanwood and Greater Leeds</span>
+<!-- ================= FOOTER ================= -->
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a class="brand" href="#top">
+          <span class="brand-name">Efficient <em>Heating</em> Solutions</span>
+          <span class="brand-sub" style="color:rgba(244,241,236,.5)">Boiler installations, servicing &amp; plumbing</span>
+        </a>
+        <p>Which? Trusted Trader and Worcester Bosch accredited heating engineer, trusted by Leeds families for over ten years.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Explore</h4>
+        <ul>
+          <li><a href="#about">About</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#reviews">Reviews</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Get in touch</h4>
+        <address>25 Woodlea Grove, Meanwood,<br>Leeds LS6 4SJ</address>
+        <p style="margin-top:10px"><a href="tel:07868703384">07868 703384</a></p>
+        <p style="margin-top:4px"><a href="https://wa.me/447868703384" target="_blank" rel="noopener">WhatsApp</a></p>
+        <p style="margin-top:14px">Serving Meanwood &amp; Greater Leeds</p>
+      </div>
     </div>
-  </div>
-  <div class="wrap fine">
-    <span>&copy; <span id="yr" data-current-year>2026</span> Efficient Heating Solutions. All rights reserved.</span>
-    <span>Which? Trusted Trader &middot; Worcester Bosch Accredited</span>
+    <div class="footer-bottom">
+      <span>&copy; <span data-current-year>2026</span> Efficient Heating Solutions. All rights reserved.</span>
+      <span>Based in Meanwood, Leeds</span>
+    </div>
   </div>
 </footer>
 
-<a class="wa-fab" href="https://wa.me/447868703384" target="_blank" rel="noopener" aria-label="Message Phil on WhatsApp">
-  <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+<!-- ================= WHATSAPP FAB ================= -->
+<a class="wa-fab" href="https://wa.me/447868703384" target="_blank" rel="noopener" aria-label="Chat with Phil on WhatsApp">
+  <i data-lucide="message-circle"></i>
 </a>
-
-<script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
-<script>
-  lucide.createIcons();
-  document.getElementById('yr').textContent = new Date().getFullYear();
-
-  // Mobile menu
-  const burger = document.getElementById('burger');
-  const mobileNav = document.getElementById('mobileNav');
-  const scrim = document.getElementById('scrim');
-  function setMenu(open){
-    burger.classList.toggle('open', open);
-    mobileNav.classList.toggle('open', open);
-    scrim.classList.toggle('on', open);
-    burger.setAttribute('aria-expanded', open);
-    burger.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
-    document.body.style.overflow = open ? 'hidden' : '';
-  }
-  burger.addEventListener('click', () => setMenu(!mobileNav.classList.contains('open')));
-  scrim.addEventListener('click', () => setMenu(false));
-  mobileNav.querySelectorAll('a').forEach(a => a.addEventListener('click', () => setMenu(false)));
-  window.addEventListener('keydown', e => { if(e.key === 'Escape') setMenu(false); });
-
-  // Scroll reveal
-  const io = new IntersectionObserver(entries => {
-    entries.forEach(en => {
-      if(en.isIntersecting){ en.target.classList.add('in'); io.unobserve(en.target); }
-    });
-  }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
-  document.querySelectorAll('.rv:not(.in)').forEach(el => io.observe(el));
-</script>
 
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "Plumber",
+  "@type": "HVACBusiness",
   "name": "Efficient Heating Solutions",
-  "description": "Worcester Bosch Accredited boiler installations, annual servicing, pipework and prompt plumbing in Meanwood and Greater Leeds, run by Phil, a Which? Trusted Trader.",
+  "description": "Worcester Bosch Accredited boiler installations, servicing and plumbing based in Meanwood, Leeds, run by Phil, a Which? Trusted Trader.",
   "telephone": "07868 703384",
   "address": {
     "@type": "PostalAddress",
@@ -622,17 +569,47 @@
     "addressCountry": "GB"
   },
   "geo": { "@type": "GeoCoordinates", "latitude": 53.837012, "longitude": -1.5634479 },
-  "url": "https://www.google.com/maps/place/Efficient+Heating+Solutions/data=!4m7!3m6!1s0x4879595efa2a0a2b:0xb3566aafc085d895!8m2!3d53.837012!4d-1.5634479!16s%2Fg%2F1thw67cw!19sChIJKwoq-l5ZeUgRldiFwK9qVrM",
+  "areaServed": ["Meanwood", "Greater Leeds"],
   "openingHoursSpecification": [
     { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday"], "opens": "08:30", "closes": "18:00" },
     { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Wednesday","Thursday"], "opens": "08:30", "closes": "18:30" },
     { "@type": "OpeningHoursSpecification", "dayOfWeek": "Friday", "opens": "08:30", "closes": "17:00" }
   ],
-  "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.7", "reviewCount": "48" },
-  "areaServed": ["Meanwood", "Leeds"]
+  "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.7", "reviewCount": "48" }
 }
 </script>
 
+<script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
+<script>
+  lucide.createIcons();
+
+  // Mobile menu
+  const menuToggle = document.getElementById('menuToggle');
+  const mobileMenu = document.getElementById('mobileMenu');
+  const menuClose  = document.getElementById('menuClose');
+
+  function setMenu(open){
+    mobileMenu.classList.toggle('open', open);
+    mobileMenu.setAttribute('aria-hidden', String(!open));
+    menuToggle.setAttribute('aria-expanded', String(open));
+    document.body.classList.toggle('locked', open);
+  }
+  menuToggle.addEventListener('click', () => setMenu(!mobileMenu.classList.contains('open')));
+  menuClose.addEventListener('click', () => setMenu(false));
+  mobileMenu.querySelectorAll('a').forEach(link => link.addEventListener('click', () => setMenu(false)));
+  document.addEventListener('keydown', e => { if(e.key === 'Escape') setMenu(false); });
+
+  // Reveal on scroll
+  const observer = new IntersectionObserver(entries => {
+    entries.forEach(entry => {
+      if(entry.isIntersecting){
+        entry.target.classList.add('in');
+        observer.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.12 });
+  document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+</script>
 <script data-current-year-script>document.querySelectorAll('[data-current-year]').forEach(e=>e.textContent=new Date().getFullYear())</script>
 <script>document.addEventListener('DOMContentLoaded', function () { if (window.lucide) lucide.createIcons(); });</script></body>
 </html>
