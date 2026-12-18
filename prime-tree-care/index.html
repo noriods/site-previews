@@ -1,0 +1,632 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Prime Tree Care Ltd | Tree Surgery in Surrey &amp; South London</title>
+<meta name="description" content="Qualified tree surgery, crown reductions, tree felling and stump grinding across Surrey and South London. NPTC qualified, £5m insured. Call 07788 296055 for a free quote.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,400;9..144,500;9..144,600&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --teal:#155e63;
+    --teal-deep:#0d4147;
+    --teal-soft:#e3edec;
+    --charcoal:#242c30;
+    --ink:#1c2326;
+    --muted:#5c686d;
+    --paper:#faf9f6;
+    --white:#ffffff;
+    --line:#e5e2db;
+    --serif:'Fraunces', Georgia, serif;
+    --sans:'Inter', -apple-system, 'Segoe UI', sans-serif;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{font-family:var(--sans);color:var(--charcoal);background:var(--paper);line-height:1.65;font-size:16px;-webkit-font-smoothing:antialiased}
+  img{display:block;max-width:100%}
+  a{color:inherit;text-decoration:none}
+  ul{list-style:none}
+  .wrap{width:100%;max-width:1200px;margin:0 auto;padding:0 22px}
+  section{padding:76px 0}
+  h1,h2,h3{font-family:var(--serif);font-weight:400;line-height:1.12;letter-spacing:.005em}
+  h2{font-size:clamp(2rem,5.4vw,3.1rem)}
+  .kicker{font-family:var(--sans);font-size:.72rem;font-weight:600;letter-spacing:.22em;text-transform:uppercase;color:var(--teal);margin-bottom:18px;display:flex;align-items:center;gap:12px}
+  .kicker::before{content:"";width:34px;height:1px;background:var(--teal);display:inline-block}
+  .lead{color:var(--muted);max-width:56ch;font-weight:300;font-size:1.05rem}
+  .btn{display:inline-flex;align-items:center;gap:10px;font-family:var(--sans);font-weight:500;font-size:.88rem;letter-spacing:.06em;text-transform:uppercase;padding:15px 30px;border-radius:2px;border:1px solid transparent;cursor:pointer;transition:all .3s ease}
+  .btn-solid{background:var(--teal);color:var(--white)}
+  .btn-solid:hover{background:var(--teal-deep)}
+  .btn-ghost{border-color:var(--charcoal);color:var(--charcoal);background:transparent}
+  .btn-ghost:hover{background:var(--charcoal);color:var(--white)}
+  .btn-light{border-color:rgba(255,255,255,.6);color:#fff;background:transparent}
+  .btn-light:hover{background:#fff;color:var(--teal-deep)}
+  .btn svg{width:16px;height:16px}
+
+  /* ---------- Header ---------- */
+  header{position:sticky;top:0;z-index:60;background:var(--white);border-bottom:1px solid var(--line)}
+  .nav{display:flex;align-items:center;justify-content:space-between;height:74px}
+  .brand{display:flex;align-items:center;gap:12px}
+  .brand img{height:52px;width:auto;object-fit:contain}
+  .brand-name{font-family:var(--serif);font-size:1.12rem;line-height:1.1;color:var(--ink)}
+  .brand-name small{display:block;font-family:var(--sans);font-size:.62rem;letter-spacing:.28em;text-transform:uppercase;color:var(--teal);font-weight:600;margin-top:3px}
+  .nav-links{display:none;align-items:center;gap:34px}
+  .nav-links a{font-size:.82rem;letter-spacing:.08em;text-transform:uppercase;font-weight:500;color:var(--charcoal);position:relative;padding:4px 0}
+  .nav-links a::after{content:"";position:absolute;left:0;bottom:0;width:0;height:1px;background:var(--teal);transition:width .3s ease}
+  .nav-links a:hover::after{width:100%}
+  .nav-cta{display:none}
+  .burger{background:none;border:0;cursor:pointer;padding:8px;color:var(--charcoal)}
+  .burger svg{width:26px;height:26px}
+  .mobile-menu{position:fixed;inset:0;background:var(--white);z-index:70;display:flex;flex-direction:column;padding:22px;transform:translateX(100%);transition:transform .38s cubic-bezier(.4,0,.2,1)}
+  .mobile-menu.open{transform:translateX(0)}
+  .mm-top{display:flex;justify-content:space-between;align-items:center;height:52px}
+  .mm-close{background:none;border:0;cursor:pointer;color:var(--charcoal);padding:8px}
+  .mm-close svg{width:26px;height:26px}
+  .mm-links{margin-top:40px;display:flex;flex-direction:column;gap:6px}
+  .mm-links a{font-family:var(--serif);font-size:1.9rem;padding:12px 0;border-bottom:1px solid var(--line)}
+  .mm-foot{margin-top:auto;padding-top:24px}
+  .mm-foot .btn{width:100%;justify-content:center}
+  .mm-tel{display:block;text-align:center;margin-top:14px;font-size:.95rem;color:var(--teal);font-weight:500}
+
+  /* ---------- Hero ---------- */
+  .hero{position:relative;padding:0;min-height:92vh;display:flex;align-items:flex-end;background:var(--teal-deep)}
+  .hero-media{position:absolute;inset:0;overflow:hidden}
+  .hero-media img{width:100%;height:100%;object-fit:cover}
+  .hero-media::after{content:"";position:absolute;inset:0;background:linear-gradient(105deg,rgba(13,65,71,.92) 0%,rgba(13,65,71,.72) 38%,rgba(13,65,71,.15) 75%,rgba(13,65,71,0) 100%)}
+  .hero-inner{position:relative;z-index:2;padding:110px 0 70px}
+  .hero h1{color:#fff;font-size:clamp(2.6rem,8vw,5rem);max-width:14ch;font-weight:300}
+  .hero h1 em{font-style:italic;font-weight:400}
+  .hero p{color:rgba(255,255,255,.85);max-width:46ch;margin:26px 0 36px;font-weight:300}
+  .hero-actions{display:flex;flex-wrap:wrap;gap:14px}
+  .hero-rating{display:flex;align-items:center;gap:12px;margin-top:40px;color:rgba(255,255,255,.9);font-size:.85rem}
+  .hero-rating .stars{color:#e8b64c;display:flex;gap:2px}
+  .hero-rating .stars svg{width:15px;height:15px;fill:currentColor;stroke:none}
+  .hero-rating b{color:#fff}
+
+  /* ---------- Trust strip ---------- */
+  .trust{background:var(--white);border-bottom:1px solid var(--line);padding:0}
+  .trust-grid{display:grid;grid-template-columns:1fr;gap:0}
+  .trust-item{padding:26px 0;border-bottom:1px solid var(--line);display:flex;align-items:center;gap:16px}
+  .trust-item:last-child{border-bottom:0}
+  .trust-item svg{width:26px;height:26px;color:var(--teal);flex-shrink:0;stroke-width:1.5}
+  .trust-item span{font-size:.9rem;color:var(--charcoal)}
+  .trust-item b{display:block;font-size:.68rem;letter-spacing:.2em;text-transform:uppercase;color:var(--teal);font-weight:600;margin-bottom:2px}
+
+  /* ---------- Services ---------- */
+  .services{background:var(--paper)}
+  .sec-head{max-width:640px;margin-bottom:56px}
+  .svc-list{display:flex;flex-direction:column}
+  .svc{display:grid;grid-template-columns:1fr;gap:26px;padding:38px 0;border-top:1px solid var(--line);align-items:center}
+  .svc:last-child{border-bottom:1px solid var(--line)}
+  .svc-num{font-family:var(--serif);font-size:.95rem;color:var(--teal);font-style:italic}
+  .svc h3{font-size:1.5rem;margin-bottom:10px}
+  .svc p{color:var(--muted);font-weight:300;font-size:.95rem;max-width:52ch}
+  .svc-img{border-radius:2px;overflow:hidden;aspect-ratio:4/3}
+  .svc-img img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s ease}
+  .svc:hover .svc-img img{transform:scale(1.05)}
+
+  /* ---------- About ---------- */
+  .about{background:var(--white)}
+  .about-grid{display:grid;grid-template-columns:1fr;gap:48px;align-items:center}
+  .about-media{position:relative}
+  .about-media .main{aspect-ratio:4/5;object-fit:cover;width:100%;border-radius:2px}
+  .about-media .inset{position:absolute;bottom:-34px;right:-8px;width:46%;aspect-ratio:1;object-fit:cover;border-radius:2px;border:6px solid var(--white);box-shadow:0 18px 40px rgba(13,65,71,.18)}
+  .about-copy h2{margin-bottom:24px}
+  .about-copy p{color:var(--muted);font-weight:300;margin-bottom:18px}
+  .about-facts{display:grid;grid-template-columns:1fr 1fr;gap:20px 28px;margin-top:30px}
+  .about-facts li{display:flex;gap:10px;font-size:.88rem;color:var(--charcoal);align-items:flex-start}
+  .about-facts svg{width:17px;height:17px;color:var(--teal);flex-shrink:0;margin-top:3px;stroke-width:2}
+  .sig{font-family:var(--serif);font-style:italic;font-size:1.3rem;color:var(--ink);margin-top:30px}
+  .sig small{display:block;font-family:var(--sans);font-style:normal;font-size:.7rem;letter-spacing:.2em;text-transform:uppercase;color:var(--muted);margin-top:4px}
+
+  /* ---------- Reviews ---------- */
+  .reviews{background:var(--teal-deep);color:#fff;position:relative;overflow:hidden}
+  .reviews::before{content:"";position:absolute;width:520px;height:520px;border-radius:50%;background:radial-gradient(circle,rgba(31,142,138,.5),transparent 70%);top:-220px;right:-160px;filter:blur(60px)}
+  .reviews::after{content:"";position:absolute;width:420px;height:420px;border-radius:50%;background:radial-gradient(circle,rgba(20,85,92,.7),transparent 70%);bottom:-200px;left:-140px;filter:blur(60px)}
+  .reviews .wrap{position:relative;z-index:1}
+  .reviews .kicker{color:#9fd3cf}
+  .reviews .kicker::before{background:#9fd3cf}
+  .reviews .lead{color:rgba(255,255,255,.78)}
+  .rev-summary{display:flex;align-items:baseline;gap:16px;margin:34px 0 48px;flex-wrap:wrap}
+  .rev-score{font-family:var(--serif);font-size:3.6rem;font-weight:300;line-height:1}
+  .rev-stars{color:#e8b64c;display:flex;gap:3px}
+  .rev-stars svg{width:18px;height:18px;fill:currentColor;stroke:none}
+  .rev-note{font-size:.85rem;color:rgba(255,255,255,.7)}
+  .rev-grid{display:grid;grid-template-columns:1fr;gap:18px}
+  .rev-card{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);border-radius:2px;padding:30px 28px;backdrop-filter:blur(2px)}
+  .rev-card .rev-stars{margin-bottom:16px}
+  .rev-card .rev-stars svg{width:14px;height:14px}
+  .rev-card blockquote{font-family:var(--serif);font-weight:300;font-size:1.06rem;line-height:1.55;color:rgba(255,255,255,.92)}
+  .rev-card cite{display:block;margin-top:18px;font-style:normal;font-size:.75rem;letter-spacing:.18em;text-transform:uppercase;color:#9fd3cf}
+
+  /* ---------- Gallery ---------- */
+  .gallery{background:var(--paper)}
+  .gal-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
+  .gal-grid figure{overflow:hidden;border-radius:2px;aspect-ratio:1;margin:0}
+  .gal-grid figure:first-child{grid-column:span 2;aspect-ratio:16/9}
+  .gal-grid img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s ease}
+  .gal-grid figure:hover img{transform:scale(1.06)}
+
+  /* ---------- Contact ---------- */
+  .contact{background:var(--white)}
+  .contact-grid{display:grid;grid-template-columns:1fr;gap:50px}
+  .c-block{border-top:1px solid var(--line);padding-top:22px;margin-top:26px}
+  .c-block:first-of-type{margin-top:0}
+  .c-block h3{font-size:.72rem;letter-spacing:.22em;text-transform:uppercase;color:var(--teal);font-weight:600;font-family:var(--sans);margin-bottom:12px;display:flex;align-items:center;gap:10px}
+  .c-block h3 svg{width:16px;height:16px;stroke-width:1.8}
+  .c-block p{color:var(--charcoal);font-size:.95rem}
+  .c-block a.tel{font-family:var(--serif);font-size:1.5rem;color:var(--ink);display:inline-block}
+  .c-block a.tel:hover{color:var(--teal)}
+  .map-box{border-radius:2px;overflow:hidden;min-height:320px;border:1px solid var(--line)}
+  .map-box iframe{width:100%;height:100%;min-height:320px;border:0;display:block;filter:grayscale(.15)}
+  .hours-row{display:flex;justify-content:space-between;gap:16px;padding:9px 0;border-bottom:1px dashed var(--line);font-size:.9rem}
+  .hours-row:last-child{border-bottom:0}
+  .hours-row span:last-child{color:var(--muted)}
+
+  /* ---------- Final CTA ---------- */
+  .final{background:var(--paper);text-align:center}
+  .final h2{max-width:20ch;margin:0 auto 20px}
+  .final .lead{margin:0 auto 36px}
+  .final-actions{display:flex;justify-content:center;flex-wrap:wrap;gap:14px}
+
+  /* ---------- Footer ---------- */
+  footer{background:var(--ink);color:rgba(255,255,255,.75);padding:56px 0 32px}
+  .foot-grid{display:grid;grid-template-columns:1fr;gap:36px;padding-bottom:36px;border-bottom:1px solid rgba(255,255,255,.12)}
+  .foot-brand img{height:60px;width:auto;object-fit:contain;margin-bottom:16px}
+  .foot-brand .brand-name{color:#fff;font-size:1.15rem}
+  .foot-brand .brand-name small{color:#9fd3cf}
+  .foot-brand p{font-size:.88rem;font-weight:300;max-width:34ch;margin-top:14px}
+  .foot-col h4{font-size:.7rem;letter-spacing:.22em;text-transform:uppercase;color:#9fd3cf;margin-bottom:16px;font-weight:600}
+  .foot-col li{margin-bottom:10px;font-size:.88rem;font-weight:300}
+  .foot-col a:hover{color:#fff}
+  .foot-base{display:flex;flex-direction:column;gap:8px;padding-top:26px;font-size:.78rem;color:rgba(255,255,255,.5)}
+
+  /* ---------- FAB ---------- */
+  .fab{position:fixed;right:20px;bottom:20px;z-index:50;width:56px;height:56px;border-radius:50%;background:#25D366;display:flex;align-items:center;justify-content:center;box-shadow:0 10px 26px rgba(0,0,0,.28);transition:transform .25s ease}
+  .fab:hover{transform:scale(1.08)}
+  .fab svg{width:28px;height:28px;stroke:#fff}
+  .fab-label{position:absolute;right:66px;top:50%;transform:translateY(-50%) translateX(8px);background:var(--ink);color:#fff;font-size:.78rem;padding:7px 14px;border-radius:2px;white-space:nowrap;opacity:0;pointer-events:none;transition:all .3s ease}
+  .fab:hover .fab-label{opacity:1;transform:translateY(-50%) translateX(0)}
+
+  /* ---------- Reveal animation ---------- */
+  .reveal{opacity:0;transform:translateY(28px);transition:opacity .8s ease,transform .8s ease}
+  .reveal.in{opacity:1;transform:none}
+  .reveal.d1{transition-delay:.12s}.reveal.d2{transition-delay:.24s}.reveal.d3{transition-delay:.36s}
+  @media (prefers-reduced-motion: reduce){.reveal{opacity:1;transform:none;transition:none}}
+
+  /* ---------- Desktop ---------- */
+  @media (min-width:700px){
+    section{padding:100px 0}
+    .trust-grid{grid-template-columns:repeat(2,1fr)}
+    .trust-item{border-bottom:1px solid var(--line);padding:30px 34px 30px 0}
+    .svc{grid-template-columns:70px 1.3fr 1fr;gap:44px;padding:52px 0}
+    .svc-img{aspect-ratio:16/10}
+    .rev-grid{grid-template-columns:repeat(2,1fr);gap:22px}
+    .gal-grid{grid-template-columns:repeat(3,1fr)}
+    .gal-grid figure:first-child{grid-column:span 2;grid-row:span 2;aspect-ratio:auto}
+    .foot-base{flex-direction:row;justify-content:space-between}
+  }
+  @media (min-width:960px){
+    .nav{height:86px}
+    .brand img{height:60px}
+    .nav-links{display:flex}
+    .nav-cta{display:inline-flex}
+    .burger{display:none}
+    .mobile-menu{display:none}
+    .hero{min-height:88vh}
+    .hero-inner{padding:150px 0 90px}
+    .trust-grid{grid-template-columns:repeat(4,1fr)}
+    .trust-item{border-bottom:0;border-right:1px solid var(--line);padding:34px 30px 34px 0}
+    .trust-item:last-child{border-right:0}
+    .about-grid{grid-template-columns:1fr 1.15fr;gap:80px}
+    .contact-grid{grid-template-columns:1fr 1fr;gap:70px}
+    .foot-grid{grid-template-columns:1.6fr 1fr 1fr 1fr}
+    .rev-grid{grid-template-columns:repeat(3,1fr)}
+  }
+</style>
+</head>
+<body>
+
+<!-- ================= HEADER ================= -->
+<header>
+  <div class="wrap nav">
+    <a href="#top" class="brand" aria-label="Prime Tree Care Ltd — home">
+      <img src="images/image-customer-6accf1c33c.webp" alt="Prime Tree Care Ltd" width="435" height="474">
+      <span class="brand-name">Prime Tree Care<small>Surrey &amp; South London</small></span>
+    </a>
+    <nav class="nav-links" aria-label="Primary">
+      <a href="#services">Services</a>
+      <a href="#about">About</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a class="btn btn-solid nav-cta" href="tel:07788296055">Call&nbsp;Now</a>
+    <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false">
+      <i data-lucide="menu"></i>
+    </button>
+  </div>
+</header>
+
+<!-- Mobile menu -->
+<div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+  <div class="mm-top">
+    <a href="#top" class="brand">
+      <img src="images/image-customer-6accf1c33c.webp" alt="Prime Tree Care Ltd" width="435" height="474">
+      <span class="brand-name">Prime Tree Care<small>Surrey &amp; South London</small></span>
+    </a>
+    <button class="mm-close" id="mmClose" aria-label="Close menu"><i data-lucide="x"></i></button>
+  </div>
+  <nav class="mm-links" aria-label="Mobile">
+    <a href="#services">Services</a>
+    <a href="#about">About</a>
+    <a href="#reviews">Reviews</a>
+    <a href="#contact">Contact</a>
+  </nav>
+  <div class="mm-foot">
+    <a class="btn btn-solid" href="tel:07788296055">Call&nbsp;Now</a>
+    <a class="mm-tel" href="https://wa.me/447788296055">Or WhatsApp 07788 296055</a>
+  </div>
+</div>
+
+<!-- ================= HERO ================= -->
+<section class="hero" id="top">
+  <div class="hero-media">
+    <img src="images/image-customer-73909ebf8b.webp" alt="Tree surgery work by Prime Tree Care" width="1200" height="800">
+  </div>
+  <div class="wrap hero-inner">
+    <h1 class="reveal">Tree surgery in <em>Chessington, Surrey and South London</em></h1>
+    <p class="reveal d1">Qualified tree surgery, crown reductions, felling and stump grinding across Surrey and South London since 2013. NPTC qualified, £5m insured, and we always leave your garden clean and tidy.</p>
+    <div class="hero-actions reveal d2">
+      <a class="btn btn-solid" href="tel:07788296055">Call&nbsp;Now</a>
+      <a class="btn btn-light" href="#contact">Free&nbsp;Quote</a>
+    </div>
+    <div class="hero-rating reveal d3">
+      <span class="stars" aria-hidden="true">
+        <i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i>
+      </span>
+      <span><b>5.0</b> across 125 verified Google reviews</span>
+    </div>
+  </div>
+</section>
+
+<!-- ================= TRUST STRIP ================= -->
+<div class="trust">
+  <div class="wrap trust-grid">
+    <div class="trust-item reveal">
+      <i data-lucide="graduation-cap"></i>
+      <span><b>Merrist Wood Qualified</b>City &amp; Guilds NPTC certified tree surgery</span>
+    </div>
+    <div class="trust-item reveal d1">
+      <i data-lucide="shield-check"></i>
+      <span><b>Fully Insured</b>£5 million public liability cover</span>
+    </div>
+    <div class="trust-item reveal d2">
+      <i data-lucide="badge-check"></i>
+      <span><b>Checkatrade Approved</b>9.98/10 average score</span>
+    </div>
+    <div class="trust-item reveal d3">
+      <i data-lucide="leaf"></i>
+      <span><b>TPO &amp; Conservation</b>Council applications handled for you</span>
+    </div>
+  </div>
+</div>
+
+<!-- ================= SERVICES ================= -->
+<section class="services" id="services">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <p class="kicker">Our Services</p>
+      <h2>Tree services for homes and businesses across Surrey and South London.</h2>
+      <p class="lead" style="margin-top:20px">From a single ornamental prune to safe dismantling of a dangerous tree. We handle domestic, commercial, landlord and conservation work.</p>
+    </div>
+    <div class="svc-list">
+      <article class="svc reveal">
+        <span class="svc-num">01</span>
+        <div>
+          <h3>Crown Reductions, Thinning &amp; Lifting</h3>
+          <p>Canopy shaping, balancing, dead wooding and pollarding. We keep your trees healthy, the right size for your garden and letting in more light.</p>
+        </div>
+        <div class="svc-img"><img src="images/image-customer-15108c58b7.webp" alt="Crown reduction work in progress" width="800" height="600" loading="lazy"></div>
+      </article>
+      <article class="svc reveal">
+        <span class="svc-num">02</span>
+        <div>
+          <h3>Tree Felling &amp; Dangerous Dismantling</h3>
+          <p>Safe sectional dismantling of hazardous trees, with emergency call-outs when you need us fast.</p>
+        </div>
+        <div class="svc-img"><img src="images/image-customer-55dd983a15.webp" alt="Sectional tree dismantling" width="800" height="600" loading="lazy"></div>
+      </article>
+      <article class="svc reveal">
+        <span class="svc-num">03</span>
+        <div>
+          <h3>Stump Grinding &amp; Site Clearance</h3>
+          <p>Complete stump removal, garden clearance, plus seasonal logs and free woodchip delivery.</p>
+        </div>
+        <div class="svc-img"><img src="images/image-customer-18f9f7583b.webp" alt="Stump grinding and site clearance" width="800" height="600" loading="lazy"></div>
+      </article>
+      <article class="svc reveal">
+        <span class="svc-num">04</span>
+        <div>
+          <h3>Hedge Maintenance &amp; TPO Applications</h3>
+          <p>Hedge trimming, fruit tree pruning, tree safety inspections and council TPO or conservation-area applications.</p>
+        </div>
+        <div class="svc-img"><img src="images/image-customer-66471d47ce.webp" alt="Hedge trimming and maintenance" width="800" height="600" loading="lazy"></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ================= ABOUT ================= -->
+<section class="about" id="about">
+  <div class="wrap about-grid">
+    <div class="about-media reveal">
+      <img class="main" src="images/image-customer-345b5ef176.webp" alt="Rob Hickmott and the Prime Tree Care team at work" width="800" height="1000" loading="lazy">
+    </div>
+    <div class="about-copy reveal d1">
+      <p class="kicker">About Us</p>
+      <h2>Meet Rob and the team.</h2>
+      <p>Prime Tree Care Ltd was founded in 2013 by director Rob Hickmott after he qualified at Merrist Wood College in Guildford.</p>
+      <p>From our Chessington base, Rob and his team look after trees across Surrey and South London. We handle domestic gardens, commercial grounds, landlord portfolios and protected trees in conservation areas. Every job ends with a spotless cleanup and a garden left better than we found it.</p>
+      <ul class="about-facts">
+        <li><i data-lucide="check"></i>City &amp; Guilds NPTC qualified</li>
+        <li><i data-lucide="check"></i>£5m public liability insurance</li>
+        <li><i data-lucide="check"></i>VAT registered, Company #12088730</li>
+        <li><i data-lucide="check"></i>TPO &amp; conservation-area specialists</li>
+      </ul>
+      <p class="sig">Rob Hickmott<small>Director &amp; Founder</small></p>
+    </div>
+  </div>
+</section>
+
+<!-- ================= REVIEWS ================= -->
+<section class="reviews" id="reviews">
+  <div class="wrap">
+    <div class="reveal">
+      <p class="kicker">Reviews</p>
+      <h2 style="color:#fff">What our customers say.</h2>
+    </div>
+    <div class="rev-summary reveal d1">
+      <span class="rev-score">5.0</span>
+      <span class="rev-stars" aria-hidden="true">
+        <i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i>
+      </span>
+      <span class="rev-note">125 verified Google reviews &middot; 9.98/10 on Checkatrade</span>
+    </div>
+    <div class="rev-grid">
+      <article class="rev-card reveal">
+        <span class="rev-stars" aria-hidden="true"><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i></span>
+        <blockquote>"What can I say? I had the dream team today, Ryan, Callum and Joel. So polite, clean and tidy 😀 My hedges and trees were trimmed to an excellent standard. I am so thrilled with the results and would definitely recommend Prime Tree Care."</blockquote>
+        <cite>Linda Williamson</cite>
+      </article>
+      <article class="rev-card reveal d1">
+        <span class="rev-stars" aria-hidden="true"><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i></span>
+        <blockquote>"I highly recommend Rob and the team if you’re looking for a professional, high-quality service. From the initial booking through to the completion of the work, the entire process was seamless, and we couldn’t be happier with the result. …"</blockquote>
+        <cite>Kajal</cite>
+      </article>
+      <article class="rev-card reveal d2">
+        <span class="rev-stars" aria-hidden="true"><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i></span>
+        <blockquote>"Over the moon with the great job Rob and his team did in cutting back my neighbour’s trees (with their permission) so that they are no longer on the roof, in the gutter of our maisonettes and they no longer over hang my small garden. Great value for money too"</blockquote>
+        <cite>J H</cite>
+      </article>
+      <article class="rev-card reveal">
+        <span class="rev-stars" aria-hidden="true"><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i></span>
+        <blockquote>"Excellent service from Prime Tree Care! From the initial quote through to completion, the team were professional, friendly and reliable. They carried out the work efficiently and with great care, and everything was tidied up and left …"</blockquote>
+        <cite>James Collins</cite>
+      </article>
+      <article class="rev-card reveal d1">
+        <span class="rev-stars" aria-hidden="true"><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i></span>
+        <blockquote>"This is the second time we've used Prime Tree Care, and we're very happy with their work. The team are professional, thorough and take great care in what they do. We'll definitely use them again next time our trees need trimming. Highly recommended."</blockquote>
+        <cite>YZ</cite>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ================= GALLERY ================= -->
+<section class="gallery">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <p class="kicker">On Site</p>
+      <h2>Recent tree surgery work.</h2>
+    </div>
+    <div class="gal-grid reveal d1">
+      <figure><img src="images/image-customer-15108c58b7.webp" alt="Tree canopy work by Prime Tree Care" width="900" height="600" loading="lazy"></figure>
+      <figure><img src="images/image-customer-55dd983a15.webp" alt="Team felling a tree safely" width="600" height="600" loading="lazy"></figure>
+      <figure><img src="images/image-customer-18f9f7583b.webp" alt="Stump grinding on site" width="600" height="600" loading="lazy"></figure>
+      <figure><img src="images/image-customer-66471d47ce.webp" alt="Precision hedge trimming" width="600" height="600" loading="lazy"></figure>
+      <figure><img src="images/image-customer-345b5ef176.webp" alt="The Prime Tree Care team on site" width="600" height="600" loading="lazy"></figure>
+    </div>
+  </div>
+</section>
+
+<!-- ================= CONTACT ================= -->
+<section class="contact" id="contact">
+  <div class="wrap contact-grid">
+    <div class="reveal">
+      <p class="kicker">Get in Touch</p>
+      <h2>Get your free tree surgery quote.</h2>
+      <div class="c-block">
+        <h3><i data-lucide="phone"></i>Telephone</h3>
+        <a class="tel" href="tel:07788296055">07788 296055</a>
+        <p style="margin-top:6px">Alternative line: <a href="tel:02082558933" style="color:var(--teal)">020 8255 8933</a></p>
+      </div>
+      <div class="c-block">
+        <h3><i data-lucide="message-circle"></i>WhatsApp</h3>
+        <p><a href="https://wa.me/447788296055" style="color:var(--teal);font-weight:500">Message us on WhatsApp</a>. Send photos of your tree for a faster estimate.</p>
+      </div>
+      <div class="c-block">
+        <h3><i data-lucide="mail"></i>Email</h3>
+        <p><a href="mailto:info@primetreecare.co.uk" style="color:var(--teal)">info@primetreecare.co.uk</a></p>
+      </div>
+      <div class="c-block">
+        <h3><i data-lucide="map-pin"></i>Address</h3>
+        <p>Church Rise, Chessington,<br>Surrey KT9 2EZ</p>
+      </div>
+      <div class="c-block">
+        <h3><i data-lucide="clock"></i>Opening Hours</h3>
+        <div class="hours-row"><span>Monday – Saturday</span><span>8:00 AM – 8:00 PM</span></div>
+        <div class="hours-row"><span>Sunday</span><span>10:00 AM – 4:00 PM</span></div>
+      </div>
+    </div>
+    <div class="reveal d1">
+      <div class="map-box">
+        <iframe
+          title="Prime Tree Care Ltd location on Google Maps"
+          src="https://www.google.com/maps/embed?origin=mfe&pb=!1m3!2m1!1sChurch+Rise%2C+Chessington%2C+Surrey+KT9+2EZ!6i15"
+          loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+      </div>
+      <p style="margin-top:16px;font-size:.85rem;color:var(--muted);font-weight:300">Serving Surrey and South London — including Epsom, Kingston, Esher, Wimbledon and surrounding areas.</p>
+      <a class="btn btn-solid" style="margin-top:22px" href="https://www.google.com/maps/place/Prime+Tree+Care+Ltd/data=!4m7!3m6!1s0x48760b6d68dae55b:0x1bf82943e901b2c!8m2!3d51.3620601!4d-0.2968207!16s%2Fg%2F11fvcqzg3x!19sChIJW-XaaG0LdkgRLBuQPpSCvwE" target="_blank" rel="noopener">
+        <i data-lucide="navigation"></i>Get Directions
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ================= FINAL CTA ================= -->
+<section class="final">
+  <div class="wrap">
+    <h2 class="reveal">Need a tree surgeon in Surrey or South London?</h2>
+    <p class="lead reveal d1">Call or WhatsApp for a free tree surgery quote. No obligation, no pressure.</p>
+    <div class="final-actions reveal d2">
+      <a class="btn btn-solid" href="tel:07788296055">Call&nbsp;Now</a>
+      <a class="btn btn-ghost" href="https://wa.me/447788296055">WhatsApp</a>
+    </div>
+  </div>
+</section>
+
+<!-- ================= FOOTER ================= -->
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <img src="images/image-customer-6accf1c33c.webp" alt="Prime Tree Care Ltd" width="435" height="474" loading="lazy">
+        <p>Qualified tree surgery, crown reductions, felling and stump grinding across Surrey and South London since 2013.</p>
+      </div>
+      <div class="foot-col">
+        <h4>Services</h4>
+        <ul>
+          <li><a href="#services">Crown Reductions</a></li>
+          <li><a href="#services">Tree Felling</a></li>
+          <li><a href="#services">Stump Grinding</a></li>
+          <li><a href="#services">Hedge Maintenance</a></li>
+        </ul>
+      </div>
+      <div class="foot-col">
+        <h4>Contact</h4>
+        <ul>
+          <li><a href="tel:07788296055">07788 296055</a></li>
+          <li><a href="tel:02082558933">020 8255 8933</a></li>
+          <li><a href="mailto:info@primetreecare.co.uk">info@primetreecare.co.uk</a></li>
+          <li><a href="https://wa.me/447788296055">WhatsApp Us</a></li>
+        </ul>
+      </div>
+      <div class="foot-col">
+        <h4>Find Us</h4>
+        <ul>
+          <li>Church Rise, Chessington,</li>
+          <li>Surrey KT9 2EZ</li>
+          <li style="margin-top:8px">Serving Surrey &amp; South London</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-base">
+      <span>&copy; <span id="year"></span> Prime Tree Care Ltd &middot; VAT registered &middot; Company #12088730</span>
+      <span>City &amp; Guilds NPTC qualified &middot; £5m public liability insured</span>
+    </div>
+  </div>
+</footer>
+
+<!-- WhatsApp FAB -->
+<a class="fab" href="https://wa.me/447788296055" target="_blank" rel="noopener" aria-label="Chat with Prime Tree Care on WhatsApp">
+  <i data-lucide="message-circle"></i>
+  <span class="fab-label">WhatsApp us</span>
+</a>
+
+<!-- JSON-LD -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "name": "Prime Tree Care Ltd",
+  "description": "Qualified tree surgery, crown reductions, tree felling and stump grinding serving Surrey and South London.",
+  "telephone": "07788 296055",
+  "email": "info@primetreecare.co.uk",
+  "founder": "Rob Hickmott",
+  "foundingDate": "2013",
+  "vatID": "Company #12088730",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Church Rise",
+    "addressLocality": "Chessington",
+    "addressRegion": "Surrey",
+    "postalCode": "KT9 2EZ",
+    "addressCountry": "GB"
+  },
+  "areaServed": ["Surrey", "South London"],
+  "url": "https://www.primetreecare.co.uk",
+  "hasMap": "https://www.google.com/maps/place/Prime+Tree+Care+Ltd/data=!4m7!3m6!1s0x48760b6d68dae55b:0x1bf82943e901b2c!8m2!3d51.3620601!4d-0.2968207!16s%2Fg%2F11fvcqzg3x!19sChIJW-XaaG0LdkgRLBuQPpSCvwE",
+  "openingHoursSpecification": [
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"],
+      "opens": "08:00",
+      "closes": "20:00"
+    },
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": "Sunday",
+      "opens": "10:00",
+      "closes": "16:00"
+    }
+  ],
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": "5.0",
+    "reviewCount": "125"
+  }
+}
+</script>
+
+<script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
+<script>
+  lucide.createIcons();
+
+  // Mobile menu
+  const menu = document.getElementById('mobileMenu');
+  const burger = document.getElementById('burger');
+  const closeBtn = document.getElementById('mmClose');
+  function openMenu(){
+    menu.classList.add('open');
+    menu.setAttribute('aria-hidden','false');
+    burger.setAttribute('aria-expanded','true');
+    document.body.style.overflow = 'hidden';
+  }
+  function closeMenu(){
+    menu.classList.remove('open');
+    menu.setAttribute('aria-hidden','true');
+    burger.setAttribute('aria-expanded','false');
+    document.body.style.overflow = '';
+  }
+  burger.addEventListener('click', openMenu);
+  closeBtn.addEventListener('click', closeMenu);
+  menu.querySelectorAll('a').forEach(a => a.addEventListener('click', closeMenu));
+  document.addEventListener('keydown', e => { if(e.key === 'Escape') closeMenu(); });
+
+  // Scroll reveal
+  const io = new IntersectionObserver(entries => {
+    entries.forEach(e => {
+      if(e.isIntersecting){
+        e.target.classList.add('in');
+        io.unobserve(e.target);
+      }
+    });
+  }, {threshold: 0.12, rootMargin: '0px 0px -40px 0px'});
+  document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+
+  // Year
+  document.getElementById('year').textContent = new Date().getFullYear();
+</script>
+<script>document.addEventListener('DOMContentLoaded', function () { if (window.lucide) lucide.createIcons(); });</script></body>
+</html>

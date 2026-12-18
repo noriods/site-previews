@@ -1,0 +1,651 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lakeway Tree Experts | ISA Certified Arborists in Lakeway, TX</title>
+<meta name="description" content="Serving Lakeway and Greater Austin since 1985. ISA Certified Arborist #RM-0827A, Oak Wilt Certified #0025. Live oak pruning, oak wilt treatment, technical tree removal. Call (512) 516-1733.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --forest:#1d3a2a;
+    --forest-deep:#132719;
+    --forest-soft:#2c4d38;
+    --crimson:#a8232a;
+    --crimson-dark:#8c1c22;
+    --cream:#faf8f4;
+    --paper:#f3efe8;
+    --ink:#22271f;
+    --muted:#5f665a;
+    --line:#e2ddd2;
+    --white:#ffffff;
+    --serif:'Fraunces',Georgia,serif;
+    --sans:'Inter',system-ui,sans-serif;
+    --shadow-soft:0 18px 50px -20px rgba(19,39,25,.25);
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    font-family:var(--sans);
+    color:var(--ink);
+    background:var(--cream);
+    line-height:1.65;
+    font-size:16px;
+    -webkit-font-smoothing:antialiased;
+  }
+  img{max-width:100%;display:block}
+  a{color:inherit}
+  .wrap{width:min(1140px,100% - 2.5rem);margin-inline:auto}
+  section{padding:4.5rem 0}
+  .eyebrow{
+    font-size:.72rem;letter-spacing:.22em;text-transform:uppercase;
+    font-weight:600;color:var(--crimson);display:flex;align-items:center;gap:.7rem;
+  }
+  .eyebrow::before{content:"";width:34px;height:1px;background:var(--crimson)}
+  h1,h2,h3{font-family:var(--serif);font-weight:400;color:var(--forest-deep);line-height:1.12;letter-spacing:-.01em}
+  h1{font-size:clamp(2.3rem,7.5vw,4.2rem)}
+  h2{font-size:clamp(1.9rem,5vw,3rem)}
+  .lead{color:var(--muted);max-width:34rem;margin-top:1.1rem;font-size:1.03rem}
+  .serif-italic{font-style:italic;font-weight:400}
+
+  /* ---------- Header ---------- */
+  header{
+    position:sticky;top:0;z-index:60;
+    background:var(--white);
+    border-bottom:1px solid var(--line);
+  }
+  .hdr{
+    display:flex;align-items:center;justify-content:space-between;
+    gap:1rem;padding:.65rem 0;min-height:64px;
+  }
+  .logo-link{display:flex;align-items:center;flex:1;min-width:0}
+  .logo-link img{
+    height:52px;width:auto;object-fit:contain;
+    transition:transform .35s ease;
+  }
+  .logo-link:hover img{transform:scale(1.03)}
+  nav.main{
+    display:none;align-items:center;gap:2rem;
+  }
+  nav.main a{
+    font-size:.82rem;font-weight:500;letter-spacing:.08em;text-transform:uppercase;
+    color:var(--ink);text-decoration:none;padding:.4rem 0;position:relative;
+  }
+  nav.main a::after{
+    content:"";position:absolute;left:0;bottom:0;width:0;height:1.5px;
+    background:var(--crimson);transition:width .3s ease;
+  }
+  nav.main a:hover::after{width:100%}
+  .hdr-actions{display:flex;align-items:center;gap:.6rem;flex-shrink:0}
+  .btn{
+    display:inline-flex;align-items:center;justify-content:center;gap:.5rem;
+    padding:.78rem 1.5rem;border-radius:999px;text-decoration:none;
+    font-size:.85rem;font-weight:600;letter-spacing:.04em;
+    transition:background .25s ease,transform .25s ease,box-shadow .25s ease;
+    border:none;cursor:pointer;
+  }
+  .btn-crimson{background:var(--crimson);color:#fff;box-shadow:0 10px 24px -10px rgba(168,35,42,.55)}
+  .btn-crimson:hover{background:var(--crimson-dark);transform:translateY(-1px)}
+  .btn-forest{background:var(--forest);color:#fff;box-shadow:0 10px 24px -10px rgba(19,39,25,.55)}
+  .btn-forest:hover{background:var(--forest-deep);transform:translateY(-1px)}
+  .btn-ghost{border:1px solid var(--forest);color:var(--forest);background:transparent}
+  .btn-ghost:hover{background:var(--forest);color:#fff}
+  .btn i{width:16px;height:16px}
+  .btn-call-word{padding:.78rem 1.15rem}
+  @media(min-width:960px){
+    nav.main{display:flex}
+    .logo-link img{height:66px}
+    .burger{display:none!important}
+  }
+  .burger{
+    display:flex;flex-direction:column;justify-content:center;gap:5px;
+    width:44px;height:44px;background:var(--forest);border:none;border-radius:10px;
+    align-items:center;cursor:pointer;
+  }
+  .burger span{width:20px;height:2px;background:#fff;transition:transform .3s ease,opacity .3s ease}
+  .burger.open span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+  .burger.open span:nth-child(2){opacity:0}
+  .burger.open span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+  .mobile-menu{
+    display:none;background:var(--white);border-top:1px solid var(--line);
+    padding:1rem 0 1.4rem;
+  }
+  .mobile-menu.open{display:block}
+  .mobile-menu a{
+    display:block;padding:.85rem 0;text-decoration:none;font-weight:500;
+    color:var(--forest-deep);border-bottom:1px solid var(--line);
+    font-size:.95rem;
+  }
+  .mobile-menu .mm-btns{display:flex;gap:.6rem;margin-top:1.1rem}
+  .mobile-menu .mm-btns .btn{flex:1;font-size:.82rem;padding:.8rem .5rem}
+
+  /* ---------- Hero ---------- */
+  .hero{padding:0;position:relative;background:var(--forest-deep);overflow:hidden}
+  .hero-glow{
+    position:absolute;inset:0;pointer-events:none;
+  }
+  .hero-glow::before,.hero-glow::after{
+    content:"";position:absolute;border-radius:50%;filter:blur(70px);opacity:.45;
+  }
+  .hero-glow::before{
+    width:340px;height:340px;top:-90px;right:-80px;
+    background:radial-gradient(circle,#3e7a52,transparent 70%);
+  }
+  .hero-glow::after{
+    width:280px;height:280px;bottom:-60px;left:-70px;
+    background:radial-gradient(circle,rgba(168,35,42,.6),transparent 70%);
+  }
+  .hero-grid{
+    position:relative;display:grid;gap:2.2rem;padding:3.5rem 0 3rem;
+  }
+  .hero-copy{position:relative;z-index:1}
+  .hero-copy .eyebrow{color:#e7b7ba}
+  .hero-copy .eyebrow::before{background:#e7b7ba}
+  .hero-copy h1{color:#fff;margin-top:1.1rem}
+  .hero-copy h1 em{color:#d8a2a5;font-style:italic}
+  .hero-copy p{color:rgba(255,255,255,.78);max-width:32rem;margin-top:1.2rem;font-size:1.02rem}
+  .hero-cta{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.8rem}
+  .hero-badges{
+    display:flex;flex-wrap:wrap;gap:.5rem .9rem;margin-top:2rem;
+    color:rgba(255,255,255,.72);font-size:.78rem;letter-spacing:.05em;
+  }
+  .hero-badges span{display:inline-flex;align-items:center;gap:.4rem}
+  .hero-badges i{width:14px;height:14px;color:#9fc4ab}
+  .hero-media{position:relative;z-index:1}
+  .hero-media .frame{
+    position:relative;border-radius:14px;overflow:hidden;box-shadow:var(--shadow-soft);
+  }
+  .hero-media .frame::after{
+    content:"";position:absolute;inset:0;
+    background:linear-gradient(180deg,transparent 55%,rgba(19,39,25,.45));
+  }
+  .hero-media img{width:100%;height:100%;object-fit:cover;aspect-ratio:4/3}
+  .hero-tag{
+    position:absolute;left:1rem;bottom:1rem;z-index:2;
+    background:rgba(255,255,255,.94);border-radius:10px;padding:.55rem .9rem;
+    display:flex;align-items:center;gap:.55rem;
+    font-size:.75rem;font-weight:600;color:var(--forest-deep);
+  }
+  .hero-tag i{width:15px;height:15px;color:var(--crimson)}
+  @media(min-width:900px){
+    .hero-grid{
+      grid-template-columns:1.05fr .95fr;align-items:center;
+      gap:4rem;padding:5.5rem 0 5rem;
+    }
+    .hero-media img{aspect-ratio:5/4;height:100%}
+  }
+
+  /* ---------- Trust strip ---------- */
+  .trust{background:var(--white);border-bottom:1px solid var(--line);padding:2.2rem 0}
+  .trust-grid{display:grid;gap:1.6rem;grid-template-columns:repeat(2,1fr)}
+  .trust-item{text-align:center}
+  .trust-item strong{font-family:var(--serif);font-size:1.7rem;color:var(--forest-deep);display:block;font-weight:500}
+  .trust-item small{color:var(--muted);font-size:.74rem;letter-spacing:.1em;text-transform:uppercase}
+  .trust-item .stars{color:var(--crimson);display:inline-flex;gap:2px;margin-bottom:.15rem}
+  .trust-item .stars i{width:13px;height:13px;fill:var(--crimson)}
+  @media(min-width:820px){.trust-grid{grid-template-columns:repeat(4,1fr)}}
+
+  /* ---------- Services ---------- */
+  .svc-head{display:grid;gap:1rem;max-width:40rem}
+  .svc-grid{display:grid;gap:1.4rem;margin-top:3rem}
+  .svc-card{
+    background:var(--white);border:1px solid var(--line);border-radius:14px;
+    padding:1.8rem 1.6rem;transition:transform .35s ease,box-shadow .35s ease;
+    position:relative;overflow:hidden;
+  }
+  .svc-card::before{
+    content:"";position:absolute;top:0;left:0;width:100%;height:3px;
+    background:linear-gradient(90deg,var(--forest),var(--crimson));
+    transform:scaleX(0);transform-origin:left;transition:transform .4s ease;
+  }
+  .svc-card:hover{transform:translateY(-4px);box-shadow:var(--shadow-soft)}
+  .svc-card:hover::before{transform:scaleX(1)}
+  .svc-num{
+    font-family:var(--serif);font-size:.85rem;color:var(--crimson);
+    letter-spacing:.15em;margin-bottom:1rem;display:block;
+  }
+  .svc-card h3{font-size:1.35rem;margin-bottom:.7rem}
+  .svc-card p{color:var(--muted);font-size:.93rem}
+  @media(min-width:720px){.svc-grid{grid-template-columns:repeat(2,1fr);gap:1.6rem}}
+
+  /* ---------- Editorial image band ---------- */
+  .band{background:var(--forest-deep);color:#fff;overflow:hidden}
+  .band-grid{display:grid;gap:2.5rem;align-items:center}
+  .band-img{position:relative}
+  .band-img img{width:100%;object-fit:cover;border-radius:12px;box-shadow:0 24px 60px -24px rgba(0,0,0,.6)}
+  .band h2{color:#fff}
+  .band .lead{color:rgba(255,255,255,.72)}
+  .band-certs{display:grid;gap:.9rem;margin-top:1.8rem}
+  .band-certs div{display:flex;gap:.8rem;align-items:flex-start;font-size:.92rem;color:rgba(255,255,255,.85)}
+  .band-certs i{width:18px;height:18px;color:#9fc4ab;flex-shrink:0;margin-top:2px}
+  .band-certs strong{color:#fff;font-weight:600}
+  @media(min-width:900px){
+    .band{padding:6rem 0}
+    .band-grid{grid-template-columns:.9fr 1.1fr;gap:5rem}
+    .band-grid.rev{grid-template-columns:1.1fr .9fr}
+    .band-grid.rev .band-img{order:2}
+  }
+
+  /* ---------- Gallery ---------- */
+  .gallery{background:var(--paper)}
+  .gal-grid{display:grid;gap:1rem;margin-top:3rem}
+  .gal-grid img{
+    width:100%;height:100%;object-fit:cover;border-radius:10px;
+    transition:transform .5s ease,box-shadow .5s ease;
+  }
+  .gal-item{overflow:hidden;border-radius:10px}
+  .gal-item:hover img{transform:scale(1.05);box-shadow:var(--shadow-soft)}
+  @media(min-width:640px){
+    .gal-grid{grid-template-columns:repeat(3,1fr);grid-auto-rows:180px}
+    .gal-item:nth-child(2){grid-column:span 2}
+  }
+  @media(min-width:1000px){
+    .gal-grid{grid-auto-rows:230px;gap:1.3rem}
+  }
+
+  /* ---------- Reviews ---------- */
+  .reviews-grid{display:grid;gap:1.3rem;margin-top:3rem}
+  .review{
+    background:var(--white);border:1px solid var(--line);border-radius:14px;
+    padding:1.7rem 1.5rem;display:flex;flex-direction:column;gap:1rem;
+    transition:transform .35s ease,box-shadow .35s ease;
+  }
+  .review:hover{transform:translateY(-4px);box-shadow:var(--shadow-soft)}
+  .review .stars{display:flex;gap:2px;color:var(--crimson)}
+  .review .stars i{width:15px;height:15px;fill:var(--crimson)}
+  .review p{font-family:var(--serif);font-style:italic;font-size:1rem;color:var(--forest-deep);line-height:1.55;flex:1}
+  .review footer{font-size:.8rem;font-weight:600;letter-spacing:.06em;color:var(--muted)}
+  @media(min-width:760px){.reviews-grid{grid-template-columns:repeat(2,1fr)}}
+  @media(min-width:1080px){.reviews-grid{grid-template-columns:repeat(3,1fr)}}
+
+  /* ---------- Contact ---------- */
+  .contact{background:var(--white)}
+  .contact-grid{display:grid;gap:2.5rem;margin-top:3rem}
+  .c-card{
+    background:var(--cream);border:1px solid var(--line);border-radius:14px;
+    padding:1.8rem 1.6rem;
+  }
+  .c-card h3{font-size:1.2rem;margin-bottom:1.3rem}
+  .c-line{display:flex;gap:.9rem;align-items:flex-start;padding:.7rem 0;border-bottom:1px solid var(--line);font-size:.93rem;color:var(--muted)}
+  .c-line:last-of-type{border-bottom:none}
+  .c-line i{width:18px;height:18px;color:var(--crimson);flex-shrink:0;margin-top:2px}
+  .c-line a{color:var(--forest-deep);text-decoration:none;font-weight:500}
+  .c-line a:hover{color:var(--crimson)}
+  .c-cta{margin-top:1.3rem;display:flex;flex-wrap:wrap;gap:.7rem}
+  .map-frame{
+    border-radius:14px;overflow:hidden;border:1px solid var(--line);
+    box-shadow:var(--shadow-soft);min-height:340px;
+  }
+  .map-frame iframe{width:100%;height:100%;min-height:340px;border:0;display:block}
+  @media(min-width:960px){
+    .contact-grid{grid-template-columns:1fr 1.15fr;gap:2.5rem;align-items:stretch}
+    .map-frame,.map-frame iframe{min-height:460px}
+  }
+
+  /* ---------- Footer ---------- */
+  footer.site{
+    background:var(--forest-deep);color:rgba(255,255,255,.7);
+    padding:3.5rem 0 7.5rem;font-size:.88rem;
+  }
+  .foot-grid{display:grid;gap:2.2rem}
+  .foot-grid h4{font-family:var(--serif);color:#fff;font-weight:500;font-size:1.05rem;margin-bottom:.9rem}
+  .foot-grid a{display:block;text-decoration:none;padding:.25rem 0;color:rgba(255,255,255,.72)}
+  .foot-grid a:hover{color:#fff}
+  .foot-bottom{
+    border-top:1px solid rgba(255,255,255,.14);margin-top:2.6rem;padding-top:1.6rem;
+    display:flex;flex-direction:column;gap:.4rem;font-size:.78rem;color:rgba(255,255,255,.5);
+  }
+  @media(min-width:820px){
+    .foot-grid{grid-template-columns:1.4fr 1fr 1fr;gap:3rem}
+    .foot-bottom{flex-direction:row;justify-content:space-between}
+  }
+
+  /* ---------- Floating buttons ---------- */
+  .float-stack{
+    position:fixed;right:1.1rem;bottom:1.1rem;z-index:70;
+    display:flex;flex-direction:column;gap:.6rem;align-items:center;
+  }
+  .float-btn{
+    width:54px;height:54px;border-radius:50%;display:flex;align-items:center;justify-content:center;
+    border:none;cursor:pointer;text-decoration:none;color:#fff;
+    box-shadow:0 12px 28px -8px rgba(0,0,0,.45);
+    transition:transform .25s ease,opacity .25s ease;
+  }
+  .float-btn:hover{transform:translateY(-2px)}
+  .float-btn i{width:23px;height:23px}
+  .float-call{background:var(--crimson)}
+  .float-call:hover{background:var(--crimson-dark)}
+  .float-top{
+    background:var(--forest);opacity:0;pointer-events:none;transform:translateY(8px);
+  }
+  .float-top.show{opacity:1;pointer-events:auto;transform:none}
+  @media(min-width:900px){.float-btn{width:60px;height:60px}}
+
+  /* ---------- Scroll reveal ---------- */
+  .reveal{opacity:0;transform:translateY(26px);transition:opacity .8s cubic-bezier(.22,1,.36,1),transform .8s cubic-bezier(.22,1,.36,1)}
+  .reveal.in{opacity:1;transform:none}
+  @media(prefers-reduced-motion:reduce){
+    .reveal{opacity:1;transform:none;transition:none}
+    html{scroll-behavior:auto}
+  }
+</style>
+</head>
+<body>
+
+<!-- ================= HEADER ================= -->
+<header>
+  <div class="wrap hdr">
+    <a href="#top" class="logo-link" aria-label="Lakeway Tree Experts — home">
+      <img src="images/image-customer-2a4658e2c2.webp" alt="Lakeway Tree Experts — We Save Trees" width="219" height="166">
+    </a>
+    <nav class="main" aria-label="Primary">
+      <a href="#services">Services</a>
+      <a href="#about">About</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="hdr-actions">
+      <a href="#contact" class="btn btn-ghost btn-call-word" style="display:none" id="hdr-estimate">Estimate</a>
+      <a href="tel:+15125161733" class="btn btn-crimson btn-call-word" style="display:none" id="hdr-call">Call</a>
+      <button class="burger" id="burger" aria-label="Toggle menu" aria-expanded="false" aria-controls="mobileMenu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+  <div class="mobile-menu" id="mobileMenu">
+    <div class="wrap">
+      <a href="#services">Services</a>
+      <a href="#about">About</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#contact">Contact</a>
+      <div class="mm-btns">
+        <a href="#contact" class="btn btn-forest">Get a Free Estimate</a>
+        <a href="tel:+15125161733" class="btn btn-crimson">Call</a>
+      </div>
+    </div>
+  </div>
+</header>
+
+<!-- ================= HERO ================= -->
+<section class="hero" id="top">
+  <div class="hero-glow" aria-hidden="true"></div>
+  <div class="wrap hero-grid">
+    <div class="hero-copy reveal">
+      <p class="eyebrow">Serving Lakeway &amp; Greater Austin since 1985</p>
+      <h1>Tree Service &amp; ISA Certified Arborists in Lakeway, TX</h1>
+      <p>ISA Certified Arborists for live oak pruning, oak wilt treatment, and careful tree removal. Fully insured, and serving Lakeway and Greater Austin since 1985.</p>
+      <div class="hero-cta">
+        <a href="tel:+15125161733" class="btn btn-crimson"><i data-lucide="phone"></i>Call (512) 516-1733</a>
+        <a href="#contact" class="btn btn-ghost" style="border-color:rgba(255,255,255,.5);color:#fff">Get a Free Estimate</a>
+      </div>
+      <div class="hero-badges">
+        <span><i data-lucide="badge-check"></i>ISA Certified Arborist #RM-0827A</span>
+        <span><i data-lucide="leaf"></i>ISA Oak Wilt Certified #0025</span>
+        <span><i data-lucide="shield-check"></i>Fully Insured</span>
+      </div>
+    </div>
+    <div class="hero-media reveal">
+      <div class="frame">
+        <img src="images/image-customer-68de06b706.webp" alt="Mature live oak canopy on a Lakeway property">
+      </div>
+      <div class="hero-tag"><i data-lucide="star"></i>4.9 stars &middot; 256 Google reviews</div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= TRUST ================= -->
+<div class="trust">
+  <div class="wrap trust-grid">
+    <div class="trust-item reveal">
+      <div><span class="stars"><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i></span></div>
+      <strong>4.9</strong><small>256 Google reviews</small>
+    </div>
+    <div class="trust-item reveal"><strong>1985</strong><small>Serving since</small></div>
+    <div class="trust-item reveal"><strong>ISA</strong><small>Certified Arborists</small></div>
+    <div class="trust-item reveal"><strong>100%</strong><small>Fully insured crew</small></div>
+  </div>
+</div>
+
+<!-- ================= SERVICES ================= -->
+<section id="services">
+  <div class="wrap">
+    <div class="svc-head reveal">
+      <p class="eyebrow">What we do</p>
+      <h2>Tree services we offer in Lakeway and Austin</h2>
+      <p class="lead">Every job is looked at by a degreed consulting arborist, not a sales crew. Tree health comes first.</p>
+    </div>
+    <div class="svc-grid">
+      <article class="svc-card reveal">
+        <span class="svc-num">01</span>
+        <h3>Live Oak Pruning &amp; Canopy Care</h3>
+        <p>Scientific trimming by ISA Certified Arborists (#RM-0827A) to protect long-term tree health, structure, and clearance.</p>
+      </article>
+      <article class="svc-card reveal">
+        <span class="svc-num">02</span>
+        <h3>Oak Wilt Prevention &amp; Treatment</h3>
+        <p>ISA Oak Wilt Certified (#0025) diagnosis and treatment to protect your Central Texas oaks.</p>
+      </article>
+      <article class="svc-card reveal">
+        <span class="svc-num">03</span>
+        <h3>Technical Tree Removal</h3>
+        <p>Careful, insured removal of large or hazardous trees near roofs, windows, and porches. We treat your property with respect.</p>
+      </article>
+      <article class="svc-card reveal">
+        <span class="svc-num">04</span>
+        <h3>Risk Assessment &amp; Fertilization</h3>
+        <p>Degreed consulting arborist inspections, ISA Tree Risk Assessment Qualification, deep-root fertilization, and ongoing health programs.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ================= ABOUT BAND ================= -->
+<section class="band" id="about">
+  <div class="wrap band-grid">
+    <div class="band-img reveal">
+      <img src="images/image-customer-6b028931bc.webp" alt="Consulting arborist inspecting a live oak" style="aspect-ratio:4/5">
+    </div>
+    <div class="reveal">
+      <p class="eyebrow" style="color:#e7b7ba">Since 1985</p>
+      <h2 style="margin-top:1rem">Four decades under the oaks of Lakeway.</h2>
+      <p class="lead">Led by degreed consulting arborists holding ISA Certified Arborist #RM-0827A, ISA Oak Wilt Certified #0025, and ISA Tree Risk Assessment qualifications, our crew specializes in live oak health, fertilization, technical pruning, and careful close-to-home removals. Fully insured, and backed by 256 Google reviews.</p>
+      <div class="band-certs">
+        <div><i data-lucide="award"></i><span><strong>ISA Certified Arborist #RM-0827A</strong>, degreed consulting arborists on every estimate</span></div>
+        <div><i data-lucide="leaf"></i><span><strong>ISA Oak Wilt Certified #0025</strong>, Central Texas oak preservation specialists</span></div>
+        <div><i data-lucide="shield-check"></i><span><strong>ISA Tree Risk Assessment</strong>, fully insured for work near your home</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= GALLERY ================= -->
+<section class="gallery">
+  <div class="wrap">
+    <div class="svc-head reveal">
+      <p class="eyebrow">On the job</p>
+      <h2>Photos from our recent jobs</h2>
+    </div>
+    <div class="gal-grid">
+      <div class="gal-item reveal"><img src="images/image-customer-618352737d.webp" alt="Arborist climbing and pruning a mature tree" style="aspect-ratio:3/4"></div>
+      <div class="gal-item reveal"><img src="images/image-customer-28cde92137.webp" alt="Technical tree removal beside a home" style="aspect-ratio:16/9"></div>
+      <div class="gal-item reveal"><img src="images/image-customer-f2f5195518.webp" alt="Crew cleaning up after a pruning job" style="aspect-ratio:3/4"></div>
+      <div class="gal-item reveal"><img src="images/image-customer-5de340f040.webp" alt="Healthy live oak after professional canopy care" style="aspect-ratio:16/9"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= REVIEWS ================= -->
+<section id="reviews" style="padding-bottom:5rem">
+  <div class="wrap">
+    <div class="svc-head reveal">
+      <p class="eyebrow">Real customer reviews</p>
+      <h2>Why Lakeway homeowners call us</h2>
+    </div>
+    <div class="reviews-grid">
+      <article class="review reveal">
+        <div class="stars"><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i></div>
+        <p>&ldquo;Our large live oak trees have never been happier. Excellent service, on time, reasonably priced, great team. I highly recommend Lakeway Tree Experts.&rdquo;</p>
+        <footer>Tammy Hooker</footer>
+      </article>
+      <article class="review reveal">
+        <div class="stars"><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i></div>
+        <p>&ldquo;Lakeway Tree Experts are the real deal. They&rsquo;re the tree experts in ATX. They&rsquo;ve been trimming and fertilizing my trees for 6 years. Tree health &amp; grooming are the biggest investment of a homeowner. More valuable than a Master Bath or Kitchen remodel. Highly recommend sticking with the pros.&rdquo;</p>
+        <footer>Frank Parrott</footer>
+      </article>
+      <article class="review reveal">
+        <div class="stars"><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i></div>
+        <p>&ldquo;Lakeway trees are the best! The staff is so responsive. The arborist is consistent and helpful in answering questions. I recently had a big tree pruning job on my property and they were so efficient, while being thorough in the job. Can&rsquo;t recommend enough!&rdquo;</p>
+        <footer>Christina M</footer>
+      </article>
+      <article class="review reveal">
+        <div class="stars"><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i></div>
+        <p>&ldquo;Jarin and his crew with Lakeway Tree Experts cut and removed a very large tree from our property. The tree was huge and very close to the house so it was a challenging job. Jarin and his team are real pros and cut the tree, removed all debris and cleaned up lots of sawdust. They treated our property with respect and care and were extremely careful with our house, roof, windows, screened porch, etc. Lakeway Tree Experts are the pros that know.&rdquo;</p>
+        <footer>Christine Morgan</footer>
+      </article>
+      <article class="review reveal">
+        <div class="stars"><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i></div>
+        <p>&ldquo;Steven from Lakeway Tree Experts came out last fall to give me an estimate for having my live oaks trimmed. The estimate was so reasonable it was hard for me to even believe that they would do that much work for such a great price! Fast …&rdquo;</p>
+        <footer>Jenny Thatcher</footer>
+      </article>
+      <article class="review reveal" style="background:var(--forest-deep);border-color:var(--forest-deep);justify-content:center">
+        <p style="color:#fff;font-size:1.15rem;font-style:italic">&ldquo;We Save Trees&rdquo; is the motto we&rsquo;ve worked by for nearly forty years.</p>
+        <footer style="color:#9fc4ab">Lakeway Tree Experts</footer>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ================= CONTACT ================= -->
+<section class="contact" id="contact">
+  <div class="wrap">
+    <div class="svc-head reveal">
+      <p class="eyebrow">Schedule an estimate</p>
+      <h2>Talk to a certified arborist today.</h2>
+      <p class="lead">Call (512) 516-1733 to schedule an ISA Certified Arborist estimate, or email lakewaytree@gmail.com and we&rsquo;ll get back to you promptly.</p>
+    </div>
+    <div class="contact-grid">
+      <div class="c-card reveal">
+        <h3>Hours &amp; Contact</h3>
+        <div class="c-line"><i data-lucide="phone"></i><span><a href="tel:+15125161733">(512) 516-1733</a></span></div>
+        <div class="c-line"><i data-lucide="mail"></i><span><a href="mailto:lakewaytree@gmail.com">lakewaytree@gmail.com</a></span></div>
+        <div class="c-line"><i data-lucide="clock"></i><span>Mon&ndash;Fri: 7:00 AM &ndash; 6:00 PM<br>Sat &amp; Sun: Closed</span></div>
+        <div class="c-line"><i data-lucide="map-pin"></i><span>Address: 2628 Crazyhorse Pass, Austin, TX 78734 &middot; Serving Lakeway &amp; Greater Austin</span></div>
+        <div class="c-cta">
+          <a href="tel:+15125161733" class="btn btn-crimson"><i data-lucide="phone"></i>Call</a>
+          <a href="mailto:lakewaytree@gmail.com" class="btn btn-forest"><i data-lucide="mail"></i>Email</a>
+        </div>
+      </div>
+      <div class="map-frame reveal">
+        <iframe
+          title="Lakeway Tree Experts location map"
+          src="https://www.google.com/maps/embed?origin=mfe&pb=!1m3!2m1!1s30.3798604%2C-97.9247373!6i14"
+          loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= FOOTER ================= -->
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>Lakeway Tree Experts</h4>
+        <p>ISA Certified Arborists serving Lakeway and Greater Austin since 1985 under one motto: We Save Trees. Fully insured, degreed consulting arborists on every job.</p>
+      </div>
+      <div>
+        <h4>Services</h4>
+        <a href="#services">Live Oak Pruning &amp; Canopy Care</a>
+        <a href="#services">Oak Wilt Prevention &amp; Treatment</a>
+        <a href="#services">Technical Tree Removal</a>
+        <a href="#services">Risk Assessment &amp; Fertilization</a>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <a href="tel:+15125161733">(512) 516-1733</a>
+        <a href="mailto:lakewaytree@gmail.com">lakewaytree@gmail.com</a>
+        <a href="#contact">2628 Crazyhorse Pass,<br>Austin, TX 78734</a>
+        <a href="#contact">Mon&ndash;Fri 7:00 AM &ndash; 6:00 PM</a>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>&copy; <span data-current-year>2026</span> Lakeway Tree Experts. All rights reserved.</span>
+      <span>Serving Lakeway &amp; Greater Austin, Texas</span>
+    </div>
+  </div>
+</footer>
+
+<!-- ================= FLOATING ================= -->
+<div class="float-stack">
+  <button class="float-btn float-top" id="toTop" aria-label="Back to top"><i data-lucide="arrow-up"></i></button>
+  <a class="float-btn float-call" href="tel:+15125161733" aria-label="Call (512) 516-1733"><i data-lucide="phone"></i></a>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"TreeService"  ,
+  "name":"Lakeway Tree Experts",
+  "telephone":"+1-512-516-1733",
+  "email":"lakewaytree@gmail.com",
+  "address":{"@type":"PostalAddress","streetAddress":"2628 Crazyhorse Pass","addressLocality":"Austin","addressRegion":"TX","postalCode":"78734","addressCountry":"US"},
+  "geo":{"@type":"GeoCoordinates","latitude":30.3798604,"longitude":-97.9247373},
+  "openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday"],"opens":"07:00","closes":"18:00"}],
+  "aggregateRating":{"@type":"AggregateRating","ratingValue":"4.9","reviewCount":"256"},
+  "areaServed":["Lakeway, TX","Austin, TX"],
+  "foundingDate":"1985",
+  "description":"ISA Certified Arborist #RM-0827A and ISA Oak Wilt Certified #0025 team serving Lakeway and Greater Austin since 1985. Live oak pruning, oak wilt care, technical tree removal, risk assessment and fertilization."
+}
+</script>
+
+<script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
+<script>
+  lucide.createIcons();
+
+  // Mobile menu
+  var burger = document.getElementById('burger');
+  var menu = document.getElementById('mobileMenu');
+  burger.addEventListener('click', function(){
+    var open = menu.classList.toggle('open');
+    burger.classList.toggle('open', open);
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  menu.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      menu.classList.remove('open');
+      burger.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+    });
+  });
+
+  // Desktop-only header action buttons
+  function syncHeaderBtns(){
+    var wide = window.innerWidth >= 960;
+    document.getElementById('hdr-call').style.display = wide ? 'inline-flex' : 'none';
+    document.getElementById('hdr-estimate').style.display = wide ? 'inline-flex' : 'none';
+    burger.style.display = wide ? 'none' : 'flex';
+    if (wide){ menu.classList.remove('open'); burger.classList.remove('open'); burger.setAttribute('aria-expanded','false'); }
+  }
+  syncHeaderBtns();
+  window.addEventListener('resize', syncHeaderBtns);
+
+  // Scroll reveal
+  var obs = new IntersectionObserver(function(entries){
+    entries.forEach(function(e){
+      if(e.isIntersecting){ e.target.classList.add('in'); obs.unobserve(e.target); }
+    });
+  },{threshold:.12});
+  document.querySelectorAll('.reveal').forEach(function(el){ obs.observe(el); });
+
+  // Back to top
+  var toTop = document.getElementById('toTop');
+  toTop.addEventListener('click', function(){ window.scrollTo({top:0,behavior:'smooth'}); });
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 500);
+  }, {passive:true});
+</script>
+<script data-current-year-script>document.querySelectorAll('[data-current-year]').forEach(e=>e.textContent=new Date().getFullYear())</script>
+<script>document.addEventListener('DOMContentLoaded', function () { if (window.lucide) lucide.createIcons(); });</script></body>
+</html>

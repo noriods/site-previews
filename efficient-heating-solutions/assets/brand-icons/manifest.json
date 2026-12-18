@@ -1,0 +1,121 @@
+{
+  "assets": [
+    {
+      "name": "whatsapp",
+      "download": "https://www.svgrepo.com/download/521923/whatsapp.svg",
+      "source_page": "https://www.svgrepo.com/svg/521923/whatsapp",
+      "source": "SVG Repo / Gentlecons Interface Icons",
+      "license": "CC Attribution",
+      "author": "Konstantin Filatov",
+      "path": "whatsapp.svg",
+      "mime_type": "image/svg+xml",
+      "bytes": 1311,
+      "sha256": "a4e5b7c7327d6fc3787d1b2128bc66b279b9e33492d5c0d1076ea2da71d09dff",
+      "viewBox": "0 0 24 24"
+    },
+    {
+      "name": "facebook",
+      "download": "https://raw.githubusercontent.com/simple-icons/simple-icons/develop/icons/facebook.svg",
+      "source_page": "https://simpleicons.org/?q=facebook",
+      "source": "Simple Icons",
+      "license": "CC0-1.0",
+      "author": "Simple Icons contributors",
+      "path": "facebook.svg",
+      "mime_type": "image/svg+xml",
+      "bytes": 543,
+      "sha256": "51e362770f996b7b44eef3687c1ea9556acdc9d0965bf029ca4dbb864c215546",
+      "viewBox": "0 0 24 24"
+    },
+    {
+      "name": "instagram",
+      "download": "https://raw.githubusercontent.com/simple-icons/simple-icons/develop/icons/instagram.svg",
+      "source_page": "https://simpleicons.org/?q=instagram",
+      "source": "Simple Icons",
+      "license": "CC0-1.0",
+      "author": "Simple Icons contributors",
+      "path": "instagram.svg",
+      "mime_type": "image/svg+xml",
+      "bytes": 2102,
+      "sha256": "5b46b51101631c38498c02c51580e2714fbc2cbae14a72396aa53ba9d8db2d69",
+      "viewBox": "0 0 24 24"
+    },
+    {
+      "name": "linkedin",
+      "download": "https://www.svgrepo.com/download/521725/linkedin.svg",
+      "source_page": "https://www.svgrepo.com/svg/521725/linkedin",
+      "source": "SVG Repo / Gentlecons Interface Icons",
+      "license": "CC Attribution",
+      "author": "Konstantin Filatov",
+      "path": "linkedin.svg",
+      "mime_type": "image/svg+xml",
+      "bytes": 1112,
+      "sha256": "c0392872b87048e0a4f8d6c483c7d0e601ba1d7aa4c0c1215a3a35c38bbe60cc",
+      "viewBox": "0 0 24 24"
+    },
+    {
+      "name": "youtube",
+      "download": "https://raw.githubusercontent.com/simple-icons/simple-icons/develop/icons/youtube.svg",
+      "source_page": "https://simpleicons.org/?q=youtube",
+      "source": "Simple Icons",
+      "license": "CC0-1.0",
+      "author": "Simple Icons contributors",
+      "path": "youtube.svg",
+      "mime_type": "image/svg+xml",
+      "bytes": 460,
+      "sha256": "e816ccb358a5c93b3010beaf758adf3e6d027731dbe353ce81336b05fa60f24d",
+      "viewBox": "0 0 24 24"
+    },
+    {
+      "name": "tiktok",
+      "download": "https://raw.githubusercontent.com/simple-icons/simple-icons/develop/icons/tiktok.svg",
+      "source_page": "https://simpleicons.org/?q=tiktok",
+      "source": "Simple Icons",
+      "license": "CC0-1.0",
+      "author": "Simple Icons contributors",
+      "path": "tiktok.svg",
+      "mime_type": "image/svg+xml",
+      "bytes": 708,
+      "sha256": "6e199721b1f5ef3102eecc564dba4997550ddf6df0c5d06cd873492b656985ec",
+      "viewBox": "0 0 24 24"
+    },
+    {
+      "name": "x",
+      "download": "https://raw.githubusercontent.com/simple-icons/simple-icons/develop/icons/x.svg",
+      "source_page": "https://simpleicons.org/?q=x",
+      "source": "Simple Icons",
+      "license": "CC0-1.0",
+      "author": "Simple Icons contributors",
+      "path": "x.svg",
+      "mime_type": "image/svg+xml",
+      "bytes": 300,
+      "sha256": "6cc7df189ce44ff0d88420ab43ac9c19da083b3d9fd470519fc67f012fa313fe",
+      "viewBox": "0 0 24 24"
+    },
+    {
+      "name": "google-maps",
+      "download": "https://raw.githubusercontent.com/simple-icons/simple-icons/develop/icons/googlemaps.svg",
+      "source_page": "https://simpleicons.org/?q=google%20maps",
+      "source": "Simple Icons",
+      "license": "CC0-1.0",
+      "author": "Simple Icons contributors",
+      "path": "google-maps.svg",
+      "mime_type": "image/svg+xml",
+      "bytes": 1025,
+      "sha256": "8806953b00043934305d267f9f26c35e5445c932d038e87081f25f2d440746d0",
+      "viewBox": "0 0 24 24"
+    },
+    {
+      "name": "telegram",
+      "download": "https://raw.githubusercontent.com/simple-icons/simple-icons/develop/icons/telegram.svg",
+      "source_page": "https://simpleicons.org/?q=telegram",
+      "source": "Simple Icons",
+      "license": "CC0-1.0",
+      "author": "Simple Icons contributors",
+      "path": "telegram.svg",
+      "mime_type": "image/svg+xml",
+      "bytes": 743,
+      "sha256": "9f7ab795a612be44d072797b12ae431e65c662a8209147714df06cd5b8ebd172",
+      "viewBox": "0 0 24 24"
+    }
+  ]
+}

@@ -1,0 +1,718 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Precision Tree Service | Tree Removal, Trimming &amp; Stump Grinding in Austin, TX</title>
+<meta name="description" content="Family-owned Austin tree care led by Edgar. Safe tree removal, trimming and pruning, stump grinding, and yard restoration across Austin and Central Texas. Call (512) 696-7894 for a free estimate.">
+<link rel="icon" href="starter-logo/logo-wide.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,300;1,9..144,400&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --green:#22382b;
+    --green-deep:#152219;
+    --brown:#5c4632;
+    --rose:#c0a8a8;
+    --cream:#f7f3ec;
+    --cream-2:#efe9dd;
+    --ink:#211f1a;
+    --muted:#6a6355;
+    --line:rgba(33,31,26,.14);
+    --white:#fdfcf9;
+    --radius:2px;
+    --max:1200px;
+    --pad:clamp(20px,5vw,48px);
+    --font-serif:"Fraunces",Georgia,serif;
+    --font-sans:"Manrope",system-ui,sans-serif;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    font-family:var(--font-sans);
+    background:var(--cream);
+    color:var(--ink);
+    line-height:1.65;
+    font-size:16px;
+    -webkit-font-smoothing:antialiased;
+    overflow-x:hidden;
+  }
+  img{display:block;max-width:100%}
+  a{color:inherit;text-decoration:none}
+  section{scroll-margin-top:84px}
+
+  .wrap{max-width:var(--max);margin:0 auto;padding-left:var(--pad);padding-right:var(--pad)}
+
+  /* ---------- typography helpers ---------- */
+  .eyebrow{
+    font-size:11px;letter-spacing:.22em;text-transform:uppercase;
+    font-weight:600;color:var(--brown);
+    display:flex;align-items:center;gap:14px;
+  }
+  .eyebrow::before{content:"";width:34px;height:1px;background:var(--brown);opacity:.5;flex:none}
+  h1,h2,h3{font-family:var(--font-serif);font-weight:400;line-height:1.12;letter-spacing:-.01em}
+  h1{font-size:clamp(2.5rem,8.2vw,5rem)}
+  h2{font-size:clamp(1.9rem,4.6vw,3.1rem)}
+  h3{font-size:clamp(1.3rem,2.4vw,1.7rem)}
+  .lede{color:var(--muted);font-size:clamp(1rem,2vw,1.15rem);max-width:56ch}
+  .em{font-style:italic;font-weight:300}
+
+  /* ---------- buttons ---------- */
+  .btn{
+    display:inline-flex;align-items:center;justify-content:center;gap:10px;
+    font-family:var(--font-sans);font-weight:600;font-size:15px;
+    padding:15px 28px;border-radius:var(--radius);
+    transition:background .25s,color .25s,border-color .25s,transform .25s;
+    border:1px solid transparent;cursor:pointer;
+  }
+  .btn svg{width:17px;height:17px}
+  .btn-solid{background:var(--green);color:var(--cream)}
+  .btn-solid:hover{background:var(--green-deep)}
+  .btn-ghost{border-color:rgba(33,31,26,.35);color:var(--ink)}
+  .btn-ghost:hover{border-color:var(--green);color:var(--green)}
+  .btn-light{background:var(--cream);color:var(--green)}
+  .btn-light:hover{background:#fff}
+  .btn-outline-light{border-color:rgba(247,243,236,.4);color:var(--cream)}
+  .btn-outline-light:hover{border-color:var(--cream)}
+
+  /* ---------- header ---------- */
+  header.site{
+    position:sticky;top:0;z-index:80;
+    background:var(--cream);
+    border-bottom:1px solid var(--line);
+  }
+  .header-inner{display:flex;align-items:center;gap:16px;padding:14px var(--pad);max-width:var(--max);margin:0 auto}
+  .logo-link{display:flex;flex:1 1 auto;min-width:0;align-items:center}
+  .logo-link img{display:block;width:auto;height:auto;max-width:100%;max-height:48px}
+  .header-actions{flex:none;display:flex;align-items:center;gap:10px}
+  .header-nav{display:none;align-items:center;gap:28px;margin-right:10px}
+  .header-nav a{
+    font-size:13px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;
+    color:var(--ink);position:relative;padding:6px 0;
+  }
+  .header-nav a::after{content:"";position:absolute;left:0;bottom:0;width:0;height:1px;background:var(--green);transition:width .25s}
+  .header-nav a:hover::after{width:100%}
+  .btn-call-sm{padding:11px 22px;font-size:14px}
+  .btn-est-sm{padding:11px 20px;font-size:14px}
+  .hamburger{
+    display:inline-flex;align-items:center;justify-content:center;
+    width:44px;height:44px;background:none;border:1px solid var(--line);
+    border-radius:var(--radius);color:var(--ink);cursor:pointer;
+    transition:border-color .25s;
+  }
+  .hamburger:hover{border-color:var(--green)}
+  .hamburger svg{width:20px;height:20px}
+  .hamburger .icon-x{display:none}
+  header.site.open .hamburger .icon-menu{display:none}
+  header.site.open .hamburger .icon-x{display:block}
+
+  /* mobile menu */
+  .mobile-menu{
+    position:fixed;left:0;right:0;top:calc(100% - 1px);
+    background:var(--cream);border-bottom:1px solid var(--line);
+    z-index:70;padding:10px var(--pad) 28px;
+    transform:translateY(-110%);opacity:0;pointer-events:none;
+    transition:transform .35s cubic-bezier(.4,0,.2,1),opacity .3s;
+    max-height:calc(100vh - 76px);overflow-y:auto;
+  }
+  header.site.open + .mobile-menu{transform:translateY(0);opacity:1;pointer-events:auto}
+  .mobile-menu nav{display:flex;flex-direction:column}
+  .mobile-menu nav a{
+    font-family:var(--font-serif);font-size:1.5rem;padding:16px 0;
+    border-bottom:1px solid var(--line);color:var(--ink);
+  }
+  .mobile-menu .btn{margin-top:20px;width:100%}
+
+  /* ---------- hero ---------- */
+  .hero{position:relative;overflow:hidden}
+  .hero::before{
+    content:"";position:absolute;top:-18%;right:-14%;width:62vw;height:62vw;max-width:760px;max-height:760px;
+    background:radial-gradient(circle,rgba(34,56,43,.14) 0%,rgba(92,70,50,.07) 45%,rgba(247,243,236,0) 70%);
+    pointer-events:none;
+  }
+  .hero-grid{position:relative;display:grid;gap:44px;padding:clamp(48px,9vw,110px) 0 clamp(56px,9vw,110px)}
+  .hero-copy{position:relative}
+  .hero-copy::after{
+    content:"";position:absolute;left:0;top:-26px;width:100%;height:60px;
+    background:linear-gradient(to bottom,var(--cream),rgba(247,243,236,0));pointer-events:none;
+  }
+  .hero h1{margin:20px 0 22px}
+  .hero h1 .em{color:var(--brown)}
+  .hero-ctas{display:flex;flex-wrap:wrap;gap:14px;margin:30px 0 26px}
+  .hero-rating{display:flex;align-items:center;flex-wrap:wrap;gap:12px;font-size:14px;color:var(--muted)}
+  .stars{display:inline-flex;gap:2px;color:var(--brown)}
+  .stars svg{width:15px;height:15px;fill:currentColor}
+  .hero-rating strong{color:var(--ink);font-weight:700}
+  .hero-media{position:relative}
+  .hero-media .frame{
+    position:absolute;inset:auto;top:22px;left:22px;right:auto;width:100%;height:100%;
+    border:1px solid rgba(92,70,50,.4);pointer-events:none;display:none;
+  }
+  .hero-media img{
+    width:100%;aspect-ratio:4/5;object-fit:cover;position:relative;
+    border-radius:var(--radius);
+  }
+  .hero-caption{
+    margin-top:14px;font-size:12px;letter-spacing:.14em;text-transform:uppercase;
+    color:var(--muted);display:flex;align-items:center;gap:10px;
+  }
+  .hero-caption svg{width:14px;height:14px}
+
+  /* ---------- section scaffolding ---------- */
+  .section{padding:clamp(64px,10vw,120px) 0}
+  .section-head{display:grid;gap:18px;margin-bottom:clamp(40px,6vw,72px)}
+  .index{
+    font-family:var(--font-serif);font-style:italic;font-size:14px;color:var(--brown);
+    letter-spacing:.08em;
+  }
+  .rule{border:none;border-top:1px solid var(--line)}
+
+  /* ---------- services ---------- */
+  .services{background:var(--white)}
+  .service-row{
+    display:grid;gap:28px;align-items:center;
+    padding:clamp(36px,5vw,56px) 0;
+    border-top:1px solid var(--line);
+  }
+  .service-row:first-of-type{border-top:none;padding-top:0}
+  .service-media{position:relative;overflow:hidden;border-radius:var(--radius)}
+  .service-media img{width:100%;aspect-ratio:5/4;object-fit:cover;transition:transform .8s cubic-bezier(.2,0,.2,1)}
+  .service-row:hover .service-media img{transform:scale(1.035)}
+  .service-num{
+    position:absolute;top:14px;left:16px;z-index:2;
+    font-family:var(--font-serif);font-style:italic;font-size:15px;color:var(--cream);
+    background:rgba(21,34,25,.62);padding:4px 12px;border-radius:var(--radius);
+    letter-spacing:.1em;backdrop-filter:blur(2px);
+  }
+  .service-body .eyebrow{margin-bottom:14px}
+  .service-body h3{margin-bottom:14px}
+  .service-body p{color:var(--muted);max-width:52ch}
+  .service-icon{display:none}
+
+  /* ---------- about ---------- */
+  .about-grid{display:grid;gap:44px;align-items:center}
+  .about-media{position:relative}
+  .about-media img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:var(--radius)}
+  .about-media .tag{
+    position:absolute;bottom:-1px;left:-1px;background:var(--green);color:var(--cream);
+    font-size:11px;letter-spacing:.18em;text-transform:uppercase;font-weight:600;
+    padding:10px 18px;border-radius:0 var(--radius) 0 0;
+  }
+  .about-copy h2{margin:20px 0 22px}
+  .about-copy p{color:var(--muted);margin-bottom:16px;max-width:56ch}
+  .about-points{list-style:none;margin-top:26px;display:grid;gap:12px}
+  .about-points li{display:flex;gap:12px;align-items:flex-start;font-size:15px}
+  .about-points svg{width:17px;height:17px;color:var(--brown);flex:none;margin-top:3px}
+
+  /* ---------- stat band ---------- */
+  .stats{background:var(--green);color:var(--cream)}
+  .stats-grid{display:grid;grid-template-columns:1fr 1fr;gap:0}
+  .stat{padding:clamp(28px,5vw,52px) clamp(8px,3vw,32px);text-align:center;border:0 solid rgba(247,243,236,.16)}
+  .stat:nth-child(1){border-right-width:1px;border-bottom-width:1px}
+  .stat:nth-child(2){border-bottom-width:1px}
+  .stat:nth-child(3){border-right-width:1px}
+  .stat b{display:block;font-family:var(--font-serif);font-weight:400;font-size:clamp(2rem,5vw,3rem);line-height:1.1}
+  .stat span{font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:rgba(247,243,236,.72)}
+  .stat .stars{color:var(--rose);margin-bottom:8px}
+
+  /* ---------- reviews ---------- */
+  .reviews{background:var(--cream-2)}
+  .review-grid{display:grid;gap:22px}
+  .review{
+    background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+    padding:clamp(26px,4vw,38px);display:flex;flex-direction:column;gap:16px;
+    transition:transform .3s,box-shadow .3s;
+  }
+  .review:hover{transform:translateY(-3px);box-shadow:0 14px 34px rgba(33,31,26,.07)}
+  .review blockquote{
+    font-family:var(--font-serif);font-weight:300;font-size:1.08rem;line-height:1.55;color:var(--ink);
+  }
+  .review cite{font-style:normal;font-size:13px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--brown)}
+  .review .stars{color:var(--brown)}
+
+  /* ---------- contact ---------- */
+  .contact-grid{display:grid;gap:44px}
+  .contact-list{list-style:none;display:grid;gap:0;border-top:1px solid var(--line)}
+  .contact-list li{display:flex;gap:18px;padding:20px 0;border-bottom:1px solid var(--line);align-items:flex-start}
+  .contact-list svg{width:19px;height:19px;color:var(--brown);flex:none;margin-top:3px}
+  .contact-list b{display:block;font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--muted);margin-bottom:4px;font-weight:600}
+  .contact-list a:hover{color:var(--green);text-decoration:underline;text-underline-offset:4px}
+  .hours-table{width:100%;border-collapse:collapse;font-size:15px}
+  .hours-table td{padding:3px 0}
+  .hours-table td:last-child{text-align:right;color:var(--muted)}
+  .map-frame{border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;min-height:340px}
+  .map-frame iframe{width:100%;height:100%;min-height:340px;border:0;display:block;filter:saturate(.92)}
+  .contact-ctas{display:flex;flex-wrap:wrap;gap:14px;margin-top:28px}
+
+  /* ---------- footer ---------- */
+  footer.site{background:var(--green-deep);color:#e9e4d8;padding:clamp(52px,8vw,84px) 0 34px}
+  .footer-grid{display:grid;gap:36px;padding-bottom:44px;border-bottom:1px solid rgba(247,243,236,.14)}
+  .footer-brand img{max-height:44px;width:auto;height:auto}
+  .footer-brand p{color:rgba(233,228,216,.66);font-size:14px;max-width:38ch;margin-top:16px}
+  .footer-col b{display:block;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:rgba(233,228,216,.55);margin-bottom:16px;font-weight:600}
+  .footer-col ul{list-style:none;display:grid;gap:10px;font-size:15px}
+  .footer-col a:hover{color:var(--rose)}
+  .footer-col .muted-line{color:rgba(233,228,216,.66)}
+  .footer-bottom{display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between;padding-top:26px;font-size:13px;color:rgba(233,228,216,.55)}
+
+  /* ---------- floating buttons ---------- */
+  .floating{position:fixed;right:16px;bottom:16px;z-index:90;display:flex;flex-direction:column;gap:10px;align-items:center}
+  .floating .round{
+    width:54px;height:54px;border-radius:50%;display:flex;align-items:center;justify-content:center;
+    box-shadow:0 10px 26px rgba(21,34,25,.35);transition:transform .25s,opacity .3s;border:none;cursor:pointer;
+  }
+  .floating .round:hover{transform:translateY(-2px)}
+  .floating .round svg{width:22px;height:22px}
+  .round-call{background:var(--green);color:var(--cream)}
+  .round-top{background:var(--white);color:var(--ink);border:1px solid var(--line)!important;box-shadow:0 6px 18px rgba(33,31,26,.14);opacity:0;pointer-events:none}
+  .round-top.show{opacity:1;pointer-events:auto}
+
+  /* ---------- reveal animation ---------- */
+  .reveal{opacity:0;transform:translateY(26px);transition:opacity .8s cubic-bezier(.2,0,.2,1),transform .8s cubic-bezier(.2,0,.2,1)}
+  .reveal.in{opacity:1;transform:none}
+  .reveal.d1{transition-delay:.08s}.reveal.d2{transition-delay:.16s}.reveal.d3{transition-delay:.24s}
+  @media (prefers-reduced-motion:reduce){
+    .reveal{opacity:1;transform:none;transition:none}
+    html{scroll-behavior:auto}
+  }
+
+  /* ---------- responsive ---------- */
+  @media (min-width:720px){
+    .hero-grid{grid-template-columns:1.15fr .85fr;gap:56px;align-items:center}
+    .hero-media img{aspect-ratio:4/5}
+    .hero-media .frame{display:block}
+    .service-row{grid-template-columns:1fr 1.1fr;gap:56px}
+    .service-row.flip .service-media{order:2}
+    .about-grid{grid-template-columns:.9fr 1.1fr;gap:64px}
+    .review-grid{grid-template-columns:1fr 1fr}
+    .review-grid .review:last-child{grid-column:1/-1}
+    .stats-grid{grid-template-columns:repeat(4,1fr)}
+    .stat{border-width:0 0 0 1px!important;border-color:rgba(247,243,236,.16)!important}
+    .stat:first-child{border-left-width:0!important}
+    .contact-grid{grid-template-columns:1fr 1fr;gap:56px;align-items:start}
+    .footer-grid{grid-template-columns:1.4fr 1fr 1fr}
+  }
+  @media (min-width:1024px){
+    .header-nav{display:flex}
+    .hamburger{display:none}
+    .mobile-menu{display:none}
+    .section-head.split{grid-template-columns:1fr 1fr;align-items:end;gap:40px}
+  }
+  @media (max-width:1023px){
+    .btn-est-sm{display:none}
+  }
+  @media (max-width:719px){
+    .service-row{padding-left:0;padding-right:0}
+  }
+</style>
+<style data-starter-logo-fit>img[src*="starter-logo/logo-"]{object-fit:contain!important;object-position:left center}</style></head>
+<body>
+
+<!-- ================= HEADER ================= -->
+<header class="site" id="siteHeader">
+  <div class="header-inner">
+    <a class="logo-link" href="#top" aria-label="Precision Tree Service — home">
+      <img src="starter-logo/logo-wide.png" alt="Precision Tree Service logo" width="1189" height="153">
+    </a>
+    <div class="header-actions">
+      <nav class="header-nav" aria-label="Primary">
+        <a href="#services">Services</a>
+        <a href="#about">About</a>
+        <a href="#reviews">Reviews</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <a class="btn btn-ghost btn-est-sm" href="#contact">Estimate</a>
+      <a class="btn btn-solid btn-call-sm" href="tel:+15126967894">Call</a>
+      <button class="hamburger" id="menuBtn" aria-expanded="false" aria-controls="mobileMenu" aria-label="Open menu">
+        <svg width="20" height="20" class="icon-menu" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="4" x2="20" y1="6" y2="6"/><line x1="4" x2="20" y1="12" y2="12"/><line x1="4" x2="20" y1="18" y2="18"/></svg>
+        <svg width="20" height="20" class="icon-x" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<div class="mobile-menu" id="mobileMenu" aria-label="Mobile menu">
+  <nav>
+    <a href="#services">Services</a>
+    <a href="#about">About</a>
+    <a href="#reviews">Reviews</a>
+    <a href="#contact">Contact</a>
+  </nav>
+  <a class="btn btn-solid" href="tel:+15126967894"><i data-lucide="phone"></i>Call (512) 696-7894</a>
+  <a class="btn btn-ghost" href="#contact"><i data-lucide="arrow-right"></i>Get a Free Estimate</a>
+</div>
+
+<main id="top">
+
+  <!-- ================= HERO ================= -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <p class="eyebrow reveal in">Austin, Texas &middot; Family-Owned Crew</p>
+        <h1 class="reveal d1">Tree removal, trimming &amp; stump grinding in <span class="em">Austin, TX.</span></h1>
+        <p class="lede reveal d2">We take down big, dangerous trees near your home, trim and prune canopies, grind out old stumps, and clean up front yards. Edgar and his family run the crew, and they leave your yard spotless.</p>
+        <div class="hero-ctas reveal d2">
+          <a class="btn btn-solid" href="tel:+15126967894"><i data-lucide="phone"></i>Call (512) 696-7894</a>
+          <a class="btn btn-ghost" href="#contact">Get a Free Estimate</a>
+        </div>
+        <p class="hero-rating reveal d3">
+          <span class="stars" aria-hidden="true">
+            <i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i>
+          </span>
+          <span><strong>4.9</strong> &middot; 35 verified Google reviews</span>
+        </p>
+      </div>
+      <div class="hero-media reveal d2">
+        <span class="frame" aria-hidden="true"></span>
+        <img src="./images/image-customer-5e8badccf6.webp" alt="Precision Tree Service crew caring for trees in an Austin yard" fetchpriority="high">
+        <p class="hero-caption"><i data-lucide="map-pin"></i>Serving Austin &amp; Central Texas</p>
+      </div>
+    </div>
+  </section>
+
+  <hr class="rule">
+
+  <!-- ================= SERVICES ================= -->
+  <section class="section services" id="services">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="index reveal">01 &mdash; Services</p>
+        <h2 class="reveal d1">Our <span class="em">tree services</span> in Austin.</h2>
+        <p class="lede reveal d2">We handle dangerous removals right next to your house, and we rake up every last bit of debris before we leave.</p>
+      </div>
+
+      <article class="service-row reveal">
+        <div class="service-media">
+          <span class="service-num">01</span>
+          <img src="./images/image-customer-c71a9ca6e7.webp" alt="Large tree being safely removed near an Austin home" loading="lazy">
+        </div>
+        <div class="service-body">
+          <p class="eyebrow"><i data-lucide="tree-pine" style="width:14px;height:14px"></i>Tree Removal</p>
+          <h3>Large trees removed safely, even close to your home.</h3>
+          <p>Safe removal of large, dead, diseased, or hazardous trees close to homes and structures. We plan the work section by section, so nothing touches your roof, walls, or garden beds.</p>
+        </div>
+      </article>
+
+      <article class="service-row flip reveal">
+        <div class="service-media">
+          <span class="service-num">02</span>
+          <img src="./images/image-customer-4ffcc7703d.webp" alt="Tree canopy being trimmed and pruned for healthy growth" loading="lazy">
+        </div>
+        <div class="service-body">
+          <p class="eyebrow"><i data-lucide="scissors" style="width:14px;height:14px"></i>Trimming &amp; Pruning</p>
+          <h3>Tree trimming that keeps your trees healthy.</h3>
+          <p>Annual canopy grooming, branch clearance from roofs and walkways, and honest shaping that keeps trees healthy. We open the canopy so sun and rain reach your yard the way they should.</p>
+        </div>
+      </article>
+
+      <article class="service-row reveal">
+        <div class="service-media">
+          <span class="service-num">03</span>
+          <img src="./images/image-customer-d059d169d3.webp" alt="Old stump ground out cleanly from a residential yard" loading="lazy">
+        </div>
+        <div class="service-body">
+          <p class="eyebrow"><i data-lucide="shovel" style="width:14px;height:14px"></i>Stump Grinding &amp; Removal</p>
+          <h3>Old stumps ground out and cleared away.</h3>
+          <p>Clearing old stumps and storm-damaged roots cleanly from residential yards, including the stubborn leftovers of the 2021 freeze. We leave level ground, ready for whatever comes next.</p>
+        </div>
+      </article>
+
+      <article class="service-row flip reveal">
+        <div class="service-media">
+          <span class="service-num">04</span>
+          <img src="./images/image-customer-e4caa42c79.webp" alt="Restored front yard with fresh lawn and walkway" loading="lazy">
+        </div>
+        <div class="service-body">
+          <p class="eyebrow"><i data-lucide="sprout" style="width:14px;height:14px"></i>Yard &amp; Landscape Restoration</p>
+          <h3>Front yards cleaned up and redone.</h3>
+          <p>Front-yard cleanups, lawn and walkway redos, and complete landscaping built to your design. We remove all the debris when the job is done, every time.</p>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- ================= ABOUT ================= -->
+  <section class="section" id="about">
+    <div class="wrap about-grid">
+      <div class="about-media reveal">
+        <img src="./images/image-customer-a37106fc1b.webp" alt="Edgar and his family crew at work on an Austin property" loading="lazy">
+        <span class="tag">Family-Owned &amp; Operated</span>
+      </div>
+      <div class="about-copy">
+        <p class="index reveal">02 &mdash; About</p>
+        <h2 class="reveal d1">Meet Edgar and his <span class="em">family crew.</span></h2>
+        <p class="reveal d2">Precision Tree Service is a family-run Austin tree care team led by Edgar, working alongside his father. Homeowners across Austin call the crew for large and hazardous tree removals near homes, annual tree trimming and canopy care, stump removal, and complete front-yard cleanups and landscaping. Every job ends with a thorough site cleanup.</p>
+        <p class="reveal d2">You can find us at 7142 US-290 in Austin. We keep communication clear, plan every job carefully, and do work that holds up long after we drive away.</p>
+        <ul class="about-points reveal d3">
+          <li><i data-lucide="shield-check"></i>Experienced with large, hazardous removals beside homes and structures</li>
+          <li><i data-lucide="message-circle"></i>Responsive estimates and honest advice from Edgar himself</li>
+          <li><i data-lucide="leaf"></i>We teach you how to keep your trees and yard thriving year after year</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= STAT BAND ================= -->
+  <section class="stats">
+    <div class="wrap stats-grid">
+      <div class="stat reveal">
+        <span class="stars" aria-hidden="true"><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i></span>
+        <b>4.9</b><span>Google Rating</span>
+      </div>
+      <div class="stat reveal d1"><b>35</b><span>Verified Reviews</span></div>
+      <div class="stat reveal d2"><b>2</b><span>Generations Working Side by Side</span></div>
+      <div class="stat reveal d3"><b>100%</b><span>Clean-Site Promise</span></div>
+    </div>
+  </section>
+
+  <!-- ================= REVIEWS ================= -->
+  <section class="section reviews" id="reviews">
+    <div class="wrap">
+      <div class="section-head split">
+        <div>
+          <p class="index reveal">03 &mdash; Reviews</p>
+          <h2 class="reveal d1">What our <span class="em">customers say.</span></h2>
+        </div>
+        <p class="lede reveal d2">Rated 4.9 stars across 35 verified Google reviews. Here is what Austin homeowners say in their own words.</p>
+      </div>
+
+      <div class="review-grid">
+        <article class="review reveal">
+          <span class="stars" aria-label="5 out of 5 stars"><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i></span>
+          <blockquote>&ldquo;They removed 3 very large trees near my house that had unfortunately caught an incurable fungus. Edgar and his team were responsive, professional and made sure the job was done beyond my satisfaction. Can&rsquo;t recommend highly enough.&rdquo;</blockquote>
+          <cite>Kimberley D</cite>
+        </article>
+
+        <article class="review reveal d1">
+          <span class="stars" aria-label="5 out of 5 stars"><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i></span>
+          <blockquote>&ldquo;Worked with Edgar and his father to completely redo our front yard. Had two stumps from after the 2021 winter freeze that needed to be removed and wanted to redo our entire weed infested lawn and walkway. My wife and I sent them a design of what we wanted and they knocked it out of the park in a couple days. Highly recommend.&rdquo;</blockquote>
+          <cite>Owen Fassett</cite>
+        </article>
+
+        <article class="review reveal">
+          <span class="stars" aria-label="5 out of 5 stars"><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i></span>
+          <blockquote>&ldquo;These guys are amazing. They have taught me so much about caring for my trees. They taught me about the importance of sun and rain getting to my yard in my plants&hellip; my trees are groomed, yearly, and now I judge people that don&rsquo;t care for their trees. Thank you guys for your awesome service.&rdquo;</blockquote>
+          <cite>Frances H</cite>
+        </article>
+
+        <article class="review reveal d1">
+          <span class="stars" aria-label="5 out of 5 stars"><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i></span>
+          <blockquote>&ldquo;Really great customer service! Edgar did a great job trimming my trees, and even came back when I asked him to trim a few more branches. I&rsquo;m a single woman and it&rsquo;s hard to trust people that I need to hire for jobs around my home. Edgar is&hellip;&rdquo;</blockquote>
+          <cite>Christine Jonsen</cite>
+        </article>
+
+        <article class="review reveal d2">
+          <span class="stars" aria-label="5 out of 5 stars"><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i></span>
+          <blockquote>&ldquo;I hired Precision Tree Service for a home repair. Edgar was very professional, courteous, and hard-working. He came well prepared and made sure everything was just right by the end. He worked on a complex cabinet repair job, and I was not disappointed. His meticulous attention to color and details made the cabinetry look just like the original. The price was reasonable, and the work was excellent! I would highly recommend Precision Tree Service for any home service!&rdquo;</blockquote>
+          <cite>Jennifer R.</cite>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= CONTACT ================= -->
+  <section class="section" id="contact">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="index reveal">04 &mdash; Contact</p>
+        <h2 class="reveal d1">Get your free <span class="em">Austin</span> tree estimate.</h2>
+        <p class="lede reveal d2">Call or email Edgar directly for your free estimate.</p>
+      </div>
+
+      <div class="contact-grid">
+        <div class="reveal d1">
+          <ul class="contact-list">
+            <li>
+              <i data-lucide="phone"></i>
+              <div><b>Telephone</b><a href="tel:+15126967894">(512) 696-7894</a></div>
+            </li>
+            <li>
+              <i data-lucide="mail"></i>
+              <div><b>Email</b><a href="mailto:precisiontreeservice2@gmail.com">precisiontreeservice2@gmail.com</a></div>
+            </li>
+            <li>
+              <i data-lucide="map-pin"></i>
+              <div><b>Yard Address</b><span>7142 US-290, Austin, TX 78752</span><br><span class="lede" style="font-size:14px">Serving Austin and surrounding Central Texas</span></div>
+            </li>
+            <li>
+              <i data-lucide="clock"></i>
+              <div style="flex:1"><b>Hours</b>
+                <table class="hours-table">
+                  <tr><td>Monday &ndash; Friday</td><td>7:00 AM &ndash; 6:00 PM</td></tr>
+                  <tr><td>Saturday</td><td>7:00 AM &ndash; 5:00 PM</td></tr>
+                  <tr><td>Sunday</td><td>Closed</td></tr>
+                </table>
+              </div>
+            </li>
+          </ul>
+          <div class="contact-ctas">
+            <a class="btn btn-solid" href="tel:+15126967894"><i data-lucide="phone"></i>Call (512) 696-7894</a>
+            <a class="btn btn-ghost" href="mailto:precisiontreeservice2@gmail.com"><i data-lucide="mail"></i>Email Us</a>
+          </div>
+        </div>
+        <div class="map-frame reveal d2">
+          <iframe
+            title="Precision Tree Service — 7142 US-290, Austin, TX 78752"
+            src="https://www.google.com/maps/embed?origin=mfe&pb=!1m2!2m1!1s7142+US-290%2C+Austin%2C+TX+78752"
+            loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- ================= FOOTER ================= -->
+<footer class="site">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <img src="starter-logo/logo-wide-dark.png" alt="Precision Tree Service logo" width="1188" height="152" loading="lazy">
+        <p>Family-owned tree removal, trimming, stump grinding, and yard restoration, serving Austin and surrounding Central Texas.</p>
+      </div>
+      <div class="footer-col">
+        <b>Explore</b>
+        <ul>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#reviews">Reviews</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <b>Get in Touch</b>
+        <ul>
+          <li><a href="tel:+15126967894">(512) 696-7894</a></li>
+          <li><a href="mailto:precisiontreeservice2@gmail.com">precisiontreeservice2@gmail.com</a></li>
+          <li><span class="muted-line">7142 US-290, Austin, TX 78752</span></li>
+          <li><span class="muted-line">Mon&ndash;Fri 7&ndash;6 &middot; Sat 7&ndash;5 &middot; Sun Closed</span></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>&copy; <span id="year" data-current-year>2026</span> Precision Tree Service. All rights reserved.</span>
+      <span>Serving Austin &amp; Central Texas</span>
+    </div>
+  </div>
+</footer>
+
+<!-- ================= FLOATING BUTTONS ================= -->
+<div class="floating">
+  <button class="round round-top" id="toTop" aria-label="Back to top">
+    <i data-lucide="arrow-up"></i>
+  </button>
+  <a class="round round-call" href="tel:+15126967894" aria-label="Call (512) 696-7894">
+    <i data-lucide="phone"></i>
+  </a>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "name": "Precision Tree Service",
+  "description": "Family-owned Austin tree care led by Edgar. Tree removal, trimming and pruning, stump grinding, and yard restoration across Austin and Central Texas.",
+  "telephone": "+15126967894",
+  "email": "precisiontreeservice2@gmail.com",
+  "founder": { "@type": "Person", "name": "Edgar" },
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "7142 US-290",
+    "addressLocality": "Austin",
+    "addressRegion": "TX",
+    "postalCode": "78752",
+    "addressCountry": "US"
+  },
+  "areaServed": "Austin and surrounding Central Texas",
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": "4.9",
+    "reviewCount": "35"
+  },
+  "openingHoursSpecification": [
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"],
+      "opens": "07:00",
+      "closes": "18:00"
+    },
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": "Saturday",
+      "opens": "07:00",
+      "closes": "17:00"
+    }
+  ],
+  "hasMap": "https://www.google.com/maps/place/Precision+Tree+Service/data=!4m7!3m6!1s0x8644c90e651d3a17:0x31eedd9e30688fdc!8m2!3d30.3232661!4d-97.6814778!16s%2Fg%2F11fswzbp9g!19sChIJFzodZQ7JRIYR3I9oMJ7d7jE",
+  "makesOffer": [
+    { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Tree Removal" } },
+    { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Tree Trimming & Pruning" } },
+    { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Stump Grinding & Removal" } },
+    { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Yard & Landscape Restoration" } }
+  ]
+}
+</script>
+
+<script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
+<script>
+  // Icons
+  lucide.createIcons();
+
+  // Current year
+  document.getElementById('year').textContent = new Date().getFullYear();
+
+  // Mobile menu (starts closed)
+  var header = document.getElementById('siteHeader');
+  var menuBtn = document.getElementById('menuBtn');
+  var mobileMenu = document.getElementById('mobileMenu');
+
+  function closeMenu(){
+    header.classList.remove('open');
+    menuBtn.setAttribute('aria-expanded','false');
+    menuBtn.setAttribute('aria-label','Open menu');
+  }
+  menuBtn.addEventListener('click', function(){
+    var open = header.classList.toggle('open');
+    menuBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    menuBtn.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+  });
+  mobileMenu.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', closeMenu);
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape') closeMenu();
+  });
+
+  // Reveal on scroll
+  var reveals = document.querySelectorAll('.reveal');
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(entry){
+        if(entry.isIntersecting){
+          entry.target.classList.add('in');
+          io.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+    reveals.forEach(function(el){ io.observe(el); });
+  } else {
+    reveals.forEach(function(el){ el.classList.add('in'); });
+  }
+
+  // Back to top
+  var toTop = document.getElementById('toTop');
+  function onScroll(){
+    if(window.scrollY > 500){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }
+  window.addEventListener('scroll', onScroll, { passive:true });
+  onScroll();
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+</script>
+
+<script data-current-year-script>document.querySelectorAll('[data-current-year]').forEach(e=>e.textContent=new Date().getFullYear())</script>
+<script>document.addEventListener('DOMContentLoaded', function () { if (window.lucide) lucide.createIcons(); });</script></body>
+</html>

@@ -1,0 +1,511 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Meadows Gardens Landscape &amp; Driveways | Block Paving Driveways &amp; Garden Transformations in Bristol</title>
+<meta name="description" content="Meadows Gardens Landscape & Driveways, Bristol. Block paving driveways, patios, pathways and complete garden transformations by Adam and his crew. 4.9 stars from 29 Google reviews. Free quotations. Call or WhatsApp 07500 864454.">
+<link rel="icon" href="starter-logo/logo-wide.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,400;9..144,500;9..144,600&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --green:#306018;
+  --green-deep:#224a10;
+  --charcoal:#26282a;
+  --charcoal-soft:#3c3f42;
+  --sand:#f0d8a8;
+  --paper:#f7f3ea;
+  --paper-2:#efe9db;
+  --ink:#2b2d2e;
+  --muted:#6d6f6a;
+  --line:#ddd5c2;
+  --serif:"Fraunces",Georgia,serif;
+  --sans:"Inter",system-ui,sans-serif;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:var(--sans);color:var(--ink);background:var(--paper);line-height:1.65;font-size:16px;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:inherit}
+.wrap{width:min(1160px,100% - 40px);margin-inline:auto}
+h1,h2,h3{font-family:var(--serif);font-weight:400;line-height:1.12;letter-spacing:-.01em}
+.eyebrow{font-family:var(--sans);font-size:.72rem;letter-spacing:.22em;text-transform:uppercase;color:var(--green);font-weight:600;display:flex;align-items:center;gap:12px}
+.eyebrow::before{content:"";width:34px;height:1px;background:var(--green);flex:none}
+section{padding:72px 0}
+/* ---------- Header ---------- */
+header{position:sticky;top:0;z-index:60;background:var(--paper);border-bottom:1px solid var(--line)}
+.hbar{display:flex;align-items:center;gap:14px;min-height:72px}
+.logo-link{display:flex;flex:1 1 auto;min-width:0;align-items:center;text-decoration:none}
+.logo-link img{display:block;width:auto;height:auto;max-width:100%;max-height:48px}
+.hbtns{display:flex;align-items:center;gap:10px;flex:none}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;font-family:var(--sans);font-weight:600;font-size:.82rem;letter-spacing:.08em;text-transform:uppercase;text-decoration:none;padding:12px 22px;border:1px solid var(--green);border-radius:2px;transition:background .25s,color .25s,transform .25s;cursor:pointer}
+.btn svg{width:16px;height:16px}
+.btn-solid{background:var(--green);color:#fdfbf5}
+.btn-solid:hover{background:var(--green-deep);transform:translateY(-1px)}
+.btn-ghost{background:transparent;color:var(--green)}
+.btn-ghost:hover{background:var(--green);color:#fdfbf5}
+.burger{display:inline-flex;flex-direction:column;justify-content:center;gap:5px;width:44px;height:44px;background:transparent;border:1px solid var(--line);border-radius:2px;cursor:pointer;padding:0 11px}
+.burger span{display:block;height:1.6px;background:var(--ink);transition:transform .3s,opacity .3s}
+.burger.open span:nth-child(1){transform:translateY(6.6px) rotate(45deg)}
+.burger.open span:nth-child(2){opacity:0}
+.burger.open span:nth-child(3){transform:translateY(-6.6px) rotate(-45deg)}
+.nav{position:fixed;inset:72px 0 auto 0;background:var(--paper);border-bottom:1px solid var(--line);transform:translateY(-110%);transition:transform .35s ease;z-index:55;padding:10px 20px 26px}
+.nav.open{transform:translateY(0)}
+.nav a{display:block;font-family:var(--serif);font-size:1.35rem;text-decoration:none;padding:12px 4px;border-bottom:1px solid var(--line);color:var(--ink)}
+.nav a:last-child{border-bottom:0}
+.nav a:hover{color:var(--green)}
+/* ---------- Hero ---------- */
+.hero{padding:0;position:relative;overflow:hidden}
+.hero-media{position:relative;height:78vh;min-height:520px}
+.hero-media img{width:100%;height:100%;object-fit:cover}
+.hero-media::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(24,30,18,.18) 0%,rgba(24,30,18,.05) 42%,rgba(24,30,18,.62) 100%)}
+.hero-copy{position:absolute;left:0;right:0;bottom:0;z-index:2;padding:0 20px 46px}
+.hero-copy-inner{background:linear-gradient(105deg,rgba(247,243,234,.92) 0%,rgba(247,243,234,.72) 55%,rgba(247,243,234,0) 100%);padding:26px 22px;max-width:640px;border-left:3px solid var(--green)}
+.hero h1{font-size:clamp(2.05rem,6.4vw,3.4rem);color:var(--ink)}
+.hero h1 em{font-style:italic;color:var(--green)}
+.hero p{margin-top:14px;color:var(--charcoal-soft);max-width:44ch;font-size:.98rem}
+.hero-actions{margin-top:22px;display:flex;flex-wrap:wrap;gap:12px}
+.hero-actions .btn-ghost{border-color:var(--green)}
+.hero-rating{display:flex;align-items:center;gap:8px;margin-top:18px;font-size:.8rem;color:var(--charcoal-soft);letter-spacing:.04em}
+.stars{display:inline-flex;gap:2px;color:#b98a2e}
+.stars svg{width:14px;height:14px;fill:currentColor}
+/* ---------- Intro strip ---------- */
+.strip{background:var(--charcoal);color:#e9e5da;padding:34px 0}
+.strip-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:26px}
+.strip-item{display:flex;gap:12px;align-items:flex-start}
+.strip-item svg{width:20px;height:20px;color:var(--sand);flex:none;margin-top:2px}
+.strip-item b{display:block;font-family:var(--serif);font-weight:500;font-size:1.05rem;letter-spacing:.01em}
+.strip-item span{font-size:.8rem;color:#a8a89e}
+/* ---------- About ---------- */
+.about-grid{display:grid;gap:40px;align-items:center}
+.about-media{position:relative;padding:0 0 0 0}
+.about-media .main{width:100%;aspect-ratio:4/5;object-fit:cover}
+.about-media .inset{position:absolute;right:-6px;bottom:-26px;width:52%;aspect-ratio:1;object-fit:cover;border:6px solid var(--paper);box-shadow:0 18px 40px rgba(38,40,42,.18)}
+.about-copy h2{font-size:clamp(1.7rem,5vw,2.5rem);margin:16px 0 18px}
+.about-copy p{color:var(--charcoal-soft);max-width:52ch}
+.about-copy p + p{margin-top:12px}
+.signature{margin-top:22px;font-family:var(--serif);font-style:italic;font-size:1.15rem;color:var(--green)}
+.signature small{display:block;font-family:var(--sans);font-style:normal;font-size:.72rem;letter-spacing:.18em;text-transform:uppercase;color:var(--muted);margin-top:4px}
+/* ---------- Services ---------- */
+.services{background:var(--paper-2)}
+.svc-head{display:grid;gap:18px;margin-bottom:44px;max-width:640px}
+.svc-head h2{font-size:clamp(1.7rem,5vw,2.5rem)}
+.svc-list{display:grid;gap:0}
+.svc{display:grid;grid-template-columns:1fr;gap:14px;padding:30px 0;border-top:1px solid var(--line);transition:background .3s}
+.svc:last-child{border-bottom:1px solid var(--line)}
+.svc h3{font-size:1.3rem;display:flex;align-items:baseline;gap:12px}
+.svc h3 .num{font-family:var(--sans);font-size:.72rem;letter-spacing:.2em;color:var(--green);font-weight:600}
+.svc p{color:var(--charcoal-soft);font-size:.95rem;max-width:58ch}
+.svc img{width:100%;aspect-ratio:16/10;object-fit:cover;border-radius:2px}
+.svc-icon{width:36px;height:36px;border:1px solid var(--green);border-radius:50%;display:inline-flex;align-items:center;justify-content:center;color:var(--green);flex:none;margin-bottom:4px}
+.svc-icon svg{width:17px;height:17px}
+/* ---------- Gallery ---------- */
+.gal-grid{display:grid;gap:14px;grid-template-columns:repeat(2,1fr)}
+.gal-grid img{width:100%;height:100%;object-fit:cover;border-radius:2px}
+.gal-grid .tall{aspect-ratio:3/4;grid-row:span 2}
+.gal-grid .wide{aspect-ratio:16/10}
+.gal-grid .sq{aspect-ratio:1}
+/* ---------- Reviews ---------- */
+.reviews{background:var(--charcoal);color:#eceade}
+.reviews .eyebrow{color:var(--sand)}
+.reviews .eyebrow::before{background:var(--sand)}
+.rev-head h2{font-size:clamp(1.7rem,5vw,2.5rem);margin-top:16px;color:#f4f0e4}
+.rev-head .big-rating{display:flex;align-items:center;gap:14px;margin-top:14px;color:#b9b8ab;font-size:.9rem}
+.rev-head .big-rating b{font-family:var(--serif);font-size:2.4rem;color:var(--sand);font-weight:500}
+.rev-grid{display:grid;gap:16px;margin-top:40px}
+.rev{background:#313336;border:1px solid #45484b;padding:26px 22px;border-radius:2px;position:relative}
+.rev .qmark{font-family:var(--serif);font-size:3rem;line-height:1;color:var(--sand);opacity:.55;display:block;height:34px}
+.rev p{font-size:.93rem;color:#d3d2c6;margin-top:8px}
+.rev footer{margin-top:16px;display:flex;align-items:center;gap:10px}
+.rev footer .stars svg{width:13px;height:13px}
+.rev footer b{font-size:.85rem;letter-spacing:.03em;color:#f0ede0;font-weight:500}
+.rev footer span{font-size:.72rem;color:#98978c;letter-spacing:.14em;text-transform:uppercase}
+/* ---------- Contact ---------- */
+.contact-grid{display:grid;gap:36px}
+.contact-copy h2{font-size:clamp(1.7rem,5vw,2.5rem);margin:16px 0 14px}
+.contact-copy>p{color:var(--charcoal-soft);max-width:48ch}
+.c-list{margin-top:26px;display:grid;gap:0}
+.c-item{display:flex;gap:16px;padding:18px 0;border-top:1px solid var(--line);align-items:flex-start}
+.c-item:last-child{border-bottom:1px solid var(--line)}
+.c-item svg{width:20px;height:20px;color:var(--green);flex:none;margin-top:3px}
+.c-item b{display:block;font-size:.72rem;letter-spacing:.18em;text-transform:uppercase;color:var(--muted);font-weight:600}
+.c-item span,.c-item a{font-family:var(--serif);font-size:1.12rem;color:var(--ink);text-decoration:none}
+.c-item a:hover{color:var(--green)}
+.map-box{position:relative;min-height:340px}
+.map-box iframe{position:absolute;inset:0;width:100%;height:100%;border:0;filter:grayscale(.15)}
+.map-frame{border:1px solid var(--line);padding:8px;background:#fff}
+.map-inner{position:relative;aspect-ratio:1/1;min-height:300px}
+.map-inner iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.map-cap{padding:12px 6px 4px;font-size:.78rem;color:var(--muted);letter-spacing:.06em}
+/* ---------- Footer ---------- */
+footer.site{background:var(--charcoal);color:#b9b8ab;padding:52px 0 30px}
+.f-grid{display:grid;gap:30px}
+.f-brand img{max-height:44px;width:auto;height:auto}
+.f-brand p{font-size:.88rem;max-width:34ch;margin-top:14px}
+.f-col h4{font-family:var(--sans);font-size:.7rem;letter-spacing:.2em;text-transform:uppercase;color:#8d8c82;font-weight:600;margin-bottom:12px}
+.f-col a,.f-col li{display:block;list-style:none;font-size:.9rem;padding:4px 0;text-decoration:none;color:#c9c8bc}
+.f-col a:hover{color:var(--sand)}
+.f-bottom{margin-top:38px;padding-top:18px;border-top:1px solid #45484b;font-size:.75rem;color:#8d8c82;display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between}
+/* ---------- FAB ---------- */
+.fab{position:fixed;right:18px;bottom:18px;z-index:70;width:56px;height:56px;border-radius:50%;background:#25d366;color:#fff;display:flex;align-items:center;justify-content:center;box-shadow:0 10px 26px rgba(0,0,0,.28);text-decoration:none;transition:transform .25s}
+.fab:hover{transform:scale(1.07)}
+.fab svg{width:28px;height:28px}
+/* ---------- Reveal ---------- */
+.reveal{opacity:0;transform:translateY(26px);transition:opacity .8s ease,transform .8s ease}
+.reveal.in{opacity:1;transform:none}
+.reveal.d1{transition-delay:.12s}.reveal.d2{transition-delay:.24s}.reveal.d3{transition-delay:.36s}
+@media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}}
+/* ---------- Desktop ---------- */
+@media(min-width:760px){
+  section{padding:104px 0}
+  .burger{display:none}
+  .nav{position:static;transform:none;transition:none;border:0;background:transparent;padding:0;display:flex;gap:30px}
+  .nav a{font-family:var(--sans);font-size:.8rem;letter-spacing:.14em;text-transform:uppercase;font-weight:500;border:0;padding:0;color:var(--charcoal-soft)}
+  .nav a:hover{color:var(--green)}
+  .hbar{min-height:84px}
+  .strip-grid{grid-template-columns:repeat(4,1fr)}
+  .about-grid{grid-template-columns:5fr 6fr;gap:70px}
+  .svc{grid-template-columns:150px 1fr;gap:40px;align-items:start}
+  .svc .svc-media{order:2}
+  .svc .svc-body{order:1}
+  .gal-grid{grid-template-columns:repeat(4,1fr);gap:18px}
+  .rev-grid{grid-template-columns:repeat(2,1fr);gap:20px}
+  .rev-grid .rev:nth-child(3){grid-column:span 2}
+  .contact-grid{grid-template-columns:1fr 1.1fr;gap:60px;align-items:start}
+  .map-inner{aspect-ratio:4/3.4}
+  .f-grid{grid-template-columns:2fr 1fr 1fr;gap:50px}
+  .hero-copy-inner{padding:34px 38px;margin-left:4%}
+}
+@media(min-width:1024px){
+  .hero-media{height:86vh}
+  .rev-grid{grid-template-columns:repeat(3,1fr)}
+  .rev-grid .rev:nth-child(3){grid-column:auto}
+}
+</style>
+<style data-starter-logo-fit>img[src*="starter-logo/logo-"]{object-fit:contain!important;object-position:left center}</style></head>
+<body>
+
+<header>
+  <div class="wrap hbar">
+    <a class="logo-link" href="#top" aria-label="Meadows Gardens Landscape &amp; Driveways — home">
+      <img src="starter-logo/logo-wide.png" alt="Meadows Gardens Landscape &amp; Driveways">
+    </a>
+    <nav class="nav" id="nav" aria-label="Main navigation">
+      <a href="#about">About</a>
+      <a href="#services">Services</a>
+      <a href="#work">Our Work</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="hbtns">
+      <a class="btn btn-solid" href="tel:+447500864454">Call</a>
+      <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false" aria-controls="nav">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" aria-label="Introduction">
+    <div class="hero-media">
+      <img src="./images/image-customer-ccf960bfbb.webp" alt="A freshly laid block paved driveway completed by Meadows Gardens in Bristol">
+      <div class="hero-copy">
+        <div class="hero-copy-inner reveal in">
+          <p class="eyebrow">Bristol · Driveways &amp; Gardens</p>
+          <h1>Block Paving Driveways &amp; Garden Transformations in Bristol</h1>
+          <p>Adam and his hardworking Bristol crew turn tired driveways, front paths and back gardens into spotless outdoor spaces. We give clear quotes and leave the site tidy every day.</p>
+          <div class="hero-actions">
+            <a class="btn btn-solid" href="https://wa.me/447500864454">WhatsApp</a>
+            <a class="btn btn-ghost" href="#contact">Free Quote</a>
+          </div>
+          <div class="hero-rating">
+            <span class="stars" aria-hidden="true">
+              <i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i>
+            </span>
+            <span>4.9 on Google · 29 verified reviews</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- STRIP -->
+  <div class="strip">
+    <div class="wrap strip-grid">
+      <div class="strip-item reveal"><i data-lucide="award"></i><div><b>4.9★ Google rating</b><span>29 verified reviews</span></div></div>
+      <div class="strip-item reveal d1"><i data-lucide="calendar-days"></i><div><b>7 days a week</b><span>Mon–Sun, 7am–9pm</span></div></div>
+      <div class="strip-item reveal d2"><i data-lucide="broom"></i><div><b>Daily tidy-up</b><span>Spotless on completion</span></div></div>
+      <div class="strip-item reveal d3"><i data-lucide="pencil-ruler"></i><div><b>Free quotations</b><span>Practical design advice</span></div></div>
+    </div>
+  </div>
+
+  <!-- ABOUT -->
+  <section id="about">
+    <div class="wrap about-grid">
+      <div class="about-media reveal">
+        <img class="main" src="./images/image-customer-e1b4019133.webp" alt="A finished stone patio and landscaped garden by Meadows Gardens">
+        <img class="inset" src="./images/image-customer-0e782e54bb.webp" alt="Detail of high-quality block paving work">
+      </div>
+      <div class="about-copy">
+        <p class="eyebrow reveal">About Us</p>
+        <h2 class="reveal d1">Adam and his Bristol crew get the job done right</h2>
+        <p class="reveal d2">Meadows Gardens Landscape &amp; Driveways transforms tired driveways, front paths and back gardens into spotless outdoor spaces across Bristol and the surrounding areas.</p>
+        <p class="reveal d2">Backed by 4.9 stars on Google, customers praise Adam for practical design ideas, all-weather graft, high-quality paving finishes, and leaving every site tidy at the end of each day.</p>
+        <p class="signature reveal d3">Adam and Team<small>Meadows Gardens Landscape &amp; Driveways</small></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section id="services" class="services">
+    <div class="wrap">
+      <div class="svc-head">
+        <p class="eyebrow reveal">What We Do</p>
+        <h2 class="reveal d1">From front entrances to full garden overhauls</h2>
+      </div>
+      <div class="svc-list">
+        <article class="svc reveal">
+          <div class="svc-body">
+            <span class="svc-icon"><i data-lucide="car-front"></i></span>
+            <h3><span class="num">01</span>Driveways &amp; Front Entrances</h3>
+            <p>Complete driveway installations, block paving, and porch approach upgrades for the front of your home.</p>
+          </div>
+          <div class="svc-media"><img src="./images/image-customer-7ae459c9d4.webp" alt="A newly installed block paved driveway and front entrance"></div>
+        </article>
+        <article class="svc reveal">
+          <div class="svc-body">
+            <span class="svc-icon"><i data-lucide="layout-grid"></i></span>
+            <h3><span class="num">02</span>Patios &amp; Garden Pathways</h3>
+            <p>Custom stone patios, front-garden paths, edging, and decorative slate chippings finished to a high standard.</p>
+          </div>
+          <div class="svc-media"><img src="./images/image-customer-30af808412.webp" alt="A custom stone patio with pathways and slate chippings"></div>
+        </article>
+        <article class="svc reveal">
+          <div class="svc-body">
+            <span class="svc-icon"><i data-lucide="sprout"></i></span>
+            <h3><span class="num">03</span>Complete Garden Overhauls</h3>
+            <p>Full planning, turfing, hardscaping, and groundworks for your space. We handle every stage of the job.</p>
+          </div>
+          <div class="svc-media"><img src="./images/image-customer-778e6dc723.webp" alt="A fully overhauled garden with new turfing and hardscaping"></div>
+        </article>
+        <article class="svc reveal">
+          <div class="svc-body">
+            <span class="svc-icon"><i data-lucide="sparkles"></i></span>
+            <h3><span class="num">04</span>Daily Tidy-Up &amp; Reliable Finish</h3>
+            <p>Clear quotes, practical design advice, and spotless cleanup on completion. Every time.</p>
+          </div>
+          <div class="svc-media"><img src="./images/image-customer-0e782e54bb.webp" alt="A pristine, tidy finish on a completed Meadows Gardens project"></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- GALLERY -->
+  <section id="work">
+    <div class="wrap">
+      <div class="svc-head">
+        <p class="eyebrow reveal">Our Work</p>
+        <h2 class="reveal d1">Our Recent Work in Bristol</h2>
+      </div>
+      <div class="gal-grid">
+        <img class="tall reveal" src="./images/image-customer-ccf960bfbb.webp" alt="Completed block paved driveway">
+        <img class="wide reveal d1" src="./images/image-customer-e1b4019133.webp" alt="Landscaped garden and stone patio">
+        <img class="sq reveal d2" src="./images/image-customer-30af808412.webp" alt="Stone patio with decorative edging">
+        <img class="sq reveal d1" src="./images/image-customer-7ae459c9d4.webp" alt="Front entrance with new block paving">
+        <img class="wide reveal d2" src="./images/image-customer-778e6dc723.webp" alt="Garden overhaul with fresh turfing">
+      </div>
+    </div>
+  </section>
+
+  <!-- REVIEWS -->
+  <section id="reviews" class="reviews">
+    <div class="wrap">
+      <div class="rev-head">
+        <p class="eyebrow reveal">Reviews</p>
+        <h2 class="reveal d1">What Bristol Customers Say</h2>
+        <div class="big-rating reveal d2">
+          <b>4.9</b>
+          <span class="stars" aria-hidden="true"><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i></span>
+          <span>across 29 verified Google reviews</span>
+        </div>
+      </div>
+      <div class="rev-grid">
+        <article class="rev reveal">
+          <span class="qmark" aria-hidden="true">“</span>
+          <p>I could not be happier with the work Adam and his lads did. They ploughed through the wind and terrible rain. The result is absolutely astounding!!! The driveway and upper half leading to the porch is unrecognisable from before the work started. I can not recommend them highly enough. Nothing was too much problem. They even carried my shopping from the car into the house when access was a little bit difficult! Do not look any further if you are looking to transform your property!!!!!</p>
+          <footer><span class="stars" aria-hidden="true"><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i></span><b>Michelle Wise</b><span>Google</span></footer>
+        </article>
+        <article class="rev reveal d1">
+          <span class="qmark" aria-hidden="true">“</span>
+          <p>Adam and his team were absolutely wonderful to work with on our recent garden project. From initial planning &amp; quotation through to completion, the whole process has been fantastic. This company really are the ‘real deal’. Thanks Adam and we look forward to working with you again in the future.</p>
+          <footer><span class="stars" aria-hidden="true"><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i></span><b>Mike Godwin</b><span>Google</span></footer>
+        </article>
+        <article class="rev reveal d2">
+          <span class="qmark" aria-hidden="true">“</span>
+          <p>We asked for Adam to undertake a complete overhaul of our garden and Adam came up with suggestions that we actually used. Adam and his team worked really hard to transform the space and it’s a high quality finish.</p>
+          <footer><span class="stars" aria-hidden="true"><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i></span><b>Rachael Levermore</b><span>Google</span></footer>
+        </article>
+        <article class="rev reveal d1">
+          <span class="qmark" aria-hidden="true">“</span>
+          <p>I’m very please with the work done by Adam and his team. The area was left tidy after each day and spotless on completion. The garden was finished off at a high standard and would recommend to others.</p>
+          <footer><span class="stars" aria-hidden="true"><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i></span><b>Aysha Choudhury</b><span>Google</span></footer>
+        </article>
+        <article class="rev reveal d2">
+          <span class="qmark" aria-hidden="true">“</span>
+          <p>Excellent service by Adam very happy with new patio and path to front garden along with slate chippings. Good quality work. Adam is friendly and helpful at all times. Thanks Adam.</p>
+          <footer><span class="stars" aria-hidden="true"><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i></span><b>Chris Smythe</b><span>Google</span></footer>
+        </article>
+        <article class="rev reveal d3">
+          <span class="qmark" aria-hidden="true">“</span>
+          <p>Nothing was too much problem. I can not recommend them highly enough.</p>
+          <footer><span class="stars" aria-hidden="true"><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i></span><b>Michelle Wise</b><span>Google</span></footer>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <div class="wrap contact-grid">
+      <div class="contact-copy">
+        <p class="eyebrow reveal">Get In Touch</p>
+        <h2 class="reveal d1">Arrange a free quotation</h2>
+        <p class="reveal d2">Call or WhatsApp Adam on 07500 864454 to arrange a free driveway or garden quotation. We answer seven days a week.</p>
+        <div class="c-list reveal d2">
+          <div class="c-item">
+            <i data-lucide="phone"></i>
+            <div><b>Telephone</b><a href="tel:+447500864454">07500 864454</a></div>
+          </div>
+          <div class="c-item">
+            <i data-lucide="clock"></i>
+            <div><b>Opening Hours</b><span>Monday to Sunday, 7:00 AM – 9:00 PM</span></div>
+          </div>
+          <div class="c-item">
+            <i data-lucide="map-pin"></i>
+            <div><b>Address</b><span>169 Kings Weston Ln, Bristol BS11 0QT</span></div>
+          </div>
+          <div class="c-item">
+            <i data-lucide="navigation"></i>
+            <div><b>Areas Served</b><span>Serving Bristol and surrounding areas</span></div>
+          </div>
+        </div>
+        <div class="hero-actions reveal d3" style="margin-top:26px">
+          <a class="btn btn-solid" href="tel:+447500864454">Call Now</a>
+          <a class="btn btn-ghost" href="https://wa.me/447500864454">WhatsApp</a>
+        </div>
+      </div>
+      <div class="map-frame reveal d2">
+        <div class="map-inner">
+          <iframe
+            title="Map — Meadows Gardens Landscape &amp; Driveways, 169 Kings Weston Ln, Bristol BS11 0QT"
+            src="https://www.google.com/maps/embed?origin=mfe&pb=!1m3!2m1!1s51.4985517%2C-2.6648179!6i15"
+            loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+        </div>
+        <p class="map-cap">Find us on Kings Weston Lane, Bristol · <a href="https://www.google.com/maps/place/Meadows+gardens+landscape+and+driveways/data=!4m7!3m6!1s0xad82d4207f743217:0xc8e25c9f468d35c0!8m2!3d51.4985517!4d-2.6648179!16s%2Fg%2F11ks2cxp60!19sChIJFzJ0fyDUgq0RwDWNRp9c4sg" target="_blank" rel="noopener" style="color:var(--green)">Open in Google Maps</a></p>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap f-grid">
+    <div class="f-brand">
+      <img src="starter-logo/logo-wide-dark.png" alt="Meadows Gardens Landscape &amp; Driveways">
+      <p>Block paving driveways, patios, pathways and complete garden transformations across Bristol, led by Adam and his crew.</p>
+    </div>
+    <div class="f-col">
+      <h4>Explore</h4>
+      <a href="#about">About</a>
+      <a href="#services">Services</a>
+      <a href="#work">Our Work</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#contact">Contact</a>
+    </div>
+    <div class="f-col">
+      <h4>Contact</h4>
+      <a href="tel:+447500864454">07500 864454</a>
+      <a href="https://wa.me/447500864454">WhatsApp Adam</a>
+      <li>169 Kings Weston Ln,<br>Bristol BS11 0QT</li>
+      <li>Mon–Sun, 7:00 AM – 9:00 PM</li>
+    </div>
+  </div>
+  <div class="wrap f-bottom">
+    <span>© <span id="yr" data-current-year>2026</span> Meadows Gardens Landscape &amp; Driveways. All rights reserved.</span>
+    <span>Serving Bristol and surrounding areas</span>
+  </div>
+</footer>
+
+<a class="fab" href="https://wa.me/447500864454" target="_blank" rel="noopener" aria-label="Chat with Adam on WhatsApp">
+  <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413"/></svg>
+</a>
+
+<script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
+<script>
+lucide.createIcons();
+document.getElementById('yr').textContent = new Date().getFullYear();
+
+/* Mobile menu */
+const burger = document.getElementById('burger');
+const nav = document.getElementById('nav');
+function closeMenu(){
+  nav.classList.remove('open');
+  burger.classList.remove('open');
+  burger.setAttribute('aria-expanded','false');
+  burger.setAttribute('aria-label','Open menu');
+  document.body.style.overflow = '';
+}
+burger.addEventListener('click', () => {
+  const open = nav.classList.toggle('open');
+  burger.classList.toggle('open', open);
+  burger.setAttribute('aria-expanded', open);
+  burger.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+  document.body.style.overflow = open ? 'hidden' : '';
+});
+nav.querySelectorAll('a').forEach(a => a.addEventListener('click', closeMenu));
+window.addEventListener('resize', () => { if (window.innerWidth >= 760) closeMenu(); });
+document.addEventListener('keydown', e => { if (e.key === 'Escape') closeMenu(); });
+
+/* Reveal on scroll */
+const io = new IntersectionObserver(entries => {
+  entries.forEach(en => { if (en.isIntersecting) { en.target.classList.add('in'); io.unobserve(en.target); } });
+}, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+
+/* Fill review stars (lucide stars are outlines; fill via created svgs) */
+document.querySelectorAll('.stars svg').forEach(s => s.style.fill = 'currentColor');
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "LandscapingBusiness",
+  "name": "Meadows Gardens Landscape & Driveways",
+  "description": "Block paving driveways, patios, pathways and complete garden transformations in Bristol, led by Adam and his crew.",
+  "telephone": "+447500864454",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "169 Kings Weston Ln",
+    "addressLocality": "Bristol",
+    "postalCode": "BS11 0QT",
+    "addressCountry": "GB"
+  },
+  "areaServed": "Bristol and surrounding areas",
+  "openingHours": "Mo-Su 07:00-21:00",
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": "4.9",
+    "reviewCount": "29"
+  },
+  "url": "https://www.google.com/maps/place/Meadows+gardens+landscape+and+driveways/data=!4m7!3m6!1s0xad82d4207f743217:0xc8e25c9f468d35c0!8m2!3d51.4985517!4d-2.6648179!16s%2Fg%2F11ks2cxp60!19sChIJFzJ0fyDUgq0RwDWNRp9c4sg"
+}
+</script>
+
+<script data-current-year-script>document.querySelectorAll('[data-current-year]').forEach(e=>e.textContent=new Date().getFullYear())</script>
+<script>document.addEventListener('DOMContentLoaded', function () { if (window.lucide) lucide.createIcons(); });</script></body>
+</html>

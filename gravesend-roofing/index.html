@@ -1,0 +1,500 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gravesend Roofing Specialist Ltd | 24/7 Roof Repairs in North Kent</title>
+<meta name="description" content="24/7 emergency roof repairs, lead flashing, flat roofs and chimney repointing across Gravesend and North Kent. Led by Bill, with 5.0 stars from 84 Google reviews. Call 07495 183348.">
+<link rel="icon" type="image/png" href="starter-logo/logo-wide.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,400;9..144,500;9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --charcoal:#303048;
+    --charcoal-deep:#23233a;
+    --terracotta:#c04818;
+    --terracotta-soft:#d97a4a;
+    --stone:#f6f2ea;
+    --stone-warm:#efe8db;
+    --ink:#2b2b3a;
+    --muted:#6d6d80;
+    --line:#e2dacb;
+    --serif:'Fraunces',Georgia,serif;
+    --sans:'Inter',system-ui,sans-serif;
+    --pad:clamp(1.25rem,5vw,6rem);
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{font-family:var(--sans);background:var(--stone);color:var(--ink);line-height:1.65;font-size:1rem;-webkit-font-smoothing:antialiased}
+  img{display:block;max-width:100%}
+  a{color:inherit;text-decoration:none}
+  .wrap{max-width:1240px;margin:0 auto;padding-left:var(--pad);padding-right:var(--pad)}
+  .eyebrow{font-family:var(--sans);font-size:.72rem;letter-spacing:.22em;text-transform:uppercase;color:var(--terracotta);font-weight:600;display:flex;align-items:center;gap:.75rem}
+  .eyebrow::before{content:"";width:2rem;height:1px;background:var(--terracotta)}
+  h1,h2,h3{font-family:var(--serif);font-weight:400;line-height:1.12;color:var(--charcoal);letter-spacing:-.01em}
+  h1{font-size:clamp(2.4rem,8vw,4.6rem)}
+  h2{font-size:clamp(1.9rem,5vw,3.2rem)}
+  h3{font-size:1.25rem;font-weight:500}
+  .reveal{opacity:0;transform:translateY(28px);transition:opacity .8s cubic-bezier(.2,.6,.2,1),transform .8s cubic-bezier(.2,.6,.2,1)}
+  .reveal.in{opacity:1;transform:none}
+  .d1{transition-delay:.1s}.d2{transition-delay:.2s}.d3{transition-delay:.3s}.d4{transition-delay:.4s}
+  @media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}}
+
+  /* ---------- header ---------- */
+  header{position:sticky;top:0;z-index:60;background:var(--stone);border-bottom:1px solid var(--line)}
+  .bar{display:flex;align-items:center;gap:1rem;min-height:72px}
+  .logo-link{display:flex;flex:1 1 auto;min-width:0;align-items:center}
+  .logo-link img{display:block;width:auto;height:auto;max-width:100%;max-height:48px}
+  .bar-right{flex:none;display:flex;align-items:center;gap:.75rem}
+  .nav-desktop{display:none}
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:.5rem;font-family:var(--sans);font-weight:600;font-size:.85rem;letter-spacing:.04em;padding:.7rem 1.4rem;border-radius:2px;transition:background .25s,color .25s,border-color .25s;cursor:pointer;border:1px solid transparent}
+  .btn-solid{background:var(--terracotta);color:#fff}
+  .btn-solid:hover{background:var(--charcoal)}
+  .btn-outline{border-color:var(--charcoal);color:var(--charcoal)}
+  .btn-outline:hover{background:var(--charcoal);color:var(--stone)}
+  .btn-dark{background:var(--charcoal);color:var(--stone)}
+  .btn-dark:hover{background:var(--terracotta)}
+  .menu-btn{display:inline-flex;align-items:center;justify-content:center;width:42px;height:42px;border:1px solid var(--line);background:transparent;color:var(--charcoal);border-radius:2px;cursor:pointer}
+  @media(min-width:960px){
+    .nav-desktop{display:flex;gap:2rem;margin-right:.5rem}
+    .nav-desktop a{font-size:.82rem;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);transition:color .2s}
+    .nav-desktop a:hover{color:var(--terracotta)}
+    .menu-btn{display:none}
+  }
+  .mobile-nav{position:fixed;inset:0;background:var(--charcoal-deep);z-index:70;display:flex;flex-direction:column;padding:1.25rem var(--pad) 2.5rem;transform:translateX(100%);transition:transform .4s cubic-bezier(.3,.7,.2,1);visibility:hidden}
+  .mobile-nav.open{transform:none;visibility:visible}
+  .mobile-top{display:flex;align-items:center;justify-content:space-between;min-height:52px;margin-bottom:2rem}
+  .mobile-top img{max-height:34px;width:auto}
+  .close-btn{width:42px;height:42px;border:1px solid rgba(255,255,255,.25);background:transparent;color:#f6f2ea;border-radius:2px;display:flex;align-items:center;justify-content:center;cursor:pointer}
+  .mobile-nav nav{display:flex;flex-direction:column;gap:.25rem}
+  .mobile-nav nav a{font-family:var(--serif);font-size:2rem;color:var(--stone);padding:.6rem 0;border-bottom:1px solid rgba(255,255,255,.08)}
+  .mobile-nav .btn{margin-top:2rem;justify-content:center}
+  .mobile-note{margin-top:1.25rem;color:rgba(246,242,234,.6);font-size:.85rem}
+
+  /* ---------- hero ---------- */
+  .hero{padding:clamp(3rem,8vw,6.5rem) 0 clamp(3rem,7vw,5.5rem);overflow:hidden}
+  .hero-grid{display:grid;gap:2.5rem;align-items:center}
+  .hero h1{margin:1.25rem 0 1.5rem}
+  .hero h1 em{font-style:italic;color:var(--terracotta)}
+  .hero p.lead{color:var(--muted);max-width:34rem;font-size:1.05rem;margin-bottom:2rem}
+  .hero-ctas{display:flex;flex-wrap:wrap;gap:.75rem}
+  .hero-meta{margin-top:2.25rem;display:flex;flex-wrap:wrap;gap:1.5rem 2.5rem}
+  .hero-meta div{display:flex;align-items:center;gap:.6rem;font-size:.85rem;color:var(--charcoal);font-weight:500}
+  .hero-meta svg{color:var(--terracotta)}
+  .hero-visual{position:relative}
+  .hero-visual::before{content:"";position:absolute;top:-1.25rem;right:-1.25rem;width:62%;height:62%;background:var(--stone-warm);z-index:0}
+  .hero-visual::after{content:"";position:absolute;bottom:-1rem;left:-1rem;width:44%;aspect-ratio:1;background:var(--terracotta);opacity:.12;z-index:0}
+  .hero-visual img{position:relative;z-index:1;width:100%;aspect-ratio:4/5;object-fit:cover;object-position:center}
+  .hero-badge{position:relative;z-index:2;margin:-3.5rem 0 0 auto;width:min(15rem,80%);background:var(--charcoal);color:var(--stone);padding:1.25rem 1.5rem}
+  .hero-badge strong{font-family:var(--serif);font-size:1.6rem;font-weight:500;display:block;color:#fff}
+  .hero-badge span{font-size:.78rem;letter-spacing:.06em;color:rgba(246,242,234,.75)}
+  @media(min-width:900px){
+    .hero-grid{grid-template-columns:7fr 6fr;gap:4rem}
+    .hero-visual{transform:translateY(-1.5rem)}
+  }
+
+  /* ---------- trust strip ---------- */
+  .trust{background:var(--charcoal);color:var(--stone)}
+  .trust-inner{display:grid;grid-template-columns:repeat(2,1fr);gap:0}
+  .trust-item{padding:1.6rem 1rem;text-align:center;border:0 solid rgba(255,255,255,.1)}
+  .trust-item svg{color:var(--terracotta-soft);margin-bottom:.5rem}
+  .trust-item strong{display:block;font-family:var(--serif);font-size:1.15rem;font-weight:500;color:#fff}
+  .trust-item span{font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;color:rgba(246,242,234,.6)}
+  .trust-item:nth-child(1){border-right-width:1px;border-bottom-width:1px}
+  .trust-item:nth-child(2){border-bottom-width:1px}
+  .trust-item:nth-child(3){border-right-width:1px}
+  @media(min-width:900px){.trust-inner{grid-template-columns:repeat(4,1fr)}.trust-item{border-width:0!important;border-right-width:1px!important}.trust-item:last-child{border-right-width:0!important}}
+
+  /* ---------- sections ---------- */
+  section{padding:clamp(3.5rem,9vw,7rem) 0}
+  .sec-head{max-width:44rem;margin-bottom:clamp(2.5rem,6vw,4rem)}
+  .sec-head h2{margin:1rem 0 1rem}
+  .sec-head p{color:var(--muted)}
+
+  /* services — asymmetric editorial rows */
+  .svc{display:grid;gap:1.75rem;align-items:center;margin-bottom:clamp(3rem,7vw,5.5rem)}
+  .svc:last-child{margin-bottom:0}
+  .svc img{width:100%;aspect-ratio:5/4;object-fit:cover}
+  .svc .num{font-family:var(--serif);font-size:.95rem;color:var(--terracotta);letter-spacing:.1em;margin-bottom:.75rem;display:block}
+  .svc h3{font-size:clamp(1.5rem,4vw,2.1rem);margin-bottom:.75rem}
+  .svc p{color:var(--muted);margin-bottom:1.25rem}
+  .svc ul{list-style:none;margin-bottom:1.5rem}
+  .svc ul li{display:flex;gap:.6rem;align-items:flex-start;font-size:.92rem;color:var(--charcoal);padding:.3rem 0}
+  .svc ul svg{flex:none;margin-top:.25rem;color:var(--terracotta)}
+  @media(min-width:900px){
+    .svc{grid-template-columns:1fr 1fr;gap:5rem}
+    .svc.flip .svc-img{order:2}
+    .svc .svc-text{max-width:30rem}
+    .svc:nth-child(odd) .svc-img{transform:translateY(1.5rem)}
+    .svc:nth-child(even) .svc-img{transform:translateY(-1.5rem)}
+  }
+
+  /* about */
+  .about{background:var(--stone-warm)}
+  .about-grid{display:grid;gap:2.5rem;align-items:center}
+  .about-visual{position:relative}
+  .about-visual img{width:100%;aspect-ratio:3/4;object-fit:cover}
+  .about-visual figcaption{position:absolute;left:0;bottom:0;background:var(--terracotta);color:#fff;font-size:.75rem;letter-spacing:.14em;text-transform:uppercase;padding:.7rem 1.2rem}
+  .about h2{margin:1rem 0 1.25rem}
+  .about p{color:var(--muted);margin-bottom:1rem;max-width:36rem}
+  .about .sig{font-family:var(--serif);font-style:italic;font-size:1.3rem;color:var(--charcoal);margin-top:1.75rem}
+  @media(min-width:900px){.about-grid{grid-template-columns:5fr 7fr;gap:5rem}.about-visual{transform:translateY(-1.25rem)}}
+
+  /* reviews */
+  .reviews-grid{display:grid;gap:1.25rem}
+  .review{background:#fff;border:1px solid var(--line);padding:1.75rem;display:flex;flex-direction:column;gap:1rem}
+  .stars{display:flex;gap:.2rem;color:var(--terracotta)}
+  .review blockquote{font-size:.95rem;color:var(--ink);flex:1}
+  .review cite{font-style:normal;font-size:.78rem;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+  .rating-card{background:var(--charcoal);color:var(--stone);padding:1.75rem;display:flex;flex-direction:column;justify-content:center;gap:.5rem}
+  .rating-card .big{font-family:var(--serif);font-size:3rem;color:#fff;line-height:1}
+  .rating-card p{font-size:.85rem;color:rgba(246,242,234,.7)}
+  @media(min-width:700px){.reviews-grid{grid-template-columns:1fr 1fr}.rating-card{grid-column:1/-1;flex-direction:row;align-items:center;gap:2rem}}
+  @media(min-width:1000px){.reviews-grid{grid-template-columns:repeat(3,1fr)}.rating-card{grid-column:auto}}
+
+  /* contact */
+  .contact{background:var(--charcoal-deep);color:var(--stone)}
+  .contact .eyebrow{color:var(--terracotta-soft)}
+  .contact .eyebrow::before{background:var(--terracotta-soft)}
+  .contact h2{color:#fff;margin:1rem 0 1rem}
+  .contact-grid{display:grid;gap:2.5rem;margin-top:2.5rem}
+  .c-item{display:flex;gap:1rem;padding:1.1rem 0;border-bottom:1px solid rgba(255,255,255,.1)}
+  .c-item svg{flex:none;color:var(--terracotta-soft);margin-top:.2rem}
+  .c-item strong{display:block;font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:rgba(246,242,234,.55);margin-bottom:.2rem}
+  .c-item span,.c-item a{font-size:1rem;color:var(--stone)}
+  .c-item a:hover{color:var(--terracotta-soft)}
+  .map-frame{width:100%;height:100%;min-height:320px;border:1px solid rgba(255,255,255,.15);filter:grayscale(.15)}
+  .map-frame iframe{width:100%;height:100%;min-height:320px;border:0;display:block}
+  @media(min-width:900px){.contact-grid{grid-template-columns:5fr 6fr;gap:4rem}}
+
+  /* footer */
+  footer{background:var(--charcoal-deep);color:rgba(246,242,234,.65);border-top:1px solid rgba(255,255,255,.08);padding:2.5rem 0}
+  .foot{display:flex;flex-direction:column;gap:1.5rem;align-items:flex-start}
+  .foot img{max-height:40px;width:auto}
+  .foot nav{display:flex;flex-wrap:wrap;gap:1.5rem;font-size:.8rem;letter-spacing:.08em;text-transform:uppercase}
+  .foot nav a:hover{color:var(--terracotta-soft)}
+  .foot .fine{font-size:.78rem;width:100%}
+  @media(min-width:900px){.foot{flex-direction:row;align-items:center;justify-content:space-between}.foot .fine{width:auto}}
+
+  /* FAB */
+  .wa-fab{position:fixed;right:1.25rem;bottom:1.25rem;z-index:80;width:56px;height:56px;border-radius:50%;background:var(--terracotta);color:#fff;display:flex;align-items:center;justify-content:center;box-shadow:0 8px 24px rgba(48,48,72,.35);transition:transform .25s,background .25s}
+  .wa-fab:hover{transform:scale(1.08);background:var(--charcoal)}
+  .wa-fab svg{width:26px;height:26px}
+</style>
+<style data-starter-logo-fit>img[src*="starter-logo/logo-"]{object-fit:contain!important;object-position:left center}</style></head>
+<body>
+
+<header>
+  <div class="wrap bar">
+    <a class="logo-link" href="#top" aria-label="Gravesend Roofing Specialist Ltd — home">
+      <img src="starter-logo/logo-wide.png" alt="Gravesend Roofing Specialist Ltd">
+    </a>
+    <div class="bar-right">
+      <nav class="nav-desktop" aria-label="Primary">
+        <a href="#services">Services</a>
+        <a href="#about">About</a>
+        <a href="#reviews">Reviews</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <a class="btn btn-solid" href="tel:07495183348">Call</a>
+      <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false">
+        <i data-lucide="menu"></i>
+      </button>
+    </div>
+  </div>
+</header>
+
+<div class="mobile-nav" id="mobileNav" aria-hidden="true">
+  <div class="mobile-top">
+    <img src="starter-logo/logo-wide-dark.png" alt="Gravesend Roofing Specialist Ltd">
+    <button class="close-btn" id="closeBtn" aria-label="Close menu"><i data-lucide="x"></i></button>
+  </div>
+  <nav aria-label="Mobile">
+    <a href="#services">Services</a>
+    <a href="#about">About</a>
+    <a href="#reviews">Reviews</a>
+    <a href="#contact">Contact</a>
+  </nav>
+  <a class="btn btn-solid" href="tel:07495183348">Call</a>
+  <p class="mobile-note">Open 24 hours, 7 days a week. Gravesend &amp; North Kent</p>
+</div>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" style="padding-top:clamp(3rem,8vw,6.5rem)">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow reveal">Gravesend &amp; North Kent</span>
+        <h1 class="reveal d1">Roof Repairs in Gravesend, 24 Hours a Day</h1>
+        <p class="lead reveal d2">Bill and his experienced Kent crew are on call 24 hours a day. Call us out for storm leaks that can't wait, or book planned roof work done once and done well.</p>
+        <div class="hero-ctas reveal d3">
+          <a class="btn btn-solid" href="tel:07495183348"><i data-lucide="phone"></i>Call Bill on 07495 183348</a>
+          <a class="btn btn-outline" href="#contact">Free Quote</a>
+        </div>
+        <div class="hero-meta reveal d4">
+          <div><i data-lucide="star"></i>5.0 from 84 Google reviews</div>
+          <div><i data-lucide="clock"></i>Open 24 hours, 7 days a week</div>
+        </div>
+      </div>
+      <div class="hero-visual reveal d2">
+        <img src="./images/image-customer-47b08612e0.webp" alt="A pitched roof being worked on by the Gravesend Roofing Specialist team">
+        <div class="hero-badge">
+          <strong>24/7</strong>
+          <span>Emergency leak response across North Kent</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TRUST -->
+  <div class="trust">
+    <div class="wrap trust-inner">
+      <div class="trust-item reveal"><i data-lucide="star"></i><strong>5.0 / 5.0</strong><span>84 Google reviews</span></div>
+      <div class="trust-item reveal d1"><i data-lucide="clock"></i><strong>24 / 7</strong><span>Always available</span></div>
+      <div class="trust-item reveal d2"><i data-lucide="shield-check"></i><strong>15 Years</strong><span>Workmanship guarantee</span></div>
+      <div class="trust-item reveal d3"><i data-lucide="map-pin"></i><strong>Local Crew</strong><span>Gravesend &amp; North Kent</span></div>
+    </div>
+  </div>
+
+  <!-- SERVICES -->
+  <section id="services">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow reveal">What we do</span>
+        <h2 class="reveal d1">Roofing Services in Gravesend and North Kent</h2>
+        <p class="reveal d2">We fix everything from a single broken tile to a full flat roof renewal. Bill and the same crew do every job.</p>
+      </div>
+
+      <article class="svc">
+        <div class="svc-img reveal"><img src="./images/image-customer-9b37e2d372.webp" alt="Roofer carrying out emergency repair work"></div>
+        <div class="svc-text reveal d1">
+          <span class="num">01</span>
+          <h3>Emergency Leak &amp; Roof Repairs</h3>
+          <p>Heavy-rain leaks, broken tiles and storm damage don't keep office hours, and neither do we. Call any time and we respond fast, day or night.</p>
+          <ul>
+            <li><i data-lucide="check"></i>24/7 rapid response across Gravesend and North Kent</li>
+            <li><i data-lucide="check"></i>Storm damage and heavy-rain leak repairs</li>
+            <li><i data-lucide="check"></i>Broken and slipped tile replacement</li>
+          </ul>
+          <a class="btn btn-outline" href="tel:07495183348">Call Now</a>
+        </div>
+      </article>
+
+      <article class="svc flip">
+        <div class="svc-img reveal"><img src="./images/image-customer-bd579386c1.webp" alt="Lead flashing and chimney detailing on a Kent roof"></div>
+        <div class="svc-text reveal d1">
+          <span class="num">02</span>
+          <h3>Lead Flashing &amp; Chimney Repointing</h3>
+          <p>This is the work that keeps water out of your home for years. We replace lead flashing and repoint chimney stacks, and we finish the job neatly.</p>
+          <ul>
+            <li><i data-lucide="check"></i>Full lead flashing replacement on dividing walls</li>
+            <li><i data-lucide="check"></i>Chimney stack repointing and weatherproofing</li>
+            <li><i data-lucide="check"></i>Clean, weather-tight finishes throughout</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="svc">
+        <div class="svc-img reveal"><img src="./images/image-customer-76c26ed795.webp" alt="Flat roof renewal on a home extension"></div>
+        <div class="svc-text reveal d1">
+          <span class="num">03</span>
+          <h3>Flat Roof Replacement</h3>
+          <p>Felt flat roof renewals for extensions, garages and porches. We lay and seal the new felt so your roof stays weatherproof for years.</p>
+          <ul>
+            <li><i data-lucide="check"></i>Complete felt flat roof renewals</li>
+            <li><i data-lucide="check"></i>Extensions, garages and porches</li>
+            <li><i data-lucide="check"></i>Weatherproof finishes with long-term guarantees</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="svc flip">
+        <div class="svc-img reveal"><img src="./images/image-customer-db98aadb78.webp" alt="Ridge tiles and dormer window roofing maintained to a high standard"></div>
+        <div class="svc-text reveal d1">
+          <span class="num">04</span>
+          <h3>Ridge Tiles &amp; Dormer Window Roofing</h3>
+          <p>Ridge tile repointing, dormer repairs and complete pitched roof maintenance. We keep your roof weather-tight and looking sharp.</p>
+          <ul>
+            <li><i data-lucide="check"></i>Ridge tile repointing</li>
+            <li><i data-lucide="check"></i>Dormer window repairs and roofing</li>
+            <li><i data-lucide="check"></i>Complete pitched roof maintenance</li>
+          </ul>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="about" id="about">
+    <div class="wrap about-grid">
+      <figure class="about-visual reveal">
+        <img src="./images/image-customer-db98aadb78.webp" alt="Bill and the team's finished pitched roof work in Kent">
+        <figcaption>Bill &amp; Team</figcaption>
+      </figure>
+      <div class="reveal d1">
+        <span class="eyebrow">About us</span>
+        <h2>Meet Bill and His Kent Roofing Crew</h2>
+        <p>Gravesend Roofing Specialist Ltd is led by Bill and his experienced Kent roofing crew — 84 five-star Google reviews and counting. Available 24 hours a day for urgent storm leaks as well as planned roof upgrades.</p>
+        <p>The team handles lead flashing replacement, ridge tile repointing, broken tiles, flat roof felt renewals, chimney stacks, and dormer windows, with competitive pricing and work backed by a 15-year guarantee.</p>
+        <p class="sig">Bill &amp; the team</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- REVIEWS -->
+  <section id="reviews">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow reveal">Reviews</span>
+        <h2 class="reveal d1">What Our Customers Say</h2>
+        <p class="reveal d2">5.0 stars across 84 verified Google reviews.</p>
+      </div>
+      <div class="reviews-grid">
+        <div class="rating-card reveal">
+          <span class="big">5.0</span>
+          <div>
+            <div class="stars"><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i></div>
+            <p>Across 84 verified Google reviews for Gravesend Roofing Specialist Ltd.</p>
+          </div>
+        </div>
+        <article class="review reveal d1">
+          <div class="stars"><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i></div>
+          <blockquote>"After heavy rain left me with a leak, contacting Gravesend Roofing Specialists was the best decision. Bill rearranged his schedule to fit me in and sent three guys to replace the lead flashing on all four dividing walls (even came out on a Saturday) Really happy with the result 🤩 I honestly couldn’t recommend Bill and his team highly enough. If you need reliable roofing specialists, or you need an urgent job, these are definitely the people to call! Thank you, Bill and the team! 🙏"</blockquote>
+          <cite>Dita O</cite>
+        </article>
+        <article class="review reveal d2">
+          <div class="stars"><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i></div>
+          <blockquote>"Having only recently moved into the area, and needing some work doing to point a chimney stack and replace flashing we had no idea of a trustworthy tradesman to do the work. Sticking a pin in the local trade magazine hit the bullseye first …"</blockquote>
+          <cite>Stephen Syers</cite>
+        </article>
+        <article class="review reveal d1">
+          <div class="stars"><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i></div>
+          <blockquote>"I used ‘Gravesend Roofing Specialist’ (2nd & 3rd June 2026) to re-point my ridge tiles, replace a number of broken tiles and replace the felt on my extension flat roof. Bill and his team (Levi, George & Gary) were excellent and their work very professional. My pitched roof look sharp, tidy and well maintained whilst my flat roof looks great and weatherproof. I have confidence in their work which came with a 15 year guarantee. I plan to use Bill and the team again to repair my gutters. Would I recommend Gravesend Roofing Specialist to anyone who asks my opinion and will use again. Also there price was very competitive also. Thank you Bill and the lads!"</blockquote>
+          <cite>Janet &amp; Bob Rudge</cite>
+        </article>
+        <article class="review reveal d2">
+          <div class="stars"><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i></div>
+          <blockquote>"Great company highly recommend very professional work. Top line definitely the people for all roofing work and anything roofing and associated work . Done a great job job on my dorma windows and roof repairs ."</blockquote>
+          <cite>MegaRic18</cite>
+        </article>
+        <article class="review reveal d3">
+          <div class="stars"><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i></div>
+          <blockquote>"I recently hired Gravesend Roofing for work on my property, and I’m very pleased with the results. From the initial consultation to the final touches, their team was professional, efficient, and highly skilled. Communication was clear …"</blockquote>
+          <cite>H B</cite>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="contact" id="contact">
+    <div class="wrap">
+      <span class="eyebrow reveal">Get in touch</span>
+      <h2 class="reveal d1">Call or WhatsApp Bill Anytime</h2>
+      <p class="reveal d2" style="color:rgba(246,242,234,.7);max-width:36rem">For 24/7 leak repairs or a free roofing quote, call or message Bill directly. You speak to him, not a call centre.</p>
+      <div class="contact-grid">
+        <div class="reveal d2">
+          <div class="c-item">
+            <i data-lucide="phone"></i>
+            <div><strong>Telephone</strong><a href="tel:07495183348">07495 183348</a></div>
+          </div>
+          <div class="c-item">
+            <i data-lucide="message-circle"></i>
+            <div><strong>WhatsApp</strong><a href="https://wa.me/447495183348" target="_blank" rel="noopener">Message Bill on WhatsApp</a></div>
+          </div>
+          <div class="c-item">
+            <i data-lucide="map-pin"></i>
+            <div><strong>Address</strong><span>19 Valley Dr, Gravesend, Kent DA12 5RR</span></div>
+          </div>
+          <div class="c-item">
+            <i data-lucide="clock"></i>
+            <div><strong>Hours</strong><span>Open 24 hours, 7 days a week</span></div>
+          </div>
+          <div class="c-item">
+            <i data-lucide="map"></i>
+            <div><strong>Areas served</strong><span>Serving Gravesend and North Kent</span></div>
+          </div>
+        </div>
+        <div class="map-frame reveal d3">
+          <iframe title="Gravesend Roofing Specialist Ltd on Google Maps" src="https://www.google.com/maps/embed?origin=mfe&pb=!1m2!2m1!1s51.4311313%2C0.3869469" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <a href="#top" aria-label="Gravesend Roofing Specialist Ltd — back to top">
+      <img src="starter-logo/logo-wide-dark.png" alt="Gravesend Roofing Specialist Ltd">
+    </a>
+    <nav aria-label="Footer">
+      <a href="#services">Services</a>
+      <a href="#about">About</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <p class="fine">© <span id="yr" data-current-year>2026</span> Gravesend Roofing Specialist Ltd · 19 Valley Dr, Gravesend, Kent DA12 5RR · 07495 183348</p>
+  </div>
+</footer>
+
+<a class="wa-fab" href="https://wa.me/447495183348" target="_blank" rel="noopener" aria-label="WhatsApp Bill on 07495 183348">
+  <i data-lucide="message-circle"></i>
+</a>
+
+<script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
+<script>
+  lucide.createIcons();
+
+  // Mobile menu
+  const nav = document.getElementById('mobileNav');
+  const menuBtn = document.getElementById('menuBtn');
+  const closeBtn = document.getElementById('closeBtn');
+  function openMenu(){ nav.classList.add('open'); nav.setAttribute('aria-hidden','false'); menuBtn.setAttribute('aria-expanded','true'); document.body.style.overflow='hidden'; }
+  function closeMenu(){ nav.classList.remove('open'); nav.setAttribute('aria-hidden','true'); menuBtn.setAttribute('aria-expanded','false'); document.body.style.overflow=''; }
+  menuBtn.addEventListener('click', openMenu);
+  closeBtn.addEventListener('click', closeMenu);
+  nav.querySelectorAll('a').forEach(a => a.addEventListener('click', closeMenu));
+  document.addEventListener('keydown', e => { if(e.key === 'Escape') closeMenu(); });
+
+  // Reveal on scroll
+  const io = new IntersectionObserver(entries => {
+    entries.forEach(en => { if(en.isIntersecting){ en.target.classList.add('in'); io.unobserve(en.target); } });
+  }, { threshold: 0.12 });
+  document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+
+  document.getElementById('yr').textContent = new Date().getFullYear();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "RoofingContractor",
+  "name": "Gravesend Roofing Specialist Ltd",
+  "telephone": "07495 183348",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "19 Valley Dr",
+    "addressLocality": "Gravesend",
+    "addressRegion": "Kent",
+    "postalCode": "DA12 5RR",
+    "addressCountry": "GB"
+  },
+  "geo": { "@type": "GeoCoordinates", "latitude": 51.4311313, "longitude": 0.3869469 },
+  "openingHoursSpecification": {
+    "@type": "OpeningHoursSpecification",
+    "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],
+    "opens": "00:00",
+    "closes": "23:59"
+  },
+  "areaServed": ["Gravesend", "North Kent"],
+  "aggregateRating": { "@type": "AggregateRating", "ratingValue": "5.0", "reviewCount": "84" }
+}
+</script>
+
+<script data-current-year-script>document.querySelectorAll('[data-current-year]').forEach(e=>e.textContent=new Date().getFullYear())</script>
+<script>document.addEventListener('DOMContentLoaded', function () { if (window.lucide) lucide.createIcons(); });</script></body>
+</html>

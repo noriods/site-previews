@@ -1,0 +1,631 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>KK Roofing | Chimney Repairs, Emergency Roof Leak Fixes &amp; Residential Roofing in Nailsea, Bristol</title>
+<meta name="description" content="KK Roofing, Nailsea, Bristol. Chimney leak repairs, emergency roof repairs and residential roofing by Keith Kent. 4.8★ from 53 Google reviews. Call or WhatsApp 07889 955819.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --red:#B32B24;
+    --red-dark:#8f211c;
+    --slate:#1E2126;
+    --slate-2:#3A3E45;
+    --ink:#23262B;
+    --muted:#5C6067;
+    --paper:#FCFBF9;
+    --stone:#F2EFEA;
+    --line:#E5E1DA;
+    --white:#FFFFFF;
+    --radius:2px;
+  }
+  *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{
+    font-family:'Inter',system-ui,sans-serif;
+    background:var(--paper);
+    color:var(--ink);
+    line-height:1.65;
+    font-size:16px;
+    -webkit-font-smoothing:antialiased;
+  }
+  img{display:block;max-width:100%}
+  a{color:inherit;text-decoration:none}
+  .serif{font-family:'Fraunces',Georgia,serif;font-weight:500;letter-spacing:-0.01em}
+  .wrap{width:min(1120px,100% - 2.5rem);margin-inline:auto}
+  @media(min-width:900px){.wrap{width:min(1120px,100% - 6rem)}}
+
+  /* ---------- header ---------- */
+  .header{
+    position:sticky;top:0;z-index:50;
+    background:var(--white);
+    border-bottom:1px solid var(--line);
+  }
+  .header-inner{
+    display:flex;align-items:center;justify-content:space-between;
+    gap:1rem;min-height:72px;position:relative;
+  }
+  .site-logo img{width:120px;height:auto;object-fit:contain}
+  @media(min-width:900px){.site-logo img{width:150px}}
+  .nav{display:none}
+  @media(min-width:900px){
+    .nav{display:flex;align-items:center;gap:2rem}
+    .nav a{font-size:.82rem;font-weight:500;letter-spacing:.06em;text-transform:uppercase;color:var(--slate-2);transition:color .2s}
+    .nav a:hover{color:var(--red)}
+  }
+  .header-actions{display:flex;align-items:center;gap:.65rem}
+  .btn{
+    display:inline-flex;align-items:center;justify-content:center;gap:.5rem;
+    font-family:'Inter',sans-serif;font-weight:600;font-size:.85rem;
+    letter-spacing:.05em;text-transform:uppercase;
+    padding:.8rem 1.4rem;border-radius:var(--radius);
+    cursor:pointer;border:1px solid transparent;
+    transition:background .2s,color .2s,border-color .2s,transform .2s;
+  }
+  .btn svg{width:16px;height:16px}
+  .btn-red{background:var(--red);color:#fff}
+  .btn-red:hover{background:var(--red-dark)}
+  .btn-outline{background:transparent;color:var(--slate);border-color:var(--slate)}
+  .btn-outline:hover{background:var(--slate);color:#fff}
+  .btn-lg{padding:1.05rem 2rem;font-size:.9rem}
+  .btn-call-head{padding:.62rem 1.05rem}
+  .menu-toggle{
+    display:flex;background:none;border:1px solid var(--line);border-radius:var(--radius);
+    padding:.5rem .6rem;cursor:pointer;color:var(--slate);
+  }
+  .menu-toggle svg{width:22px;height:22px}
+  @media(min-width:900px){.menu-toggle{display:none}}
+
+  .mobile-menu{
+    position:fixed;inset:0;z-index:60;background:var(--white);
+    display:flex;flex-direction:column;
+    transform:translateX(100%);transition:transform .3s ease;
+  }
+  .mobile-menu.open{transform:translateX(0)}
+  .mobile-menu-top{display:flex;align-items:center;justify-content:space-between;min-height:72px;border-bottom:1px solid var(--line);padding-inline:1.25rem}
+  .mobile-menu-top img{width:110px;height:auto}
+  .mobile-menu nav{display:flex;flex-direction:column;padding:2rem 1.25rem;gap:.25rem}
+  .mobile-menu nav a{font-family:'Fraunces',serif;font-size:1.7rem;padding:.7rem 0;border-bottom:1px solid var(--line);color:var(--slate)}
+  .mobile-menu .btn{margin:1.25rem}
+  .mobile-tel{padding:0 1.25rem 2rem;color:var(--muted);font-size:.95rem}
+  .mobile-tel a{font-weight:600;color:var(--slate);font-size:1.2rem}
+
+  /* ---------- hero ---------- */
+  .hero{position:relative;background:var(--white);overflow:hidden}
+  .hero-grid{display:grid}
+  @media(min-width:900px){.hero-grid{grid-template-columns:1fr 1fr;align-items:stretch}}
+  .hero-text{
+    padding:3.5rem 0 3rem;position:relative;
+    background:linear-gradient(160deg,rgba(179,43,36,.05),rgba(252,251,249,0) 55%);
+  }
+  @media(min-width:900px){.hero-text{padding:6.5rem 0;order:1}}
+  .kicker{
+    display:inline-flex;align-items:center;gap:.55rem;
+    font-size:.75rem;font-weight:600;letter-spacing:.16em;text-transform:uppercase;
+    color:var(--red);margin-bottom:1.4rem;
+  }
+  .kicker::before{content:"";width:28px;height:1px;background:var(--red)}
+  .hero h1{font-size:clamp(2.3rem,7.5vw,3.9rem);line-height:1.08;color:var(--slate)}
+  .hero h1 em{font-style:italic;color:var(--red)}
+  .hero p.lede{margin-top:1.5rem;max-width:34rem;color:var(--muted);font-size:1.05rem}
+  .hero-ctas{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:2.2rem}
+  .hero-trust{display:flex;align-items:center;gap:.9rem;margin-top:2.2rem}
+  .stars{display:flex;gap:2px;color:var(--red)}
+  .stars svg{width:16px;height:16px;fill:currentColor;stroke:none}
+  .hero-trust strong{font-size:.95rem}
+  .hero-trust span{color:var(--muted);font-size:.85rem}
+  .hero-media{position:relative;min-height:340px}
+  @media(min-width:900px){.hero-media{min-height:0;order:2}}
+  .hero-media img{width:100%;height:100%;object-fit:cover;object-position:center 35%}
+  .hero-badge{
+    position:absolute;left:1.25rem;bottom:1.25rem;
+    background:rgba(30,33,38,.82);backdrop-filter:blur(6px);
+    color:#fff;padding:.9rem 1.1rem;border-radius:var(--radius);
+    font-size:.8rem;line-height:1.5;max-width:15rem;
+  }
+  .hero-badge strong{display:block;font-family:'Fraunces',serif;font-size:1.05rem;font-weight:500;letter-spacing:0}
+  @media(min-width:900px){.hero-badge{left:2.5rem;bottom:2.5rem}}
+
+  /* ---------- ticker band ---------- */
+  .band{
+    background:var(--slate);color:#fff;
+    padding:1rem 0;
+  }
+  .band-inner{display:flex;flex-wrap:wrap;justify-content:center;gap:.6rem 2.2rem;font-size:.8rem;letter-spacing:.1em;text-transform:uppercase}
+  .band-inner span{display:inline-flex;align-items:center;gap:.55rem}
+  .band-inner svg{width:15px;height:15px;color:var(--red);stroke-width:2}
+  @media(min-width:900px){.band-inner{justify-content:space-between}}
+
+  /* ---------- sections ---------- */
+  section{padding:4.5rem 0}
+  @media(min-width:900px){section{padding:7rem 0}}
+  .sec-head{max-width:40rem;margin-bottom:3rem}
+  .sec-head.center{margin-inline:auto;text-align:center}
+  .sec-head h2{font-size:clamp(1.9rem,5vw,2.7rem);line-height:1.12;color:var(--slate);margin-top:1rem}
+  .sec-head p{margin-top:1rem;color:var(--muted)}
+  .sec-head.center p{margin-inline:auto;max-width:36rem}
+
+  /* ---------- services ---------- */
+  .services{background:var(--white);border-top:1px solid var(--line)}
+  .svc-grid{display:grid;gap:0;border-top:1px solid var(--line)}
+  @media(min-width:900px){.svc-grid{grid-template-columns:1fr 1fr}}
+  .svc{
+    border-bottom:1px solid var(--line);padding:2.2rem 1.25rem;
+    display:flex;gap:1.4rem;align-items:flex-start;
+    transition:background .25s;
+  }
+  .svc:hover{background:var(--stone)}
+  @media(min-width:900px){
+    .svc{padding:3rem 2.5rem}
+    .svc:nth-child(odd){border-right:1px solid var(--line)}
+  }
+  .svc-num{font-family:'Fraunces',serif;font-size:1.05rem;color:var(--red);min-width:2.2rem;padding-top:.35rem}
+  .svc h3{font-family:'Fraunces',serif;font-weight:500;font-size:1.35rem;color:var(--slate);line-height:1.25}
+  .svc p{margin-top:.6rem;color:var(--muted);font-size:.95rem}
+  .svc-icon{flex-shrink:0;width:44px;height:44px;border:1px solid var(--line);border-radius:50%;display:flex;align-items:center;justify-content:center;color:var(--red);background:#fff}
+  .svc-icon svg{width:20px;height:20px;stroke-width:1.6}
+
+  /* ---------- about ---------- */
+  .about{background:var(--paper)}
+  .about-grid{display:grid;gap:3rem;align-items:center}
+  @media(min-width:900px){.about-grid{grid-template-columns:5fr 6fr;gap:5rem}}
+  .about-media{position:relative}
+  .about-media img{width:100%;height:100%;object-fit:cover;border-radius:var(--radius);aspect-ratio:4/3}
+  @media(min-width:900px){.about-media img{aspect-ratio:4/5;height:100%}}
+  .about-body h2{font-size:clamp(1.9rem,5vw,2.7rem);line-height:1.12;color:var(--slate);margin-top:1rem}
+  .about-body p{margin-top:1.2rem;color:var(--muted)}
+  .about-body p strong{color:var(--slate)}
+  .about-stats{display:flex;gap:2.5rem;margin-top:2.2rem;padding-top:2rem;border-top:1px solid var(--line);flex-wrap:wrap}
+  .about-stats div strong{display:block;font-family:'Fraunces',serif;font-size:2rem;color:var(--red);line-height:1.1}
+  .about-stats div span{font-size:.78rem;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+
+  /* ---------- reviews ---------- */
+  .reviews{background:var(--stone)}
+  .rev-grid{display:grid;gap:1px;background:var(--line);border:1px solid var(--line)}
+  @media(min-width:900px){.rev-grid{grid-template-columns:repeat(3,1fr)}}
+  .rev{background:var(--stone);padding:2.2rem 1.75rem;display:flex;flex-direction:column;gap:1rem}
+  @media(min-width:900px){.rev{padding:2.6rem 2.2rem}}
+  .rev .stars svg{width:15px;height:15px}
+  .rev blockquote{font-family:'Fraunces',serif;font-weight:400;font-size:1.08rem;line-height:1.55;color:var(--slate)}
+  .rev cite{font-style:normal;font-size:.8rem;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+  .rev cite::before{content:"— "}
+
+  /* ---------- area + map ---------- */
+  .area{background:var(--white);border-top:1px solid var(--line)}
+  .area-grid{display:grid;gap:2.5rem}
+  @media(min-width:900px){.area-grid{grid-template-columns:1fr 1fr;align-items:center;gap:4rem}}
+  .area-map{border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;filter:grayscale(1) contrast(1.02);transition:filter .4s}
+  .area-map:hover{filter:none}
+  .area-map iframe{display:block;width:100%;height:340px;border:0}
+  @media(min-width:900px){.area-map iframe{height:440px}}
+  .area-tags{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1.6rem}
+  .area-tags span{
+    display:inline-flex;align-items:center;gap:.45rem;
+    border:1px solid var(--line);background:var(--paper);
+    padding:.5rem .9rem;font-size:.82rem;color:var(--slate-2);border-radius:var(--radius);
+  }
+  .area-tags svg{width:14px;height:14px;color:var(--red)}
+
+  /* ---------- contact ---------- */
+  .contact{background:var(--slate);color:#fff}
+  .contact .sec-head h2{color:#fff}
+  .contact .sec-head p{color:#B9BDC4}
+  .contact-grid{display:grid;gap:2.5rem}
+  @media(min-width:900px){.contact-grid{grid-template-columns:1fr 1fr;gap:5rem}}
+  .c-block{border-top:1px solid rgba(255,255,255,.15);padding-top:1.4rem;margin-top:1.4rem}
+  .c-block:first-of-type{border-top:0;padding-top:0;margin-top:0}
+  .c-label{font-size:.72rem;letter-spacing:.16em;text-transform:uppercase;color:#8E939B;display:flex;align-items:center;gap:.55rem;margin-bottom:.6rem}
+  .c-label svg{width:14px;height:14px;color:var(--red);stroke-width:2}
+  .c-value{font-family:'Fraunces',serif;font-size:1.3rem;line-height:1.4}
+  .c-value a:hover{color:#F2B8B4}
+  .c-small{color:#B9BDC4;font-size:.9rem;margin-top:.3rem}
+  .hours-row{display:flex;justify-content:space-between;border-bottom:1px solid rgba(255,255,255,.1);padding:.6rem 0;font-size:.95rem}
+  .hours-row span:last-child{color:#B9BDC4}
+  .hours-row .closed{color:#E08B86}
+  .contact-ctas{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:2rem}
+  .btn-light{background:#fff;color:var(--slate)}
+  .btn-light:hover{background:var(--stone)}
+  .btn-wa{background:#1f7a4d;color:#fff}
+  .btn-wa:hover{background:#18603d}
+
+  /* ---------- footer ---------- */
+  footer{background:var(--slate);color:#8E939B;border-top:1px solid rgba(255,255,255,.12);padding:2.5rem 0}
+  .footer-inner{display:flex;flex-wrap:wrap;gap:1rem 2.5rem;align-items:center;justify-content:space-between;font-size:.85rem}
+  .footer-inner img{width:110px;height:auto}
+  .footer-links{display:flex;gap:1.5rem}
+  .footer-links a:hover{color:#fff}
+
+  /* ---------- FAB ---------- */
+  .fab{
+    position:fixed;right:1.1rem;bottom:1.1rem;z-index:70;
+    width:56px;height:56px;border-radius:50%;
+    background:#1f7a4d;color:#fff;display:flex;align-items:center;justify-content:center;
+    box-shadow:0 8px 24px rgba(0,0,0,.28);
+    transition:transform .2s,background .2s;
+  }
+  .fab:hover{transform:translateY(-3px);background:#18603d}
+  .fab svg{width:28px;height:28px}
+  .fab::after{
+    content:"";position:absolute;inset:-5px;border-radius:50%;
+    border:1px solid rgba(31,122,77,.5);animation:pulse 2.4s ease-out infinite;
+  }
+  @keyframes pulse{0%{transform:scale(.9);opacity:1}100%{transform:scale(1.25);opacity:0}}
+
+  /* ---------- reveal animation ---------- */
+  .reveal{opacity:0;transform:translateY(26px);transition:opacity .7s ease,transform .7s ease}
+  .reveal.in{opacity:1;transform:none}
+  .reveal.d1{transition-delay:.1s}.reveal.d2{transition-delay:.2s}.reveal.d3{transition-delay:.3s}
+  @media(prefers-reduced-motion:reduce){
+    .reveal{opacity:1;transform:none;transition:none}
+    html{scroll-behavior:auto}
+    .fab::after{animation:none}
+  }
+</style>
+</head>
+<body>
+
+<!-- ============ HEADER ============ -->
+<header class="header">
+  <div class="wrap header-inner">
+    <a class="site-logo" href="#top" aria-label="KK Roofing home">
+      <img src="images/image-customer-6060810041.webp" alt="KK Roofing" width="296" height="148">
+    </a>
+    <nav class="nav" aria-label="Primary">
+      <a href="#services">Services</a>
+      <a href="#about">About</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#area">Areas</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="header-actions">
+      <a class="btn btn-red btn-call-head" href="tel:+447889955819"><i data-lucide="phone"></i>Call</a>
+      <button class="menu-toggle" id="menuOpen" aria-label="Open menu" aria-expanded="false"><i data-lucide="menu"></i></button>
+    </div>
+  </div>
+</header>
+
+<!-- mobile menu -->
+<div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+  <div class="mobile-menu-top">
+    <img src="images/image-customer-6060810041.webp" alt="KK Roofing" width="296" height="148">
+    <button class="menu-toggle" id="menuClose" aria-label="Close menu"><i data-lucide="x"></i></button>
+  </div>
+  <nav aria-label="Mobile">
+    <a href="#services">Services</a>
+    <a href="#about">About</a>
+    <a href="#reviews">Reviews</a>
+    <a href="#area">Areas</a>
+    <a href="#contact">Contact</a>
+  </nav>
+  <a class="btn btn-red btn-lg" href="tel:+447889955819"><i data-lucide="phone"></i>Call</a>
+  <p class="mobile-tel">Or WhatsApp on <a href="https://wa.me/447889955819">07889 955819</a></p>
+</div>
+
+<main id="top">
+
+  <!-- ============ HERO ============ -->
+  <section class="hero" style="padding:0">
+    <div class="hero-grid">
+      <div class="hero-text">
+        <div class="wrap" style="padding:0">
+          <span class="kicker">Nailsea &amp; North Somerset Roofer</span>
+          <h1 class="serif">Chimney Repairs, Emergency Roof Leak Fixes &amp; Residential Roofing in Nailsea, Bristol.</h1>
+          <p class="lede">Keith Kent fixes leaking chimneys, emergency roof leaks and roofs across Nailsea, North Somerset and Bristol. He does the work himself and gives you a same-day quote.</p>
+          <div class="hero-ctas">
+            <a class="btn btn-red btn-lg" href="tel:+447889955819"><i data-lucide="phone"></i>Call Keith</a>
+            <a class="btn btn-outline btn-lg" href="#services">Our Services</a>
+          </div>
+          <div class="hero-trust">
+            <div class="stars" aria-hidden="true">
+              <i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i>
+            </div>
+            <div>
+              <strong>4.8 / 5 rating</strong><br>
+              <span>53 verified Google reviews</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="hero-media">
+        <img src="./assets/stock/builder-roofer-unsplash_4xmhsy4rvi8.webp" alt="A roofer carrying a bundle of roof tiles across a roof" width="2400" height="1600">
+        <div class="hero-badge">
+          <strong>Emergency leak?</strong>
+          Weather-aware rapid response across Bristol, before the next downpour.
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- trust band -->
+  <div class="band">
+    <div class="wrap band-inner">
+      <span><i data-lucide="shield-check"></i>53 Verified Reviews</span>
+      <span><i data-lucide="timer"></i>Same-Day Quotes</span>
+      <span><i data-lucide="badge-pound"></i>Honest Pricing</span>
+      <span><i data-lucide="map-pin"></i>Nailsea · North Somerset · Bristol</span>
+    </div>
+  </div>
+
+  <!-- ============ SERVICES ============ -->
+  <section class="services" id="services">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="kicker">What We Do</span>
+        <h2 class="serif">Roofing services in Nailsea, Bristol &amp; North Somerset.</h2>
+        <p>From a leaking chimney to urgent storm damage, Keith finds the real problem and fixes it. Fair quotes and honest pricing, with no pushy sales.</p>
+      </div>
+      <div class="svc-grid">
+        <div class="svc reveal">
+          <div class="svc-icon"><i data-lucide="flame-kindling"></i></div>
+          <div>
+            <h3>Chimney Leak Repairs &amp; Flashing</h3>
+            <p>Prompt inspection, repointing and waterproofing for leaking chimneys. Keith finds the true source of the leak and fixes it.</p>
+          </div>
+        </div>
+        <div class="svc reveal d1">
+          <div class="svc-icon"><i data-lucide="cloud-lightning"></i></div>
+          <div>
+            <h3>Emergency Roof Repairs</h3>
+            <p>Weather-aware rapid response to stop leaks and fix slipped or broken tiles fast.</p>
+          </div>
+        </div>
+        <div class="svc reveal d2">
+          <div class="svc-icon"><i data-lucide="home"></i></div>
+          <div>
+            <h3>Pitched &amp; Flat Roof Maintenance</h3>
+            <p>Thorough roof troubleshooting, tile replacement and gutter or ridge fixes to keep your roof sound year-round.</p>
+          </div>
+        </div>
+        <div class="svc reveal d3">
+          <div class="svc-icon"><i data-lucide="clipboard-check"></i></div>
+          <div>
+            <h3>Same-Day Inspections &amp; Fair Quotes</h3>
+            <p>Honest on-site roof assessments and transparent quotes with no pushy sales — the price we quote is the price you pay.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ ABOUT ============ -->
+  <section class="about" id="about">
+    <div class="wrap about-grid">
+      <div class="about-media reveal">
+        <img src="./assets/stock/uk-high-street-unsplash_1syhjf1umwa.webp" alt="A quiet old street of stone buildings in North Somerset sunshine" width="2400" height="1600" loading="lazy">
+      </div>
+      <div class="about-body reveal d1">
+        <span class="kicker">About KK Roofing</span>
+        <h2 class="serif">Meet Keith Kent, your local roofer in Nailsea.</h2>
+        <p>Run by experienced local roofer <strong>Keith Kent</strong> in Nailsea, Bristol, KK Roofing has earned 53 verified Google reviews for fast same-day quotes, honest pricing and dependable repairs.</p>
+        <p>Whether fixing a leaking chimney, tackling urgent storm damage before the next downpour, or sorting new-home roof issues on the spot, Keith delivers straightforward, high-quality roofing. His customers recommend him to their neighbours.</p>
+        <div class="about-stats">
+          <div><strong>4.8</strong><span>Google Rating</span></div>
+          <div><strong>53</strong><span>Verified Reviews</span></div>
+          <div><strong>Same-Day</strong><span>Quotes</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ REVIEWS ============ -->
+  <section class="reviews" id="reviews">
+    <div class="wrap">
+      <div class="sec-head center reveal">
+        <span class="kicker" style="justify-content:center">Verified on Google</span>
+        <h2 class="serif">What customers say about KK Roofing.</h2>
+      </div>
+      <div class="rev-grid">
+        <article class="rev reveal">
+          <div class="stars" aria-label="5 out of 5 stars"><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i></div>
+          <blockquote>“I accepted the quote and keith came round a couple days later precisely on time and completed the work very efficiently and to a high standard. He fixed the leak first time and made good other areas of the chimney. Not 1 negative to say. Thanks Keith”</blockquote>
+          <cite>Matt</cite>
+        </article>
+        <article class="rev reveal d1">
+          <div class="stars" aria-label="5 out of 5 stars"><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i></div>
+          <blockquote>“An excellent service. Keith clearly knows his stuff and is an extremely experienced roofer. Did a quote very promptly for an emergency repair. He was mindful of the weather and therefore promptly fitted me in around his other jobs. Very good communication throughout. A lovely man and also a highly experienced and trustworthy tradesman who is reasonably priced. Highly recommend.”</blockquote>
+          <cite>Ben Watson</cite>
+        </article>
+        <article class="rev reveal d2">
+          <div class="stars" aria-label="5 out of 5 stars"><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i></div>
+          <blockquote>“Highly recommend Keith! When we moved into a new house that had some roof issues he came and fixed them all quickly for us. Great price and high quality service, thank you! :)”</blockquote>
+          <cite>Leanne</cite>
+        </article>
+        <article class="rev reveal">
+          <div class="stars" aria-label="5 out of 5 stars"><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i></div>
+          <blockquote>“I sent my enquiry to Keith about my leaking chimney and he came round to my house within a few days to look a the job and give me a quote which i recieved the same day. The quote was very reasonable.”</blockquote>
+          <cite>Matt</cite>
+        </article>
+        <article class="rev reveal d1">
+          <div class="stars" aria-label="5 out of 5 stars"><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i></div>
+          <blockquote>“We have used KK Roofing twice now. Both times they were able to come out very quickly and fixed the issues on the day. Very pleased with the quality of the work and the price.”</blockquote>
+          <cite>Steve Higgins</cite>
+        </article>
+        <article class="rev reveal d2">
+          <div class="stars" aria-label="5 out of 5 stars"><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i></div>
+          <blockquote>“I contacted Keith Kent of KK Roofing after a recommendation from a neighbour. We …”</blockquote>
+          <cite>Tracy Maley</cite>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ AREA + MAP ============ -->
+  <section class="area" id="area">
+    <div class="wrap area-grid">
+      <div class="area-map reveal">
+        <iframe
+          title="KK Roofing location on Google Maps — Nailsea, Bristol"
+          src="https://www.google.com/maps/embed?origin=mfe&pb=!1m3!2m1!1s51.4263497%2C-2.7664455!6i14"
+          loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+      </div>
+      <div class="reveal d1">
+        <span class="kicker">Areas Served</span>
+        <h2 class="serif" style="font-size:clamp(1.9rem,5vw,2.7rem);line-height:1.12;color:var(--slate);margin-top:1rem">Serving Nailsea, North Somerset &amp; Bristol.</h2>
+        <p style="color:var(--muted);margin-top:1.2rem">Based at 33 Dorchester Cl, Nailsea, Bristol BS48 4QW, Keith knows the local houses, the weather and the chimneys. If you're nearby and your roof needs attention, he can usually be with you quickly.</p>
+        <div class="area-tags">
+          <span><i data-lucide="map-pin"></i>Nailsea</span>
+          <span><i data-lucide="map-pin"></i>North Somerset</span>
+          <span><i data-lucide="map-pin"></i>Bristol</span>
+        </div>
+        <div style="margin-top:2rem">
+          <a class="btn btn-red btn-lg" href="https://www.google.com/maps/place/KK+Roofing/data=!4m7!3m6!1s0x4871f3c7643eaaab:0xa7d3129e5ad8566d!8m2!3d51.4263497!4d-2.7664455!16s%2Fg%2F1tmpjzjd!19sChIJq6o-ZMfzcUgRbVbYWp4S06c" target="_blank" rel="noopener"><i data-lucide="external-link"></i>Open in Maps</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CONTACT ============ -->
+  <section class="contact" id="contact">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="kicker" style="color:#F2B8B4">Get In Touch</span>
+        <h2 class="serif">Call Keith for an honest quote.</h2>
+        <p>Call or WhatsApp Keith on 07889 955819 for a prompt roof inspection and an honest quote.</p>
+      </div>
+      <div class="contact-grid">
+        <div class="reveal">
+          <div class="c-block">
+            <p class="c-label"><i data-lucide="phone"></i>Telephone &amp; WhatsApp</p>
+            <p class="c-value"><a href="tel:+447889955819">07889 955819</a></p>
+            <p class="c-small">Keith answers personally during working hours.</p>
+          </div>
+          <div class="c-block">
+            <p class="c-label"><i data-lucide="map-pin"></i>Address</p>
+            <p class="c-value">33 Dorchester Cl,<br>Nailsea, Bristol BS48 4QW</p>
+          </div>
+          <div class="c-block">
+            <p class="c-label"><i data-lucide="user"></i>Your Roofer</p>
+            <p class="c-value">Keith Kent</p>
+            <p class="c-small">Owner, KK Roofing — Nailsea, Bristol.</p>
+          </div>
+          <div class="contact-ctas">
+            <a class="btn btn-light btn-lg" href="tel:+447889955819"><i data-lucide="phone"></i>Call Now</a>
+            <a class="btn btn-wa btn-lg" href="https://wa.me/447889955819" target="_blank" rel="noopener"><i data-lucide="message-circle"></i>WhatsApp</a>
+          </div>
+        </div>
+        <div class="reveal d1">
+          <div class="c-block">
+            <p class="c-label"><i data-lucide="clock"></i>Opening Hours</p>
+            <div class="hours-row"><span>Monday to Friday</span><span>8:00 AM – 6:00 PM</span></div>
+            <div class="hours-row"><span>Saturday</span><span>9:00 AM – 1:00 PM</span></div>
+            <div class="hours-row"><span>Sunday</span><span class="closed">Closed</span></div>
+          </div>
+          <div class="c-block">
+            <p class="c-label"><i data-lucide="shield-check"></i>Why Call Keith</p>
+            <p class="c-small" style="line-height:1.8">Same-day inspections and fair quotes · fast, weather-aware emergency response · high-quality repairs fixed first time · honest pricing with no pushy sales.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer>
+  <div class="wrap footer-inner">
+    <img src="images/image-customer-6060810041.webp" alt="KK Roofing" width="296" height="148" loading="lazy">
+    <div class="footer-links">
+      <a href="#services">Services</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#contact">Contact</a>
+    </div>
+    <p>© <span id="year" data-current-year>2026</span> KK Roofing · Nailsea, Bristol BS48 4QW · 07889 955819</p>
+  </div>
+</footer>
+
+<!-- WhatsApp FAB -->
+<a class="fab" href="https://wa.me/447889955819" target="_blank" rel="noopener" aria-label="Chat with KK Roofing on WhatsApp">
+  <i data-lucide="message-circle"></i>
+</a>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "RoofingContractor",
+  "name": "KK Roofing",
+  "description": "Chimney repairs, emergency roof leak fixes and residential roofing in Nailsea, North Somerset & Bristol. Run by Keith Kent.",
+  "telephone": "+447889955819",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "33 Dorchester Cl",
+    "addressLocality": "Nailsea",
+    "addressRegion": "Bristol",
+    "postalCode": "BS48 4QW",
+    "addressCountry": "GB"
+  },
+  "founder": { "@type": "Person", "name": "Keith Kent" },
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": "4.8",
+    "reviewCount": "53"
+  },
+  "areaServed": ["Nailsea", "North Somerset", "Bristol"],
+  "openingHoursSpecification": [
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+      "opens": "08:00",
+      "closes": "18:00"
+    },
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": "Saturday",
+      "opens": "09:00",
+      "closes": "13:00"
+    }
+  ],
+  "url": "https://www.google.com/maps/place/KK+Roofing/data=!4m7!3m6!1s0x4871f3c7643eaaab:0xa7d3129e5ad8566d!8m2!3d51.4263497!4d-2.7664455!16s%2Fg%2F1tmpjzjd!19sChIJq6o-ZMfzcUgRbVbYWp4S06c"
+}
+</script>
+
+<script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
+<script>
+  // icons
+  lucide.createIcons();
+
+  // current year
+  document.getElementById('year').textContent = new Date().getFullYear();
+
+  // mobile menu
+  const menu = document.getElementById('mobileMenu');
+  const openBtn = document.getElementById('menuOpen');
+  const closeBtn = document.getElementById('menuClose');
+  function openMenu(){
+    menu.classList.add('open');
+    menu.setAttribute('aria-hidden','false');
+    openBtn.setAttribute('aria-expanded','true');
+    document.body.style.overflow = 'hidden';
+  }
+  function closeMenu(){
+    menu.classList.remove('open');
+    menu.setAttribute('aria-hidden','true');
+    openBtn.setAttribute('aria-expanded','false');
+    document.body.style.overflow = '';
+  }
+  openBtn.addEventListener('click', openMenu);
+  closeBtn.addEventListener('click', closeMenu);
+  menu.querySelectorAll('a').forEach(a => a.addEventListener('click', closeMenu));
+  document.addEventListener('keydown', e => { if(e.key === 'Escape') closeMenu(); });
+
+  // reveal on scroll
+  const revealEls = document.querySelectorAll('.reveal');
+  if('IntersectionObserver' in window){
+    const io = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if(entry.isIntersecting){
+          entry.target.classList.add('in');
+          io.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+    revealEls.forEach(el => io.observe(el));
+  } else {
+    revealEls.forEach(el => el.classList.add('in'));
+  }
+</script>
+<script data-current-year-script>document.querySelectorAll('[data-current-year]').forEach(e=>e.textContent=new Date().getFullYear())</script>
+<script>document.addEventListener('DOMContentLoaded', function () { if (window.lucide) lucide.createIcons(); });</script></body>
+</html>
